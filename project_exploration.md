@@ -57,7 +57,7 @@
 | allow_failure | some part only runs in steps with continue-on-error |
 | path_filtered | some part only runs in workflows with a `paths` or `paths-ignore` filter on the PR trigger |
 | branch_filtered | some part only runs in workflows with a `branches` or `branches-ignore` filter on the PR trigger |
-| soft | some part has no CI step that runs it unconditionally and without continue-on-error |
+| soft | some part has no matching CI step without a job or step condition, a paths filter, or continue-on-error (branch filters are recorded separately) |
 | unresolved_reason | why an unmatched requirement couldn't be called missing |
 
 `data_processed/repos.csv` has one row per repository.
@@ -162,7 +162,7 @@ There's a limit I should be upfront about. The candidates are popular, well-main
 ### Transformation 6
 **Description:** Workflow parsing. YAML isn't in the Python standard library and PyYAML isn't on the allowed package list, so `wf_dataprocessing_yaml.py` reads the subset of YAML that workflows use: maps, lists, block scalars, flow lists and maps, quoted strings and anchors.
 
-**Soundness Justification:** I compared its output with PyYAML on all 2,969 workflow and action files in the snapshot. That was a one-off check outside the workflow, and PyYAML isn't used anywhere in the project code. With whitespace inside commands ignored, triggers and their filters, jobs, steps, `run`, `uses`, `if` and `continue-on-error` came out the same in every file. The 7 files with any difference only differ inside `with:` or `env:` values, where PyYAML converts things like dates and `yes`/`no`, and the study never reads those. The results are in `validation/yaml_parser_comparison.txt`.
+**Soundness Justification:** I compared its output with PyYAML on all 2,969 workflow and action files in the snapshot. That was a one-off check outside the workflow, and PyYAML isn't used anywhere in the project code. With whitespace inside commands ignored, triggers and their filters, jobs, steps, `run`, `uses`, `if` and `continue-on-error` came out the same in every file. The 7 files with any difference only differ inside with: or env: values, where PyYAML converts things like dates and yes/no. I checked that none of these values ends up in a run: command the study reads. The two in next.js are only used inside if: conditions, which count as conditional whatever the value is.
 
 ### Transformation 7
 **Description:** Matching requirements to CI. For each PR-triggered workflow, I collect every step, following local reusable workflows, local composite actions (`./` or `$/` paths), `parallel:` step groups, and inputs passed into a reusable workflow that get used as the `run:` command. Each `run:` command is resolved to the root scripts and tools it runs (following package.json scripts, pre and post hooks and nested calls) and, separately, to what it runs inside packages. A CI command that names a single source file (like `npm test -- test/one.test.ts`) is treated as a narrower run, not the full check. A root requirement is matched if CI runs the same root script, its check or fix mode (`format:check` for `format`, `lint` for `lint:fix`), the same tool, or every part the script runs (each root script, package hand-off and check tool it calls). A package-level requirement only matches CI running the same script in the same package. Anything else is unresolved when CI runs a narrower or package-level version, when the script runs code that can't be followed, when the script isn't in the root package.json, or when CI has a step that can't be seen into (an external reusable workflow, a shell script, make or a node file that looks like a check). Only what's left is missing.
@@ -213,14 +213,14 @@ There's a limit I should be upfront about. The candidates are popular, well-main
 ### Visual 6
 ![match_rate vs soft_rate](visuals/scatter_match_rate_vs_soft_rate.png)
 
-**Analysis:** There's a weak negative relationship (Pearson -0.29, Spearman -0.27), so repos where more documented checks are confirmed in CI tend to have fewer of them gated. Several repos with low match_rate have soft_rate 1, meaning the few checks that do match only run under conditions.
+**Analysis:** There's a weak negative relationship (Pearson -0.29, Spearman -0.27), so repos where more documented checks are confirmed in CI tend to have fewer of them gated. Several repos with low match_rate have soft_rate 1, meaning the few checks that do match are all conditional or allowed to fail.
 
 ### Visual 7
 ![n_requirements vs n_pr_run_steps](visuals/scatter_n_requirements_vs_n_pr_run_steps.png)
 
-**Analysis:** How many checks a repo documents has basically nothing to do with how big its CI is (Pearson 0.10, Spearman 0.09). The 35 repos that document no validation commands still have CI anywhere from 5 to 866 run steps, so a short instruction file doesn't mean a small CI.
+**Analysis:** How many checks a repo documents has basically nothing to do with how big its CI is (Pearson 0.10, Spearman 0.09). The 35 repos with no extracted validation requirements still have CI anywhere from 5 to 866 run steps, so documenting no validation commands doesn’t mean a small CI.
 
 ### Visual 8
 ![n_requirements vs soft_rate](visuals/scatter_n_requirements_vs_soft_rate.png)
 
-**Analysis:** soft_rate doesn't depend on how many requirements a repo documents (Pearson -0.04, Spearman 0.04). Both ends, 0 and 1, show up across most requirement counts up to about 14.
+**Analysis:** There’s little observed correlation between soft_rate and how many requirements a repo documents (Pearson -0.04, Spearman 0.04). Both ends, 0 and 1, show up across most requirement counts up to about 14.
