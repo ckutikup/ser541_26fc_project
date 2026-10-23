@@ -1,0 +1,309 @@
+repo,sha,commit_date,snapshot_date,instruction_files,claude_is_link,n_workflows,n_pr_workflows,eligible,reason
+vercel/next.js,10cdcda5a88d20634f7bf1e80edbc9e2ed675a99,2026-10-22T22:20:48+02:00,2026-10-22,AGENTS.md,False,30,6,True,
+facebook/react,9ffcb463b0ab01a42e781d4dc2e00f3a1b97a188,2026-10-21T18:50:17+01:00,2026-10-22,CLAUDE.md,False,26,12,True,
+vuejs/core,0ff253bfba3ee8d3d65448bd44ad890fd01b0ecd,2026-10-22T13:43:14+08:00,2026-10-22,,False,8,3,False,no root AGENTS.md or CLAUDE.md
+sveltejs/svelte,356c8766a024d5982c276e898903fadaceaca960,2026-10-22T21:47:11+02:00,2026-10-22,AGENTS.md,False,4,1,True,
+sveltejs/kit,d955d1b604a051c0b21f59c6f9709b36756090b5,2026-10-22T10:23:00-07:00,2026-10-22,AGENTS.md;CLAUDE.md,True,6,1,True,
+angular/angular,54d147ad0ae0c9804812abb4465393a864c4ffdd,2026-10-22T14:11:17-07:00,2026-10-22,AGENTS.md,False,11,5,True,
+angular/angular-cli,be15160ff0ecb7ea0c74acdead54644a2918a074,2026-10-22T20:42:39+02:00,2026-10-22,AGENTS.md,False,5,3,True,
+angular/components,8fc6eacef5a50c522458ccb61242b090ffaa84aa,2026-10-22T18:56:48+02:00,2026-10-22,,False,13,7,False,no root AGENTS.md or CLAUDE.md
+solidjs/solid,25138e1c2a32712ddff683374e1a257b8bf8b5a8,2026-10-07T10:18:49-07:00,2026-10-22,,False,2,2,False,no root AGENTS.md or CLAUDE.md
+preactjs/preact,1dde7a863822cc9a494d9e13fe4e83648479c40d,2026-10-21T12:41:40-05:00,2026-10-22,,False,8,1,False,no root AGENTS.md or CLAUDE.md
+withastro/astro,6cf3423e4c62af5e54a2676c8304a209ab1e064d,2026-10-22T14:27:11+02:00,2026-10-22,AGENTS.md,False,23,12,True,
+nuxt/nuxt,8c52432a38b44508703225d8ba7d80e99c2def2a,2026-10-22T10:52:54+00:00,2026-10-22,AGENTS.md,False,25,18,True,
+remix-run/react-router,a0d247b882ae4161e6e7677857d11140fb3a8206,2026-10-22T16:50:36-04:00,2026-10-22,AGENTS.md;CLAUDE.md,False,19,7,True,
+remix-run/remix,56f1fb6b40c18031fa61fd013e4cb49d7e056f41,2026-10-22T11:52:26-05:00,2026-10-22,AGENTS.md;CLAUDE.md,False,13,5,True,
+gatsbyjs/gatsby,516700a1dca1e982b6d098ab57230b25e0318a1f,2026-10-15T17:03:02-04:00,2026-10-22,,False,1,0,False,no root AGENTS.md or CLAUDE.md
+vitejs/vite,4ca25e1d3a24cb3343352f781a276cbfd2d206d6,2026-10-22T18:30:51+09:00,2026-10-22,,False,13,6,False,no root AGENTS.md or CLAUDE.md
+vitest-dev/vitest,e02db0869895fc57b7381f3a5fd5663b688e3c80,2026-10-22T20:28:24+03:00,2026-10-22,AGENTS.md,False,15,6,True,
+webpack/webpack,966815508a95ce5d110c46ee24af74b098d4fddc,2026-10-22T23:56:12+03:00,2026-10-22,AGENTS.md,False,14,9,True,
+rollup/rollup,2d7e206f24c8428f5226870a89d60435f4584b29,2026-10-22T20:14:24+00:00,2026-10-22,AGENTS.md;CLAUDE.md,False,7,6,True,
+evanw/esbuild,f6058f8364fe7ab91ca57a83e02577ed74c9cae4,2026-08-09T13:17:12-04:00,2026-10-22,,False,4,1,False,no root package.json
+parcel-bundler/parcel,59484858a1a0bcbb71f74088956bb437a2db6505,2026-02-01T19:20:22-08:00,2026-10-22,,False,6,1,False,no root AGENTS.md or CLAUDE.md
+swc-project/swc,d2cc0ad716dbf53dfdeecb52ad70ae8fe7698e76,2026-10-22T10:53:24+00:00,2026-10-22,AGENTS.md;CLAUDE.md,False,17,8,True,
+oxc-project/oxc,e3eca411d5a10e6bb31ca928d2d7c582c2801132,2026-10-22T19:27:40+00:00,2026-10-22,AGENTS.md,False,32,11,True,
+biomejs/biome,e83e08a92bba249ffb2a3f9e3ff72cdbd7bb3e3c,2026-10-22T11:18:49-04:00,2026-10-22,AGENTS.md,False,25,13,True,
+rolldown/rolldown,2520c93aa9351548bf5a025ec21c2c86e5d41299,2026-10-22T16:06:19+08:00,2026-10-22,AGENTS.md,False,26,10,True,
+vercel/turborepo,8003ff0fe919160f68367cd08465b179410e0692,2026-10-22T07:29:58-06:00,2026-10-22,AGENTS.md,False,12,3,True,
+nrwl/nx,01a549c10bbf2087af40cb3acaf3365a44c2edca,2026-10-22T16:53:00-04:00,2026-10-22,AGENTS.md;CLAUDE.md,False,13,4,True,
+lerna/lerna,b00fa0321a42947bb4113bc7906021f04131d0db,2026-10-12T17:01:39+00:00,2026-10-22,AGENTS.md;CLAUDE.md,False,7,4,True,
+pnpm/pnpm,2f4535cf69b125e68da0b6377b320bd4e502f661,2026-10-22T22:43:26+02:00,2026-10-22,AGENTS.md;CLAUDE.md,True,31,11,True,
+yarnpkg/berry,e4e423a1eb117b5129f20ac626a03eb7a97aedff,2026-09-24T20:41:13+00:00,2026-10-22,,False,35,28,False,no root AGENTS.md or CLAUDE.md
+npm/cli,ae98c62586b6fea44114f72e249e246a2981de70,2026-10-15T13:43:19-04:00,2026-10-22,,False,26,20,False,no root AGENTS.md or CLAUDE.md
+oven-sh/bun,b6a5ecee50b62a502cb5c60fcf38a6d8a7a2a086,2026-10-22T11:04:28-07:00,2026-10-22,AGENTS.md;CLAUDE.md,False,31,12,True,
+denoland/deno,d7205acbed60f68414d1485407a5b50bc867131e,2026-10-22T09:24:26+00:00,2026-10-22,CLAUDE.md,False,11,2,False,no root package.json
+nodejs/node,a7e06d975d23573849daaf87438cb3ee5cf5f08c,2026-10-22T20:12:12+00:00,2026-10-22,AGENTS.md,False,45,18,False,no root package.json
+microsoft/TypeScript,a91e93821feafd081641f9f5d161eba626d0b2ce,2026-10-22T19:08:38+00:00,2026-10-22,,False,13,2,False,no root AGENTS.md or CLAUDE.md
+microsoft/vscode,4d906305fff57359e107c5013fab0d2bb8c82984,2026-10-22T21:02:29+00:00,2026-10-22,AGENTS.md,False,15,6,True,
+microsoft/playwright,20a2087ea43412b90c172c88faef80786ee18b8b,2026-10-22T11:08:06-07:00,2026-10-22,AGENTS.md,False,21,9,True,
+microsoft/fluentui,7e6920d517fe2d7160cc49bb1db5aee5f0e84d00,2026-10-22T17:55:00+02:00,2026-10-22,AGENTS.md;CLAUDE.md,True,17,7,True,
+microsoft/monaco-editor,dbf1945df2ff7e46512d2f548cc5c0977a3eadd8,2026-10-22T04:47:05+02:00,2026-10-22,,False,2,1,False,no root AGENTS.md or CLAUDE.md
+microsoft/typescript-go,89d5d5b2849a0db0957065889ca58536fa6d2e4a,2026-08-20T06:46:10+00:00,2026-10-22,,False,3,2,False,no root AGENTS.md or CLAUDE.md
+microsoft/rushstack,37aec0ac881c965ab60745984b20ae1b30e83796,2026-10-21T21:26:18+00:00,2026-10-22,,False,2,2,False,no root package.json
+microsoft/vscode-copilot-chat,5863f5a7088958050792b5dccbe8b46c6e13eccc,2026-05-20T12:23:37+02:00,2026-10-22,,False,4,3,False,no root AGENTS.md or CLAUDE.md
+microsoft/vscode-python,7ea232146bd6f2d3c8b93ff07f1905000c556b89,2026-10-22T16:53:31+00:00,2026-10-22,,False,15,5,False,no root AGENTS.md or CLAUDE.md
+microsoft/autogen,004749e6b7102c8fd317b9b1499ce5807223c278,2026-10-16T17:14:36+01:00,2026-10-22,,False,12,7,False,no root package.json
+puppeteer/puppeteer,a4df311d35f1970db9d36f2ba9b298c615488771,2026-10-22T17:47:29+02:00,2026-10-22,,False,14,4,False,no root AGENTS.md or CLAUDE.md
+cypress-io/cypress,e20ef17f6632016311d4e94a145603dfc3533bbd,2026-10-22T14:26:33-06:00,2026-10-22,AGENTS.md;CLAUDE.md,False,12,5,True,
+jestjs/jest,61050e9323e742539dc2360236671110e37329e6,2026-10-02T12:49:20+02:00,2026-10-22,CLAUDE.md,False,11,4,True,
+mochajs/mocha,cb21a4eba550da665fb2c3fa1ce021777a191e23,2026-10-17T20:51:00-07:00,2026-10-22,AGENTS.md,False,16,7,True,
+eslint/eslint,0c699d52d2c4596a56e8f8aa0c8f5732558cf552,2026-10-22T00:33:41+09:00,2026-10-22,AGENTS.md,False,10,6,True,
+prettier/prettier,35d29898d24272f301811033f0bbb98ed0e55123,2026-10-23T00:49:48+08:00,2026-10-22,,False,17,10,False,no root AGENTS.md or CLAUDE.md
+typescript-eslint/typescript-eslint,1349c6789c01d33c7877cde72b0fc680baada788,2026-10-22T09:21:07+03:00,2026-10-22,,False,15,13,False,no root AGENTS.md or CLAUDE.md
+babel/babel,5735dc3dea1e8b6a446df33639d947400afae77a,2026-10-22T13:58:48+02:00,2026-10-22,AGENTS.md,False,14,7,True,
+storybookjs/storybook,40d47bf739fc8d97fdddaa2d22d8dc79fb2f0bd6,2026-10-22T16:46:55+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,20,8,True,
+mui/material-ui,fbf60c2ca32c66cb2b5d31adfcebd6362fb5b9b8,2026-10-22T21:17:37+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,16,5,True,
+mui/mui-x,791ad8f461d92eefd4fb65b88706f772ce43cea7,2026-10-22T20:34:46+03:00,2026-10-22,AGENTS.md;CLAUDE.md,False,20,6,True,
+ant-design/ant-design,f8f5595ab5e891fff6a2a06c5b3b98af643d008e,2026-10-22T14:22:25+08:00,2026-10-22,AGENTS.md;CLAUDE.md,True,33,13,True,
+chakra-ui/chakra-ui,fa9696f328ea5a0df8685c6d8460edbd779b63b9,2026-10-12T07:31:45+01:00,2026-10-22,CLAUDE.md,False,3,1,True,
+radix-ui/primitives,eb3a2b7091293e27df8f9ba906632d8daa3d81a3,2026-10-14T12:06:36-07:00,2026-10-22,AGENTS.md,False,4,3,True,
+shadcn-ui/ui,3d98900e9b73c45f035f8109e9d41ba6a51685e7,2026-10-22T23:39:33+04:00,2026-10-22,,False,11,7,False,no root AGENTS.md or CLAUDE.md
+tailwindlabs/tailwindcss,8cc0551b1217d36dc565840b90920964d37cb46c,2026-10-19T17:50:54+02:00,2026-10-22,,False,4,2,False,no root AGENTS.md or CLAUDE.md
+tailwindlabs/headlessui,eea57cf46fd6767ed1059012f7073b88eb159fba,2026-04-13T18:12:23+02:00,2026-10-22,,False,3,1,False,no root AGENTS.md or CLAUDE.md
+mantinedev/mantine,194d652452ee060aad3796c121f9b6a9f74cb453,2026-10-21T23:02:52+03:00,2026-10-22,AGENTS.md;CLAUDE.md,False,4,1,True,
+TanStack/query,0064fe8849a0101db281e2ce0fb71f3a9bda178a,2026-10-23T00:12:02+09:00,2026-10-22,AGENTS.md,False,4,3,True,
+TanStack/router,6b9fe6d29552270836c511bc9b343d73541f4424,2026-10-22T22:05:39+02:00,2026-10-22,AGENTS.md,False,9,8,True,
+TanStack/table,c14e0221b1e656c7bb35e7b3d4cdf188719a3599,2026-10-21T10:02:33-04:00,2026-10-22,AGENTS.md,False,5,4,True,
+TanStack/form,2216fdedf0a5ff17e4ef8567e1321442639b96ca,2026-10-01T12:13:49-06:00,2026-10-22,AGENTS.md,False,4,3,True,
+pmndrs/zustand,382d29c485e67018c06e75ec7235130d0968522c,2026-10-22T13:22:58+09:00,2026-10-22,,False,8,6,False,no root AGENTS.md or CLAUDE.md
+pmndrs/jotai,e5971ba44866d070564a0a30187f6976fee0e350,2026-10-19T09:31:37+09:00,2026-10-22,,False,8,6,False,no root AGENTS.md or CLAUDE.md
+pmndrs/react-three-fiber,d74622ea8ed717f7212d7e19d65ff3e325508389,2026-10-14T16:25:51-04:00,2026-10-22,,False,2,2,False,no root AGENTS.md or CLAUDE.md
+reduxjs/redux-toolkit,0fd611cc79d44990ac9a040dec4d5cb446233440,2026-10-06T15:42:39-07:00,2026-10-22,,False,6,4,False,no root AGENTS.md or CLAUDE.md
+mobxjs/mobx,b06078408dba2eb7504f0799f9ad66befdcbe4fc,2026-10-22T18:42:26+07:00,2026-10-22,,False,3,1,False,no root AGENTS.md or CLAUDE.md
+colinhacks/zod,afdac65e0f80c0ccf9e8909da97c411567908b57,2026-10-19T15:46:08-07:00,2026-10-22,AGENTS.md;CLAUDE.md,True,8,2,True,
+trpc/trpc,1c9bf51ea572fd46fa52fb725999b8d0c6950386,2026-10-20T08:10:16+00:00,2026-10-22,,False,12,7,False,no root AGENTS.md or CLAUDE.md
+prisma/prisma,10b7bedcefafc63484b0ac9a9ae34fdedee54b30,2026-10-22T17:41:26+00:00,2026-10-22,AGENTS.md;CLAUDE.md,True,18,4,True,
+drizzle-team/drizzle-orm,eab8bedbb65d5429c54e612ddbd88aa23091d398,2026-10-08T13:09:40+03:00,2026-10-22,,False,5,2,False,no root AGENTS.md or CLAUDE.md
+typeorm/typeorm,da473df40df3933c1846f72144575d673aeef1cd,2026-10-21T20:06:12+02:00,2026-10-22,,False,11,5,False,no root AGENTS.md or CLAUDE.md
+sequelize/sequelize,c8d7403052c38d319261841303d2a29df75acf3a,2026-10-22T12:43:09+00:00,2026-10-22,,False,9,4,False,no root AGENTS.md or CLAUDE.md
+knex/knex,e25d54bcb707714a17f5a5744eba5c4246bb4d1d,2026-06-26T14:59:48+00:00,2026-10-22,,False,10,7,False,no root AGENTS.md or CLAUDE.md
+mikro-orm/mikro-orm,85154fb99d2da82c1a7ca57e9555363ce3f00062,2026-10-22T10:16:37-07:00,2026-10-22,,False,4,2,False,no root AGENTS.md or CLAUDE.md
+nestjs/nest,c828ad160f25bf347df9fd8632191d07b66d2fb7,2026-10-22T19:56:10+02:00,2026-10-22,,False,2,2,False,no root AGENTS.md or CLAUDE.md
+expressjs/express,0dee2c52c7c873498f8ed7d8ee4ddd0a04d3ada8,2026-10-17T11:42:03-05:00,2026-10-22,,False,5,3,False,no root AGENTS.md or CLAUDE.md
+fastify/fastify,ce41dc0fbb4ed75e9a42f3972ac896333f6a7396,2026-10-21T17:30:47-07:00,2026-10-22,,False,20,13,False,no root AGENTS.md or CLAUDE.md
+honojs/hono,5ca49b0720755c585c9a9835f0a479ceea36fb52,2026-10-17T22:08:26+09:00,2026-10-22,,False,6,4,False,no root AGENTS.md or CLAUDE.md
+koajs/koa,a82feec38a7c28e14f4db7525b8f500801214a76,2026-10-20T23:54:21-07:00,2026-10-22,,False,2,1,False,no root AGENTS.md or CLAUDE.md
+elysiajs/elysia,e037eca710e7ad193be09cc6615ab0dbe54af914,2026-08-26T23:51:32+07:00,2026-10-22,AGENTS.md;CLAUDE.md,False,2,1,True,
+socketio/socket.io,1eaa582d3b453e3e6f522300ed05b10da0a0799b,2026-09-29T11:18:46+02:00,2026-10-22,,False,14,12,False,no root AGENTS.md or CLAUDE.md
+apollographql/apollo-client,c4aeadcd44688b39aa5f60d8bee178531c546028,2026-10-19T16:50:19-06:00,2026-10-22,CLAUDE.md,False,19,8,True,
+apollographql/apollo-server,0c22029c2af47d3829e730e9820c01cef0557627,2026-09-14T15:29:32-04:00,2026-10-22,,False,2,0,False,no root AGENTS.md or CLAUDE.md
+graphql/graphql-js,8e481e14c0e53b42d3e38ab470f3c0acc8ad270c,2026-10-22T22:38:19+03:00,2026-10-22,,False,7,3,False,no root AGENTS.md or CLAUDE.md
+supabase/supabase,23a56b2e600794cf0f58ff896562843b08c38795,2026-10-22T16:53:16-04:00,2026-10-22,AGENTS.md;CLAUDE.md,False,58,32,True,
+supabase/supabase-js,817c2c14ac3d80710a3781e37f15b335a84a66a7,2026-10-22T14:14:00-07:00,2026-10-22,AGENTS.md,False,17,6,True,
+appwrite/appwrite,ea7ecdb27d7aed366fdf9b292fd218e4664f1a3a,2026-10-22T12:46:15-07:00,2026-10-22,AGENTS.md;CLAUDE.md,False,24,6,True,
+directus/directus,b3ce03c18673230913bdfdf14907eb13e6865178,2026-10-22T14:32:20-04:00,2026-10-22,AGENTS.md,False,18,5,True,
+strapi/strapi,5613eaed044dde893bdffc7c01a9e38754f363eb,2026-10-22T20:32:40+00:00,2026-10-22,AGENTS.md;CLAUDE.md,False,30,12,True,
+payloadcms/payload,57f39097aa17d0ee4db728e393a47409ee24e586,2026-10-22T18:43:47+00:00,2026-10-22,AGENTS.md,False,18,5,True,
+keystonejs/keystone,1ae5cb88687bf8b0f5ff5c411459b306843fb7ec,2026-10-20T14:12:49+10:00,2026-10-22,,False,7,2,False,no root AGENTS.md or CLAUDE.md
+medusajs/medusa,6cc1a4acab6ded8d84689b4fd26137dfb33f552c,2026-10-22T20:08:56+03:00,2026-10-22,AGENTS.md;CLAUDE.md,False,48,13,True,
+calcom/cal.com,0f19cc46ef6b6426ee398c670575b3c96be7af9e,2026-10-19T18:45:59+00:00,2026-10-22,AGENTS.md;CLAUDE.md,True,50,7,True,
+n8n-io/n8n,80fc1ce17371495d04e27db86b85cb75feb6af09,2026-10-22T20:24:18+00:00,2026-10-22,AGENTS.md;CLAUDE.md,False,113,33,True,
+langchain-ai/langchainjs,38eb4d8f08b13a36b7d79c976bbdc56e250d87de,2026-10-22T18:54:39+01:00,2026-10-22,AGENTS.md,False,22,13,True,
+langchain-ai/langgraphjs,c6675bf03f353ff32fb2ee0a82adb3541c0aee40,2026-10-22T12:41:11-07:00,2026-10-22,AGENTS.md,False,7,3,True,
+vercel/ai,594495a5af70547d9d7a13d6df334ae30db49622,2026-10-22T21:14:31+00:00,2026-10-22,AGENTS.md,False,13,6,True,
+vercel/swr,8148ef012fd5b317d1e8ec2da4b2ca0673f63c0f,2026-10-16T19:57:57+02:00,2026-10-22,,False,4,2,False,no root AGENTS.md or CLAUDE.md
+vercel/next-learn,bb2558441a6673ab76c89914c25018bffa27a2ba,2026-07-29T16:05:49-04:00,2026-10-22,,False,2,1,False,no root AGENTS.md or CLAUDE.md
+openai/openai-node,e17e0d4f513c5d62f13726451bd26d0db0dbfde0,2026-10-22T20:48:18+00:00,2026-10-22,AGENTS.md,False,9,5,True,
+openai/codex,cb2581dae8de14ca5282332ec329c335bf04195f,2026-10-22T21:11:21+00:00,2026-10-22,,False,28,3,False,no root AGENTS.md or CLAUDE.md
+anthropics/anthropic-sdk-typescript,5badc765f17d373405f300ee8e69e7f490b1f172,2026-10-21T21:52:08+00:00,2026-10-22,CLAUDE.md,False,4,3,True,
+anthropics/claude-code,5ed799e5cc56bea9efff57398ca43e31d82784ff,2026-10-22T04:34:32+00:00,2026-10-22,CLAUDE.md,False,14,3,False,no root package.json
+google-gemini/gemini-cli,451a02ff03f1d2a8fe870c120fd5342cfd6f9fd1,2026-10-22T19:07:09+00:00,2026-10-22,,False,47,9,False,no root AGENTS.md or CLAUDE.md
+modelcontextprotocol/typescript-sdk,9adb8d5e5b2032d75a8362cd21e018e871e5144f,2026-10-22T17:04:52+01:00,2026-10-22,CLAUDE.md,False,7,4,True,
+modelcontextprotocol/inspector,0cac110a809e93753fa353810b9b4c91e89810fc,2026-10-21T14:10:36-04:00,2026-10-22,AGENTS.md;CLAUDE.md,False,6,2,True,
+modelcontextprotocol/servers,51b6382a3e827aceb6bce430b1208d69b93d95ea,2026-10-19T02:37:30-04:00,2026-10-22,AGENTS.md,False,12,3,True,
+continuedev/continue,5522c6f44ca0ac3528b37244818fbfa39b5af470,2026-07-20T21:00:09-07:00,2026-10-22,,False,31,6,False,no root AGENTS.md or CLAUDE.md
+cline/cline,590785eff565f167b16d5f750d682c4d9d2b7128,2026-10-22T12:10:35-07:00,2026-10-22,AGENTS.md,False,18,6,True,
+RooCodeInc/Roo-Code,b867ec9145750d0ae1ff7f02d35406e9bf2a0b16,2026-05-15T14:04:45-04:00,2026-10-22,AGENTS.md,False,7,4,True,
+sst/opencode,d93568f3344e1a93297d56bc1dc71892104856d0,2026-10-22T22:48:43+02:00,2026-10-22,AGENTS.md,False,26,6,True,
+sst/sst,e49ac31411f63ab4ed0d802b7e15d95f6b827e47,2026-10-08T16:58:16+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,2,1,True,
+mastra-ai/mastra,a9ad47d8c3186e51142b9c1a3ed1e8e29ade2338,2026-10-22T13:01:23-07:00,2026-10-22,AGENTS.md;CLAUDE.md,False,32,10,True,
+microsoft/genaiscript,58c3659578fbd9f3fb332a14dd462ae0412880fb,2025-09-10T17:00:01-07:00,2026-10-22,,False,29,13,False,no 2026 commit
+Kilo-Org/kilocode,1b2fb4072bbe3b59cc6c0307e435d67aa43f1cbc,2026-10-22T21:01:44+00:00,2026-10-22,AGENTS.md,False,39,20,True,
+lobehub/lobe-chat,a195086b32e5288f11099841294988f391d410bc,2026-10-23T03:05:08+08:00,2026-10-22,AGENTS.md,False,31,11,True,
+open-webui/open-webui,91ea4e3421d1d8069f13d4a463fcb5986d94ea60,2026-10-16T06:46:08-05:00,2026-10-22,,False,7,3,False,no root AGENTS.md or CLAUDE.md
+excalidraw/excalidraw,1d4dc2c0e6e476911d0760e9c3cf3694f2d43384,2026-10-21T12:36:40+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,11,5,True,
+tldraw/tldraw,71e9eae0502a06b8299b9a67b881539d28516f0d,2026-10-22T15:19:50+00:00,2026-10-22,AGENTS.md;CLAUDE.md,False,35,16,True,
+outline/outline,18cd750d7591dbef5f85ea11bb13a2bf2de8deb2,2026-10-22T08:10:46-04:00,2026-10-22,AGENTS.md,False,10,4,True,
+AppFlowy-IO/AppFlowy-Web,0dbd2057f3f44aa2d69b356308d8bd5c6a2f0025,2026-10-22T22:28:17+08:00,2026-10-22,,False,4,3,False,no root AGENTS.md or CLAUDE.md
+toeverything/AFFiNE,e32f8dce0475218934f247570155bdd4237e95c3,2026-10-22T16:38:31+08:00,2026-10-22,,False,11,3,False,no root AGENTS.md or CLAUDE.md
+mattermost/mattermost,58b104cac39cc2d3addfa9e782096efc0cdf9c4e,2026-10-22T16:20:27-03:00,2026-10-22,AGENTS.md,False,54,19,False,no root package.json
+RocketChat/Rocket.Chat,adb6b3ba09034a158fc5b1a798688e62df7f830f,2026-10-22T19:58:15+00:00,2026-10-22,CLAUDE.md,False,17,5,True,
+twentyhq/twenty,65354f9e1d040476f4f341055bce01ea83f46b07,2026-10-22T20:35:45+00:00,2026-10-22,AGENTS.md;CLAUDE.md,False,57,36,True,
+formbricks/formbricks,dd4b6dac82fa9d7381dbebac167688f3c1203f96,2026-10-22T14:15:43+00:00,2026-10-22,AGENTS.md;CLAUDE.md,False,33,11,True,
+documenso/documenso,8707e33c124e4b1a68dde92d5e05178c9aabd0be,2026-10-22T19:26:55+11:00,2026-10-22,AGENTS.md,False,14,5,True,
+dubinc/dub,880c344b022379c9414e33af09de8273a0eafd35,2026-10-22T23:56:38+09:00,2026-10-22,,False,6,3,False,no root AGENTS.md or CLAUDE.md
+umami-software/umami,e92fdab99508a8ed05249f6c5f07e140deab79e1,2026-10-19T15:02:14-07:00,2026-10-22,,False,5,1,False,no root AGENTS.md or CLAUDE.md
+PostHog/posthog-js,3e9159720f274aa3283354cdcefed8bb9ca01b63,2026-10-22T20:13:34+00:00,2026-10-22,AGENTS.md,False,31,23,True,
+getsentry/sentry-javascript,3aafe9e6dc0fd176336bb03e91324c2e0b6aafc9,2026-10-22T20:21:52+00:00,2026-10-22,AGENTS.md,False,28,13,True,
+grafana/grafana,dc0a7d59559604840458f3be32f49e3844cf39db,2026-10-22T22:14:50+01:00,2026-10-22,AGENTS.md;CLAUDE.md,False,98,54,True,
+backstage/backstage,d72327203d5d0812bee2eace8688fa5ab22867be,2026-10-22T15:09:44+02:00,2026-10-22,AGENTS.md,False,49,29,True,
+immich-app/immich,6bf016964515ed65bb45cd1cf7b7bfadb405559a,2026-10-22T12:47:07-04:00,2026-10-22,,False,27,20,False,no root AGENTS.md or CLAUDE.md
+jellyfin/jellyfin-web,0c363cbd0a0dede089cb6b7ddb1cb230c0a82479,2026-10-22T11:31:20+00:00,2026-10-22,,False,11,2,False,no root AGENTS.md or CLAUDE.md
+mermaid-js/mermaid,6d8921f94f9a12b76586eddcf45a566080d4767e,2026-10-19T15:05:59+00:00,2026-10-22,,False,24,13,False,no root AGENTS.md or CLAUDE.md
+chartjs/Chart.js,76d8cf895a7485dc838c90ef37e2bc9d9e388fcb,2026-10-22T13:12:42-04:00,2026-10-22,,False,5,2,False,no root AGENTS.md or CLAUDE.md
+apache/echarts,34f4d927eafe251f26f63afd3aeefa30f2feba30,2026-10-04T18:59:16+08:00,2026-10-22,AGENTS.md,False,6,1,True,
+d3/d3,3d1a90c30805c17b79eb24c13c5aa45454534850,2026-10-21T22:24:11+00:00,2026-10-22,,False,2,1,False,no root AGENTS.md or CLAUDE.md
+mrdoob/three.js,0cef1806db67a3fd7de4f29fb91797b03aedb324,2026-10-22T22:58:42+02:00,2026-10-22,,False,6,4,False,no root AGENTS.md or CLAUDE.md
+pixijs/pixijs,b78ff35152f9b28fdf0289b54bc2deacd62956b6,2026-10-22T14:51:49+00:00,2026-10-22,,False,11,4,False,no root AGENTS.md or CLAUDE.md
+BabylonJS/Babylon.js,7f52ac8e679aba9b8d621a16108e593ee04ce127,2026-10-22T15:39:34+00:00,2026-10-22,,False,1,0,False,no root AGENTS.md or CLAUDE.md
+phaserjs/phaser,02d8931b626d9764c133cbb3fbf99966c03c757c,2026-08-21T18:04:38+12:00,2026-10-22,,False,1,0,False,no root AGENTS.md or CLAUDE.md
+lodash/lodash,2b5e6f7399a7b48005140b5d5c6bc6c0e62919a8,2026-09-11T14:02:53-04:00,2026-10-22,,False,8,6,False,no root AGENTS.md or CLAUDE.md
+date-fns/date-fns,df2af046e45f0cca0f592fff5b36dc70d00d0f10,2026-10-22T18:17:51+08:00,2026-10-22,AGENTS.md,False,6,5,True,
+iamkun/dayjs,436bde0bcded312781cbe45dc2b0ef079a36d8e3,2026-09-15T19:35:23+08:00,2026-10-22,,False,3,1,False,no root AGENTS.md or CLAUDE.md
+moment/luxon,f427515a38f6a671f8de663e6bcc040ed81f114e,2026-08-09T14:44:44+02:00,2026-10-22,,False,1,1,False,no root AGENTS.md or CLAUDE.md
+axios/axios,e6b79d9cef796ca3a903bb83e51d4752b019fd67,2026-10-21T14:39:55+02:00,2026-10-22,AGENTS.md,False,8,5,True,
+sindresorhus/got,05b4476913da39a47dd8e20d29e250f28b0a6dca,2026-10-13T13:33:59+07:00,2026-10-22,,False,1,1,False,no root AGENTS.md or CLAUDE.md
+unjs/nitro,a190eae43d93d595b66264024208104e6e67bc16,2026-10-22T21:04:44+09:00,2026-10-22,AGENTS.md,False,4,2,True,
+unjs/h3,f0e17808ac2439b6434bb10609a961067f4d555b,2026-10-22T05:50:58+00:00,2026-10-22,AGENTS.md;CLAUDE.md,False,3,2,True,
+unjs/ofetch,1dbc37fd1ceab832fc7c90cad81b1091c95ba563,2026-07-08T11:53:09+02:00,2026-10-22,,False,2,2,False,no root AGENTS.md or CLAUDE.md
+nuxt/ui,ef6b6934b2201fc354cfc70e9e59888de9668cf0,2026-10-22T16:31:54+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,7,5,True,
+vueuse/vueuse,0f170513de8d670c7a27fd713703fddaeceb8e9d,2026-10-21T07:57:46+00:00,2026-10-22,,False,3,3,False,no root AGENTS.md or CLAUDE.md
+vuetifyjs/vuetify,3cce63905fafd1e1cddb1af9cd895be2d9d9c3d7,2026-10-22T14:36:05+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,6,1,True,
+element-plus/element-plus,bdf968845fa144d8aa7a3135195c65c95d7368df,2026-10-22T15:22:42+00:00,2026-10-22,AGENTS.md,False,26,13,True,
+quasarframework/quasar,05ab1b17d0831db3c3d6edba1092b6f4f794b50c,2026-10-19T12:20:55+03:00,2026-10-22,AGENTS.md;CLAUDE.md,True,16,10,True,
+ionic-team/ionic-framework,cc5b3964e043accb72460ae7f60b0dcc80272b27,2026-10-22T16:01:46+00:00,2026-10-22,,False,14,5,False,no root AGENTS.md or CLAUDE.md
+ionic-team/capacitor,19d2a40b920120ac97a118ec56105b202ee99d0a,2026-10-22T14:31:06+01:00,2026-10-22,,False,14,2,False,no root AGENTS.md or CLAUDE.md
+facebook/react-native,50d6b23714e53438f0aa9ac7b55cdce78f9f89e5,2026-10-22T14:00:35-07:00,2026-10-22,AGENTS.md,False,38,8,True,
+expo/expo,66d821bc715e4998df22bc4083f1acd3bb09990c,2026-10-22T14:11:17-07:00,2026-10-22,AGENTS.md,False,56,34,True,
+callstack/react-native-paper,eb4fcbebc234fcde02da02f91ba6bbc8e8c20ada,2026-10-21T18:23:32+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,10,5,True,
+software-mansion/react-native-reanimated,71abdd0ff2dae7ed847d96cee37d0073433dde18,2026-10-22T22:48:16+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,49,26,True,
+react-navigation/react-navigation,c1173a948d60f909369dde5ebf2d6eeecc6b009b,2026-10-21T16:33:43+02:00,2026-10-22,,False,13,7,False,no root AGENTS.md or CLAUDE.md
+electron/electron,a89731b06cc1003140f794db0f9b92b268dd407c,2026-10-22T15:03:40-04:00,2026-10-22,CLAUDE.md,False,52,12,True,
+tauri-apps/tauri,ba1e205f3bfba19a9cbe6032bb4ece3068429d04,2026-10-22T15:15:24+03:00,2026-10-22,,False,24,16,False,no root AGENTS.md or CLAUDE.md
+microsoft/react-native-windows,cf0d376796a8b4bc32317278f39514cd2d1007bd,2026-10-19T04:16:14+00:00,2026-10-22,,False,7,2,False,no root AGENTS.md or CLAUDE.md
+facebook/docusaurus,7b6826b8476167008640cfb71105b9bb6c4f99f9,2026-10-16T23:18:25+02:00,2026-10-22,AGENTS.md,False,17,16,True,
+facebook/lexical,4f385cd03afae05fc72d114e3ebea0c7fcfa1040,2026-10-21T06:10:42+00:00,2026-10-22,AGENTS.md;CLAUDE.md,False,14,4,True,
+facebook/stylex,14b6600be1701e5926c5f4ea33b89468eda6d8c7,2026-10-21T12:06:04-04:00,2026-10-22,,False,2,2,False,no root AGENTS.md or CLAUDE.md
+facebook/jest,61050e9323e742539dc2360236671110e37329e6,2026-10-02T12:49:20+02:00,2026-10-22,CLAUDE.md,False,11,4,False,duplicate of jestjs/jest
+ueberdosis/tiptap,0a281445d94ccf14f8fa6796c2ecd7516ffbb750,2026-10-22T14:51:52+02:00,2026-10-22,AGENTS.md;CLAUDE.md,True,3,1,True,
+ProseMirror/prosemirror,c7f2f1d7bde70728dfedaa68ca8f5fc3dffa17cc,2026-04-01T20:29:24+02:00,2026-10-22,,False,0,0,False,no root AGENTS.md or CLAUDE.md
+codemirror/dev,c010426d06689a7115aa9df08425126b6d3ead2f,2026-04-15T12:24:40+02:00,2026-10-22,,False,0,0,False,no root AGENTS.md or CLAUDE.md
+slatejs/slate,,,2026-10-22,,,0,0,False,clone failed
+quilljs/quill,539cbffd0a13b18e9c65eb84dd35e6596e403158,2025-07-25T13:18:35+08:00,2026-10-22,,False,6,2,False,no 2026 commit
+remarkjs/react-markdown,f9ca66ec73d218127bff56b41a583bba1fb96125,2026-10-03T17:08:56+02:00,2026-10-22,,False,2,2,False,no root AGENTS.md or CLAUDE.md
+unifiedjs/unified,dfaf172e8be10a021e375ab05acf595f65f5acf0,2026-10-03T17:10:02+02:00,2026-10-22,,False,2,2,False,no root AGENTS.md or CLAUDE.md
+mdx-js/mdx,52285a6758fa078ec57f3d4bd8803d9cbfb12065,2026-09-21T08:33:04+02:00,2026-10-22,,False,3,2,False,no root AGENTS.md or CLAUDE.md
+shikijs/shiki,f7d0167873fd676fe4e190bc9b53832fba9ee01d,2026-10-01T15:43:22+09:00,2026-10-22,,False,2,1,False,no root AGENTS.md or CLAUDE.md
+withastro/starlight,851fca3bf10630b58664affb83d1be03aa34ebd7,2026-10-22T10:29:42+02:00,2026-10-22,,False,11,7,False,no root AGENTS.md or CLAUDE.md
+vuejs/vitepress,48ca26a3ae59722b59c7713c8e4749403b411cd7,2026-10-20T02:08:05+05:30,2026-10-22,,False,6,2,False,no root AGENTS.md or CLAUDE.md
+vuejs/router,593d7ad9ff99e95c24be28e962717df0fb2be763,2026-10-22T09:57:20+09:00,2026-10-22,AGENTS.md;CLAUDE.md,False,5,3,True,
+vuejs/pinia,cd4bbbda3e2c6e27d82b2d7242c55d5f31eb696d,2026-10-20T18:08:34+09:00,2026-10-22,,False,4,2,False,no root AGENTS.md or CLAUDE.md
+vuejs/language-tools,845975c38248dc662bfb1654f783d70fe32cce69,2026-10-23T01:45:32+08:00,2026-10-22,,False,6,4,False,no root AGENTS.md or CLAUDE.md
+sveltejs/language-tools,c2a9be791be9229401b3f488058f1d12e930f6f7,2026-10-20T09:42:38+08:00,2026-10-22,,False,3,1,False,no root AGENTS.md or CLAUDE.md
+withastro/language-tools,b4bcb4fc02cd960936a5faee6c9cc0ad94fc4c05,2025-11-17T17:23:05+01:00,2026-10-22,,False,6,1,False,no 2026 commit
+volarjs/volar.js,4d4d6c6df14bff46cdb99c3fc2f017c80273d27c,2026-10-22T17:36:48+00:00,2026-10-22,,False,4,1,False,no root AGENTS.md or CLAUDE.md
+react-hook-form/react-hook-form,0f3e977ac0a3b82968bb3f12907088788353769b,2026-10-23T08:17:16+11:00,2026-10-22,,False,6,5,False,no root AGENTS.md or CLAUDE.md
+jaredpalmer/formik,91475adbf33579561e580eceea0c031f4ec2e992,2025-11-10T12:00:46-05:00,2026-10-22,,False,3,1,False,no 2026 commit
+framer/motion,99e7f5aa31e5f55e024b6553cbb3906248eac8de,2026-10-22T16:21:18+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,1,0,False,no pull request workflow
+motiondivision/motion,99e7f5aa31e5f55e024b6553cbb3906248eac8de,2026-10-22T16:21:18+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,1,0,False,no pull request workflow
+greensock/GSAP,13e2b790546426a1a2e0e9b409f3f8dc6d6611f2,2026-04-13T08:08:30-05:00,2026-10-22,,False,0,0,False,no root AGENTS.md or CLAUDE.md
+pmndrs/react-spring,e17c982134c2d62403f8f5b2958efbbcd79de435,2026-10-20T07:33:16+01:00,2026-10-22,CLAUDE.md,False,7,4,True,
+recharts/recharts,14aed3f2f1894f7f491e64f98729ed7542dc7813,2026-10-22T19:57:05+09:00,2026-10-22,AGENTS.md,False,6,3,True,
+plotly/plotly.js,96c9eb33d55f4b3ef7ec177adfcc2f542904bfb2,2026-10-21T19:33:25-06:00,2026-10-22,AGENTS.md,False,5,3,True,
+visgl/deck.gl,ce528a4074ee813ac4f6b9b0e7976935519ac3f7,2026-10-21T13:16:07-07:00,2026-10-22,AGENTS.md,False,4,1,True,
+maplibre/maplibre-gl-js,d7ab82bcd11dd7391807acfee14747f7dc66a096,2026-10-22T22:43:37+03:00,2026-10-22,AGENTS.md,False,5,3,True,
+Leaflet/Leaflet,0f8f2fb008900f05b5b614b6e76a2ea7a426eb9f,2026-10-22T23:17:27+03:00,2026-10-22,,False,1,1,False,no root AGENTS.md or CLAUDE.md
+openlayers/openlayers,73c527cd47863d526fee5e50ccec9831082e61b7,2026-10-22T16:05:31+02:00,2026-10-22,,False,7,3,False,no root AGENTS.md or CLAUDE.md
+nodejs/undici,1f452240899a1bbbfa7cbd64ade03ec11c7cef2c,2026-10-21T17:31:14-07:00,2026-10-22,,False,13,6,False,no root AGENTS.md or CLAUDE.md
+nodejs/node-gyp,e020cdf1d993a35e3a74361f4e4f70598eafadbb,2026-10-20T10:12:42-04:00,2026-10-22,,False,5,3,False,no root AGENTS.md or CLAUDE.md
+inngest/inngest-js,791b0fb96ed5028e603115e39d0d08fbc8294e9c,2026-10-22T22:05:05+01:00,2026-10-22,AGENTS.md;CLAUDE.md,True,6,5,True,
+triggerdotdev/trigger.dev,694312cbd22b99136bc793eacba2041d2510899d,2026-10-22T21:03:22+00:00,2026-10-22,AGENTS.md,False,37,14,True,
+temporalio/sdk-typescript,c57eeb23483eea7a494d4ba74837a540d0fb7d1e,2026-10-22T12:32:08-07:00,2026-10-22,AGENTS.md,False,8,2,True,
+taskforcesh/bullmq,3cd77f97f9afd3b6dfcb4fe0e1310ef660090fad,2026-10-21T20:33:43+00:00,2026-10-22,,False,12,9,False,no root AGENTS.md or CLAUDE.md
+better-auth/better-auth,1cf4b2c8f5bffdbdb101f11a6fefedbab6cf2994,2026-10-22T15:41:48+00:00,2026-10-22,AGENTS.md;CLAUDE.md,True,20,12,True,
+nextauthjs/next-auth,a1a16a5a7780488c7449feece410033f445d0b31,2026-07-22T12:42:18-07:00,2026-10-22,,False,6,3,False,no root AGENTS.md or CLAUDE.md
+clerk/javascript,4210ee12facf53b06c69237557b7620c6ecdc0a8,2026-10-22T14:12:34-07:00,2026-10-22,AGENTS.md;CLAUDE.md,False,18,9,True,
+auth0/nextjs-auth0,9d14a9296bd694cfc0d6e3ffbd611008f452712f,2026-10-22T19:50:05+05:30,2026-10-22,AGENTS.md,False,8,5,True,
+firebase/firebase-js-sdk,af652d924d0509aab3ddcc1d877dd045947d3f6c,2026-10-21T14:57:57-07:00,2026-10-22,AGENTS.md,False,21,15,True,
+aws/aws-cdk,8bd6e53458812174ea08a82193e27e980cd8df14,2026-10-22T18:01:50+00:00,2026-10-22,AGENTS.md;CLAUDE.md,False,40,19,True,
+aws/aws-sdk-js-v3,163a566ffba89915cade6109031c5892ea3193c4,2026-10-22T18:16:57+00:00,2026-10-22,,False,12,6,False,no root AGENTS.md or CLAUDE.md
+pulumi/pulumi,8a99ec577bc354b20c777246ae04815462dc9435,2026-10-22T18:46:43+00:00,2026-10-22,AGENTS.md;CLAUDE.md,True,30,4,False,no root package.json
+cloudflare/workers-sdk,5c909cc20a01f7321752c868cf0a9acedcea155d,2026-10-22T17:49:48+01:00,2026-10-22,AGENTS.md;CLAUDE.md,False,29,18,True,
+cloudflare/workerd,58d87a0010a81465cca15fbfc806e475114bb970,2026-10-22T19:36:50+00:00,2026-10-22,AGENTS.md,False,24,9,True,
+netlify/cli,2101508e1dc4a46b7db3efd6c1dcf8ceb443648f,2026-10-22T18:18:01+02:00,2026-10-22,CLAUDE.md,False,16,12,True,
+vercel/vercel,c628be7835e03a965b93e9cf9e2bd5ac2acbf5eb,2026-09-08T11:09:19-07:00,2026-10-22,AGENTS.md,False,24,4,True,
+withastro/adapters,80b402e5eeaa70ba3fce581f0cd31a9802036c38,2025-02-10T14:14:09+00:00,2026-10-22,,False,7,2,False,no 2026 commit
+stackblitz/bolt.new,eda10b121221b30825a4c16eec5da1fd3eb1eb99,2024-12-17T08:29:27+02:00,2026-10-22,,False,2,2,False,no 2026 commit
+stackblitz-labs/bolt.diy,353b44c8f386aeb15abdf277515d78ff50f7578e,2026-10-14T11:02:40-04:00,2026-10-22,,False,13,8,False,no root AGENTS.md or CLAUDE.md
+refinedev/refine,2352eb5b6539e2f39ad9aef652279ad1dcf2c467,2026-09-10T15:56:33+03:00,2026-10-22,,False,7,4,False,no root AGENTS.md or CLAUDE.md
+marmelab/react-admin,089c9021ad5130e77b718004f94024695373d08b,2026-10-22T14:19:22+02:00,2026-10-22,CLAUDE.md,False,3,2,True,
+react-boilerplate/react-boilerplate,d19099afeff64ecfb09133c06c1cb18c0d40887e,2019-04-18T20:48:40+03:00,2026-10-22,,False,0,0,False,no 2026 commit
+sanity-io/sanity,e20a6affaf7077ecdfd8c1e8c6c9a0b62da14d81,2026-10-22T21:35:31+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,44,22,True,
+TryGhost/Ghost,268846abf3d3b65d33fc61d84200accc6d21382f,2026-10-22T19:05:26+01:00,2026-10-22,AGENTS.md,False,25,8,True,
+hcengineering/platform,9e1ad39218bcbd8a7b3d6ae1eb7750d05014f401,2026-10-22T08:23:48+02:00,2026-10-22,AGENTS.md,False,3,1,False,no root package.json
+nocodb/nocodb,9f89d36464a9d701ff344fd85451b98e30a5a24f,2026-10-22T20:15:47+05:30,2026-10-22,,False,11,6,False,no root AGENTS.md or CLAUDE.md
+baserow/baserow,4049b1a391226688b50c4764d7ee87b98b8f0b21,2026-10-22T16:48:31+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,8,2,False,no root package.json
+appsmithorg/appsmith,b84730952d2e639c666960a859f7695dd65414f2,2026-10-22T17:09:07+05:30,2026-10-22,,False,51,16,False,no root package.json
+ToolJet/ToolJet,ccc37fc4531468b30c6d292ada1c2dcf1dd9224f,2026-10-22T20:59:59+05:30,2026-10-22,AGENTS.md;CLAUDE.md,True,35,16,True,
+Budibase/budibase,897c4bc213fe423ce58c15c2de7574c0e4ba0112,2026-10-22T10:29:55+01:00,2026-10-22,AGENTS.md;CLAUDE.md,False,20,11,True,
+novuhq/novu,894d63ff52526faa9660eb874131d44941c5a823,2026-10-22T22:10:41+02:00,2026-10-22,AGENTS.md,False,44,14,True,
+hoppscotch/hoppscotch,63273f8e599e73f0fb38c0739314e8d46b6bc83d,2026-09-30T12:59:53+06:00,2026-10-22,,False,4,1,False,no root AGENTS.md or CLAUDE.md
+usebruno/bruno,b13fe9276e8e562d9fdb2976a147fb5fbda3c697,2026-10-22T18:44:14+05:30,2026-10-22,,False,7,5,False,no root AGENTS.md or CLAUDE.md
+Kong/insomnia,61922aea77b109d4f479224e38922ea6ee260a4a,2026-10-22T21:56:08+08:00,2026-10-22,AGENTS.md;CLAUDE.md,False,11,6,True,
+logto-io/logto,c347c758367f68ba14a9c0bd76fa18579551600e,2026-10-22T16:18:50+00:00,2026-10-22,AGENTS.md,False,13,6,True,
+zitadel/zitadel,176e2ca2b1fe82c8a8a13175207a943a17cb89bd,2026-10-22T19:13:48+00:00,2026-10-22,AGENTS.md,False,10,4,True,
+openstatusHQ/openstatus,ddb362fcac80c1282b1e6a99f2c0e44b606673a6,2026-10-22T17:31:58+02:00,2026-10-22,AGENTS.md;CLAUDE.md,False,20,7,True,
+trigger-dev/jsonhero-web,,,2026-10-22,,,0,0,False,clone failed
+maybe-finance/maybe,77b5469832758d1cbee1a940f3012a1ae1c74cd3,2025-07-24T18:20:44-04:00,2026-10-22,CLAUDE.md,False,3,1,False,no 2026 commit
+lowcoder-org/lowcoder,81f1134ea4d1d6be720dbcc999b134303e2629b4,2026-10-13T00:31:20+02:00,2026-10-22,,False,15,5,False,no root AGENTS.md or CLAUDE.md
+mendableai/firecrawl,970e0975783fdb91b78566ca5a63c92d0ac33e2b,2026-10-22T14:08:54-07:00,2026-10-22,AGENTS.md;CLAUDE.md,False,33,14,False,no root package.json
+browserbase/stagehand,e7804f4b3625e7f3f05fe05492e7143e210a8bec,2026-10-22T11:23:56-07:00,2026-10-22,AGENTS.md,False,7,3,True,
+browser-use/browser-use,3df5806a0d097a1546d92c49bcf1b28c9972c3bd,2026-10-22T09:59:12-07:00,2026-10-22,AGENTS.md;CLAUDE.md,False,9,4,False,no root package.json
+langfuse/langfuse,c83198b03f6b63e7d57c0daf016bb4d3ab052913,2026-10-22T17:43:21+00:00,2026-10-22,AGENTS.md,False,38,18,True,
+Helicone/helicone,6b057cdaf302c7b79b1f1e99cbf1c26132bd59de,2026-10-19T23:02:37-07:00,2026-10-22,AGENTS.md;CLAUDE.md,False,15,10,True,
+promptfoo/promptfoo,da1d40296e00ae42d5675326ee630875a093ad0d,2026-10-23T04:42:45+08:00,2026-10-22,AGENTS.md,False,19,15,True,
+microsoft/TypeChat,9b4d9e0e9620edb5748d37f202ac43e58c10e28c,2026-10-19T11:24:06-07:00,2026-10-22,,False,4,2,False,no root package.json
+vercel/satori,074f0b38ed0f5d8fa768f709c0bb072b2d6c99e1,2026-10-20T17:06:28+08:00,2026-10-22,,False,2,2,False,no root AGENTS.md or CLAUDE.md
+vercel/commerce,f7521d57d29f0eb3d23c1399cf9bb299d61fcd21,2026-10-19T13:00:02-04:00,2026-10-22,,False,0,0,False,no root AGENTS.md or CLAUDE.md
+shuding/nextra,d6e80e1dd627b781429a6ee989b15ebba688c8ea,2026-06-23T12:02:07-04:00,2026-10-22,,False,3,2,False,no root AGENTS.md or CLAUDE.md
+pacocoursey/cmdk,dd2250ed608443e8f32bafc5fa2d1d07a3746aa3,2025-10-28T21:13:58-07:00,2026-10-22,,False,1,1,False,no 2026 commit
+emilkowalski/sonner,8e4662b39255120b62138312058f5d77c0139a5e,2026-08-10T13:13:03+02:00,2026-10-22,,False,1,1,False,no root AGENTS.md or CLAUDE.md
+vaul-org/vaul,,,2026-10-22,,,0,0,False,clone failed
+tremorlabs/tremor,ca4d588f47820ff3d514d37fa4ee08a4222dec11,2025-10-10T15:08:21+02:00,2026-10-22,,False,1,1,False,no 2026 commit
+unovue/shadcn-vue,de1f76cbb4b319ea26b0dea175dc00c18fce3bd0,2026-10-15T22:59:23+08:00,2026-10-22,,False,5,4,False,no root AGENTS.md or CLAUDE.md
+huntabyte/shadcn-svelte,b10f153250b18abfccf49a06e1c4c68945edffa5,2026-10-22T05:45:11-07:00,2026-10-22,,False,14,6,False,no root AGENTS.md or CLAUDE.md
+ariakit/ariakit,db302b6750c24882a6460fde1edf31e2bc60ee12,2026-10-22T23:04:49+02:00,2026-10-22,,False,12,2,False,no root AGENTS.md or CLAUDE.md
+adobe/react-spectrum,20bb8e5e87b3ee61964a3780326a14a034b5d112,2026-10-22T17:53:18+00:00,2026-10-22,AGENTS.md;CLAUDE.md,False,8,2,True,
+primefaces/primereact,5cd9b145ce7d8b498e745002624ba958f307897e,2026-09-24T14:06:40+01:00,2026-10-22,,False,0,0,False,no root AGENTS.md or CLAUDE.md
+JedWatson/react-select,4b6948078684bee394e09dd8e7cdc2d7f89e0fad,2026-07-16T09:58:10-04:00,2026-10-22,,False,1,0,False,no root AGENTS.md or CLAUDE.md
+floating-ui/floating-ui,19b84980872bf9acf3553827850285709b5c4ed1,2026-10-22T23:16:37+11:00,2026-10-22,,False,4,1,False,no root AGENTS.md or CLAUDE.md
+atlassian/pragmatic-drag-and-drop,ee3b1a48eff8bfc20df308a2ba07d46c1030a551,2026-10-22T02:51:40+00:00,2026-10-22,,False,0,0,False,no root AGENTS.md or CLAUDE.md
+clauderic/dnd-kit,01bc678e93477e56a78aa2244c69b08a96cb0da6,2026-10-15T08:07:32-04:00,2026-10-22,,False,5,4,False,no root AGENTS.md or CLAUDE.md
+xyflow/xyflow,8523d8dd9f1551954bc221dccabd6a3119ef9e22,2026-10-22T10:38:50+02:00,2026-10-22,,False,4,2,False,no root AGENTS.md or CLAUDE.md
+jsonresume/resume-cli,a18c1a614f33a39c021ccc096981aef2ee5dc3f5,2026-06-12T21:44:10+10:00,2026-10-22,,False,3,2,False,no root AGENTS.md or CLAUDE.md
+markedjs/marked,4b7b5b2d1e05d24c85ac2c2fa96bbfe6952e6770,2026-10-20T22:13:53-06:00,2026-10-22,AGENTS.md,False,1,1,True,
+markdown-it/markdown-it,a8c00d474ec9b304fad9b71c16d6fa8b4909279e,2026-10-16T03:27:59+03:00,2026-10-22,,False,2,1,False,no root AGENTS.md or CLAUDE.md
+highlightjs/highlight.js,fc3f06392f189354eed922973635ab9e9268b983,2026-08-30T17:48:34-04:00,2026-10-22,AGENTS.md,False,5,3,True,
+PrismJS/prism,7e435fdd21a64c8c9baad6aae39b1df12cb98727,2026-10-15T14:36:27+02:00,2026-10-22,,False,2,1,False,no root AGENTS.md or CLAUDE.md
+cheeriojs/cheerio,710490a5ca728f611f19ff74685358b681a8d421,2026-10-22T03:23:45+00:00,2026-10-22,,False,9,6,False,no root AGENTS.md or CLAUDE.md
+jsdom/jsdom,89adb92b23d5b0dd9bf8263181783bfde74b2f6d,2026-10-17T16:09:30+09:00,2026-10-22,AGENTS.md;CLAUDE.md,True,2,1,True,
+nodemailer/nodemailer,568fdd4c11eb8c54c890e3f3443f92bcae4df1a5,2026-10-22T19:32:57+03:00,2026-10-22,CLAUDE.md,False,3,1,True,
+resend/react-email,e0561e164e9c28859d24373804e30b364931ee77,2026-10-16T09:34:16-03:00,2026-10-22,,False,11,7,False,no root AGENTS.md or CLAUDE.md
+statelyai/xstate,8f25b68f3953a9dd3c146a76f1f4972aba092a3f,2026-10-19T21:47:10+02:00,2026-10-22,AGENTS.md;CLAUDE.md,True,2,1,True,
+effect-ts/effect,401edaace78116df3bd498912eb5caaddcd80f08,2026-10-23T10:13:16+13:00,2026-10-22,,False,9,3,False,no root AGENTS.md or CLAUDE.md
+gcanti/fp-ts,c0a6472121c67a2b083e62fcff13e7d022e39d8f,2026-04-20T21:55:05+02:00,2026-10-22,,False,1,1,False,no root AGENTS.md or CLAUDE.md
+sinclairzx81/typebox,ed9d84abeaec53af8da0bdc45c107e0eb5189de8,2026-10-22T13:59:50+09:00,2026-10-22,,False,3,1,False,no root AGENTS.md or CLAUDE.md
+fabian-hiller/valibot,2d29dbf04d272341a1e617070bd0b03eda8c4404,2026-10-09T13:26:05+02:00,2026-10-22,AGENTS.md;CLAUDE.md,True,4,3,True,
+ajv-validator/ajv,f177fe323420ccb23e1a79445fd470cbf80aee7c,2026-04-24T14:46:21+01:00,2026-10-22,,False,2,1,False,no root AGENTS.md or CLAUDE.md
+jquense/yup,ff31eee8a2b10c938bb3a22544d9e33957a8cf01,2025-09-22T09:43:22-04:00,2026-10-22,,False,1,1,False,no 2026 commit
+date-fns/tz,9f391a0c7c167277c4bcf9f8d185e21b1dbe8944,2026-05-21T19:09:30+08:00,2026-10-22,,False,0,0,False,no root AGENTS.md or CLAUDE.md
+sindresorhus/execa,e7e0664c25e3a6fa3f2162f3d7f0128a81a4b8f3,2026-10-18T13:24:12+07:00,2026-10-22,,False,1,1,False,no root AGENTS.md or CLAUDE.md
+vercel/pkg,9066ceeb391d9c7ba6aba650109c2fa3f8e088eb,2024-01-02T19:35:22-06:00,2026-10-22,,False,2,1,False,no 2026 commit
+vercel/ncc,cb1f1f058bfa7de4cb63f2411e14a724e714e260,2026-08-12T23:13:38-04:00,2026-10-22,,False,2,2,False,no root AGENTS.md or CLAUDE.md
+egoist/tsup,198479b814f5981032dc0b7cd52c4b9e4b699ac3,2026-10-14T22:41:11+09:00,2026-10-22,,False,4,2,False,no root AGENTS.md or CLAUDE.md
+privatenumber/tsx,4473971f4b3261de253209b148d8fdc43269fcc4,2026-09-24T23:45:22-04:00,2026-10-22,,False,3,2,False,no root AGENTS.md or CLAUDE.md
+TypeStrong/ts-node,ddb05ef23be92a90c3ecac5a0220435c65ebbd2a,2023-12-12T16:46:59+09:00,2026-10-22,,False,3,1,False,no 2026 commit
+wallabyjs/quokka,7869f28acd5e5d2b436a3b8fbb908014f7e9a4ab,2025-04-24T10:07:00+10:00,2026-10-22,,False,0,0,False,no 2026 commit
+knip-dev/knip,,,2026-10-22,,,0,0,False,clone failed
+webpro-nl/knip,3d148393d5129a096a182fab36a873b9f710f388,2026-10-22T22:27:57+02:00,2026-10-22,AGENTS.md;CLAUDE.md,True,6,5,True,
+changesets/changesets,e2ee472cc6c901a0bb29781dac12603f6e4d5215,2026-10-16T21:27:35+00:00,2026-10-22,,False,3,2,False,no root AGENTS.md or CLAUDE.md
+semantic-release/semantic-release,04c1923646eb801cf6f0f90455cf00b78b94fdb7,2026-10-04T01:32:13-05:00,2026-10-22,,False,3,1,False,no root AGENTS.md or CLAUDE.md
+renovatebot/renovate,985282b0df1da83a026b00aaf1811a9c0342fcf0,2026-10-22T16:57:06+00:00,2026-10-22,AGENTS.md;CLAUDE.md,True,21,9,True,
+dependabot/dependabot-core,f03e9aa83c64ee8f7f8406f46fbe671766527fef,2026-10-22T14:55:16-05:00,2026-10-22,,False,19,12,False,no root package.json
+actions/toolkit,0c3a9c332b678ff1e776f93d728a4ad279803abe,2026-10-21T09:58:13-07:00,2026-10-22,,False,8,6,False,no root AGENTS.md or CLAUDE.md
+actions/checkout,f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a,2026-07-20T12:20:47-04:00,2026-10-22,,False,7,4,False,no root AGENTS.md or CLAUDE.md
+actions/setup-node,949feb2413d6458794dcd2491c4babbbce0c15c1,2026-10-07T21:43:26-05:00,2026-10-22,,False,10,7,False,no root AGENTS.md or CLAUDE.md
+github/docs,481d4e35beb53953e277d0b11ba4a18f8c8ade4f,2026-10-22T13:34:04-07:00,2026-10-22,,False,98,59,False,no root AGENTS.md or CLAUDE.md
+primer/react,3a71047af6337f403c556ba6ee726b334cfbff6c,2026-10-21T17:16:19+00:00,2026-10-22,,False,36,15,False,no root AGENTS.md or CLAUDE.md
+github/github-mcp-server,f38526264abb14961b32cea386e38ec6d3cf674f,2026-10-22T13:24:10+02:00,2026-10-22,,False,13,7,False,no root package.json
+withastro/astro.build,bf29f4efe18d70f95aa2ba5390ebd8d348999d97,2026-10-22T14:54:15+00:00,2026-10-22,,False,5,1,False,no root AGENTS.md or CLAUDE.md

@@ -1,0 +1,36 @@
+repo,instr_lines,commands_found_anywhere,note
+facebook/react,13,,no package manager commands in the text
+sveltejs/svelte,15,,no package manager commands in the text
+nuxt/nuxt,11,,no package manager commands in the text
+biomejs/biome,88,,no package manager commands in the text
+rolldown/rolldown,107,,no package manager commands in the text
+vercel/turborepo,38,pnpm install --frozen-lockfile,install only
+microsoft/vscode,5,,no package manager commands in the text
+microsoft/fluentui,119,npm but failed | yarn beachball change | yarn nx show,"changelog tool (beachball) and nx show (project info), plus prose"
+jestjs/jest,3,,no package manager commands in the text
+babel/babel,13,,no package manager commands in the text
+ant-design/ant-design,293,npm 包,prose only
+TanStack/query,10,,no package manager commands in the text
+TanStack/table,46,,no package manager commands in the text
+TanStack/form,10,,no package manager commands in the text
+colinhacks/zod,183,,no package manager commands in the text
+elysiajs/elysia,75,,no package manager commands in the text
+supabase/supabase-js,65,npm alongside the | npm because every | npm install @supabase/ | npm tarball for | npx skills add,install commands and prose
+appwrite/appwrite,335,,no package manager commands in the text
+langchain-ai/langgraphjs,9,,no package manager commands in the text
+modelcontextprotocol/typescript-sdk,14,,no package manager commands in the text
+RooCodeInc/Roo-Code,5,,no package manager commands in the text
+RocketChat/Rocket.Chat,73,,no package manager commands in the text
+PostHog/posthog-js,12,,no package manager commands in the text
+date-fns/date-fns,27,,no package manager commands in the text
+expo/expo,117,npx expo prebuild | npx expo run:android | npx expo run:ios | pnpm android | pnpm changeset | pnpm ios | pnpm run,"dev and native build commands for running the app, changesets"
+callstack/react-native-paper,17,,no package manager commands in the text
+vuejs/router,128,,no package manager commands in the text
+plotly/plotly.js,38,npm run schema,schema generation
+maplibre/maplibre-gl-js,176,,no package manager commands in the text
+temporalio/sdk-typescript,24,pnpm lockfile before | pnpm release:notes --version | pnpm release:prepare VERSION | pnpm update-core,release and dependency update commands
+clerk/javascript,26,pnpm changeset | pnpm changeset:empty,changesets
+marmelab/react-admin,1,,no package manager commands in the text
+logto-io/logto,55,pnpm changeset | pnpm prepack,changesets and prepack
+zitadel/zitadel,130,pnpm audit | pnpm nx show,"nx show (project info) and pnpm audit (dependency security audit, not one of the five categories)"
+browserbase/stagehand,6,,no package manager commands in the text

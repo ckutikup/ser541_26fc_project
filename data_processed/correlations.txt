@@ -1,0 +1,15 @@
+Pearson correlation, pairwise complete repos (lower half only)
+
+                  n_requirements      match_rate       soft_rate  n_pr_run_steps
+n_requirements             1.000                                                
+match_rate                -0.050           1.000                                
+soft_rate                 -0.036          -0.285           1.000                
+n_pr_run_steps             0.096          -0.180           0.208           1.000
+
+Spearman correlation, pairwise complete repos (lower half only)
+
+                  n_requirements      match_rate       soft_rate  n_pr_run_steps
+n_requirements             1.000                                                
+match_rate                -0.159           1.000                                
+soft_rate                  0.042          -0.270           1.000                
+n_pr_run_steps             0.094          -0.094           0.319           1.000

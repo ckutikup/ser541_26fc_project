@@ -1,0 +1,100 @@
+Small made-up repos run through the matching code (wf_dataprocessing.ci_steps, documented_requirements, match).
+
+case: root test vs CI running test only in another package
+  package.json scripts: {'test': 'vitest'}
+  instruction file: pnpm test
+  workflow:
+    on: pull_request
+    jobs:
+      a:
+        runs-on: x
+        steps:
+          - run: pnpm --filter web test
+  result: status=unresolved match_type=- soft=None branch_filtered=None reason=CI runs a narrower or package-level version
+
+case: full test vs CI running only test:unit
+  package.json scripts: {'test': 'vitest', 'test:unit': 'vitest --project unit'}
+  instruction file: pnpm test
+  workflow:
+    on: pull_request
+    jobs:
+      a:
+        runs-on: x
+        steps:
+          - run: pnpm test:unit
+  result: status=unresolved match_type=- soft=None branch_filtered=None reason=CI runs a narrower or package-level version
+
+case: full test vs CI running test on one file
+  package.json scripts: {'test': 'vitest'}
+  instruction file: pnpm test
+  workflow:
+    on: pull_request
+    jobs:
+      a:
+        runs-on: x
+        steps:
+          - run: npm run test -- test/one.test.ts
+  result: status=unresolved match_type=- soft=None branch_filtered=None reason=CI runs a narrower or package-level version
+
+case: combined check, eslint unconditional but tsc conditional
+  package.json scripts: {'check': 'eslint . && tsc --noEmit'}
+  instruction file: pnpm check
+  workflow:
+    on: pull_request
+    jobs:
+      a:
+        runs-on: x
+        steps:
+          - run: npx eslint .
+          - if: needs.x.outputs.y == 'true'
+            run: npx tsc --noEmit
+  result: status=matched match_type=parts soft=True branch_filtered=False reason=-
+
+case: combined check, both parts unconditional
+  package.json scripts: {'check': 'eslint . && tsc --noEmit'}
+  instruction file: pnpm check
+  workflow:
+    on: pull_request
+    jobs:
+      a:
+        runs-on: x
+        steps:
+          - run: npx eslint .
+          - run: npx tsc --noEmit
+  result: status=matched match_type=parts soft=False branch_filtered=False reason=-
+
+case: lint vs an external reusable workflow of unknown purpose
+  package.json scripts: {'lint': 'eslint .'}
+  instruction file: pnpm lint
+  workflow:
+    on: pull_request
+    jobs:
+      shared:
+        uses: org/ci/.github/workflows/shared.yml@v1
+  result: status=unresolved match_type=- soft=None branch_filtered=None reason=CI has a step we can't see into
+
+case: typecheck vs a workflow with a branches-ignore filter
+  package.json scripts: {'typecheck': 'tsc'}
+  instruction file: npm run typecheck
+  workflow:
+    on:
+      pull_request:
+        branches-ignore: ['release-please--**']
+    jobs:
+      a:
+        runs-on: x
+        steps:
+          - run: npm run typecheck
+  result: status=matched match_type=script soft=False branch_filtered=True reason=-
+
+case: lint vs CI with no lint at all
+  package.json scripts: {'lint': 'eslint .', 'test': 'vitest'}
+  instruction file: pnpm lint
+  workflow:
+    on: pull_request
+    jobs:
+      a:
+        runs-on: x
+        steps:
+          - run: pnpm test
+  result: status=missing match_type=- soft=None branch_filtered=None reason=-

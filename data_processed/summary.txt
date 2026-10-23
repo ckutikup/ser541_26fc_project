@@ -1,0 +1,14 @@
+Quantitative features (one row per repository; repos without a value are left out)
+
+feature                n       min       25%    median       75%       max
+n_requirements       138     0.000     0.250     5.000     8.000    30.000
+match_rate           103     0.000     0.250     0.571     0.935     1.000
+soft_rate             87     0.000     0.000     0.500     1.000     1.000
+n_pr_run_steps       138     1.000    22.000    52.000   123.000  1403.000
+
+Qualitative features (one row per documented requirement)
+
+category: 6 categories, n = 775
+  most frequent: test (305)
+  least frequent: combined (13)
+  all: test (305), lint (157), build (144), format (82), typecheck (74), combined (13)

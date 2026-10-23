@@ -1,0 +1,25 @@
+[project]
+name = "agent-instructions-vs-ci"
+version = "0.1.0"
+requires-python = ">=3.13"
+
+[tool.ruff]
+target-version = "py313"
+line-length = 120
+
+[tool.ruff.lint]
+pydocstyle.convention = "google"
+select = [
+    "F",   # pyflakes (default)
+    "E",   # pycodestyle errors (default)
+    "B",   # flake8-bugbear (default)
+    "UP",  # pyupgrade (default)
+    "RUF", # ruff specific rules (default)
+    "N",   # pep8-naming
+    "I",   # sort imports
+    "C4",  # flake8-comprehensions
+    "PTH", # favor pathlib (for portability)
+    "ICN", # flake8-import-conventions
+    "NPY", # numpy rules
+    "PD",  # pandas-vet
+]

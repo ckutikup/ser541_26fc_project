@@ -1,0 +1,776 @@
+repo,kind,target,category,scope,scope_dir,source_file,example,in_root_scripts,status,match_type,n_matching_steps,conditional,allow_failure,path_filtered,branch_filtered,soft,unresolved_reason
+vercel/next.js,script,build,build,root,,AGENTS.md,pnpm build,True,matched,script,34,True,False,False,False,True,
+vercel/next.js,script,build-all,build,root,,AGENTS.md,pnpm build-all,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/next.js,script,test-dev-turbo,test,root,,AGENTS.md,pnpm test-dev-turbo test/path/to/test.ts,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/next.js,script,test-dev-webpack,test,root,,AGENTS.md,pnpm test-dev-webpack test/path/to/test.ts,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/next.js,script,test-start-turbo,test,root,,AGENTS.md,pnpm test-start-turbo test/path/to/test.ts,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/next.js,script,test-start-webpack,test,root,,AGENTS.md,pnpm test-start-webpack test/path/to/test.ts,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/next.js,tool,next,build,root,,AGENTS.md,next build --webpack        # Production build with webpack,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/next.js,script,new-test,test,root,,AGENTS.md,pnpm new-test --args true my-feature e2e,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/next.js,script,lint,lint,root,,AGENTS.md,"pnpm lint              # Full lint (types, prettier, eslint, ast-grep)",True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/next.js,script,lint-fix,lint,root,,AGENTS.md,pnpm lint-fix          # Auto-fix lint issues,True,matched,parts,1,False,False,False,False,False,
+vercel/next.js,script,prettier-fix,format,root,,AGENTS.md,pnpm prettier-fix      # Fix formatting only,True,matched,variant,1,False,False,False,False,False,
+vercel/next.js,script,types,typecheck,root,,AGENTS.md,pnpm types             # TypeScript type checking,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/next.js,tool,prettier,format,root,,AGENTS.md,pnpm prettier --with-node-modules --ignore-path .prettierignore --write <files>,False,matched,tool,1,False,False,False,False,False,
+vercel/next.js,tool,eslint,lint,root,,AGENTS.md,npx eslint --config eslint.config.mjs --fix <files>,False,matched,tool,1,False,False,False,False,False,
+vercel/next.js,script,test-unit,test,root,,AGENTS.md,pnpm test-unit,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/next.js,script,typescript,typecheck,root,,AGENTS.md,pnpm typescript,True,matched,parts,1,False,False,False,False,False,
+vercel/next.js,tool,tsc,typecheck,root,,AGENTS.md,tsc --noEmit,False,matched,tool,1,False,False,False,False,False,
+sveltejs/kit,script,format,format,root,,AGENTS.md,pnpm run format,True,matched,parts,1,True,False,True,False,True,
+sveltejs/kit,script,lint,lint,root,,AGENTS.md,pnpm run lint,True,matched,script,1,True,False,True,False,True,
+sveltejs/kit,script,test:unit,test,sub,@sveltejs/kit,AGENTS.md,pnpm -F @sveltejs/kit test:unit,True,unresolved,,0,,,,,,package-level command
+sveltejs/kit,tool,vitest,test,root,,AGENTS.md,pnpm vitest run path/to/test.spec.js,False,unresolved,,0,,,,,,CI has a step we can't see into
+sveltejs/kit,script,test:kit,test,root,,AGENTS.md,pnpm test:kit,True,unresolved,,0,,,,,,script runs code we can't follow
+sveltejs/kit,script,test,test,sub,{name-of-suite},AGENTS.md,pnpm -F {name-of-suite} test,False,unresolved,,0,,,,,,package-level command
+sveltejs/kit,script,test:others,test,sub,packages/kit/test/apps/basics,AGENTS.md,pnpm test:others,True,unresolved,,0,,,,,,package-level command
+sveltejs/kit,tool,playwright,test,root,,AGENTS.md,pnpm playwright install chromium,False,matched,tool,1,True,False,True,False,True,
+angular/angular,tool,bazel test,test,root,,AGENTS.md,pnpm bazel test //target,False,matched,tool,5,False,False,False,False,False,
+angular/angular-cli,script,build,build,root,,AGENTS.md,pnpm build --local,True,matched,parts,1,False,False,False,False,False,
+angular/angular-cli,tool,bazel test,test,root,,AGENTS.md,pnpm bazel test //target,False,matched,tool,4,False,False,False,False,False,
+withastro/astro,script,format,format,root,,AGENTS.md,pnpm format,True,unresolved,,0,,,,,,CI has a step we can't see into
+withastro/astro,script,lint:ai,lint,root,,AGENTS.md,pnpm lint:ai,True,matched,parts,2,True,False,True,False,True,
+withastro/astro,script,build,build,root,,AGENTS.md,pnpm build,True,matched,script,9,True,False,False,False,True,
+withastro/astro,script,test:types,typecheck,root,,AGENTS.md,pnpm test:types,True,unresolved,,0,,,,,,script runs code we can't follow
+withastro/astro,script,test,test,root,,AGENTS.md,pnpm test,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+withastro/astro,tool,astro check,typecheck,root,,AGENTS.md,astro check,False,unresolved,,0,,,,,,CI has a step we can't see into
+remix-run/react-router,script,test,test,root,,AGENTS.md,pnpm test                                                          # All packages,True,matched,script,1,True,False,True,False,True,
+remix-run/react-router,script,test:integration,test,root,,AGENTS.md,pnpm test:integration --project chromium                                     # Build + test all,True,matched,script,7,True,False,True,False,True,
+remix-run/react-router,script,test:integration:run,test,root,,AGENTS.md,"pnpm test:integration:run --project chromium                                 # Test only, all",True,matched,script,7,True,False,True,False,True,
+remix-run/react-router,script,build,build,root,,AGENTS.md,pnpm build,True,matched,script,8,True,False,True,False,True,
+remix-run/react-router,script,typecheck,typecheck,root,,AGENTS.md,pnpm run typecheck,True,matched,script,1,True,False,True,False,True,
+remix-run/react-router,script,lint,lint,root,,AGENTS.md,pnpm run lint,True,matched,script,1,True,False,True,False,True,
+remix-run/remix,script,lint,lint,root,,AGENTS.md,pnpm run lint,True,matched,script,1,False,False,False,True,False,
+remix-run/remix,script,test:changed,test,root,,AGENTS.md,pnpm run test:changed,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+remix-run/remix,script,typecheck:changed,typecheck,root,,AGENTS.md,pnpm run typecheck:changed,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+remix-run/remix,script,test,test,root,,AGENTS.md,pnpm test,True,matched,script,1,False,False,False,True,False,
+remix-run/remix,script,typecheck,typecheck,root,,AGENTS.md,pnpm run typecheck,True,matched,script,1,False,False,False,True,False,
+remix-run/remix,script,build,build,sub,@remix-run/<package>,AGENTS.md,pnpm --filter @remix-run/<package> run build,True,unresolved,,0,,,,,,package-level command
+remix-run/remix,script,lint:fix,lint,root,,AGENTS.md,pnpm run lint:fix,True,matched,variant,1,False,False,False,True,False,
+remix-run/remix,script,format,format,root,,AGENTS.md,pnpm run format,True,unresolved,,0,,,,,,CI has a step we can't see into
+remix-run/remix,script,format:check,format,root,,AGENTS.md,pnpm run format:check,True,unresolved,,0,,,,,,CI has a step we can't see into
+vitest-dev/vitest,script,test,test,root,,AGENTS.md,pnpm test -- basic.test.ts -t 'expect',True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vitest-dev/vitest,script,build,build,root,,AGENTS.md,pnpm build,True,matched,script,8,False,False,False,False,False,
+vitest-dev/vitest,script,lint,lint,root,,AGENTS.md,pnpm lint,True,matched,script,1,True,False,False,False,True,
+vitest-dev/vitest,script,lint:fix,lint,root,,AGENTS.md,pnpm lint:fix,True,matched,variant,1,True,False,False,False,True,
+vitest-dev/vitest,script,typecheck,typecheck,root,,AGENTS.md,pnpm typecheck,True,matched,script,1,True,False,False,False,True,
+vitest-dev/vitest,script,test:ci,test,root,,AGENTS.md,CI=true pnpm test:ci,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vitest-dev/vitest,script,test:examples,test,root,,AGENTS.md,CI=true pnpm test:examples,True,matched,script,1,True,False,False,False,True,
+vitest-dev/vitest,script,test:browser:playwright,test,root,,AGENTS.md,CI=true pnpm test:browser:playwright,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vitest-dev/vitest,tool,node --test,test,root,,AGENTS.md,node --test,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vitest-dev/vitest,tool,oxlint,lint,root,,AGENTS.md,oxlint --fix,False,matched,tool,1,True,False,False,False,True,
+vitest-dev/vitest,tool,oxfmt,format,root,,AGENTS.md,oxfmt --check,False,matched,tool,1,True,False,False,False,True,
+vitest-dev/vitest,script,typecheck:client,typecheck,sub,packages/ui,AGENTS.md,pnpm -C packages/ui typecheck:client,False,matched,script,1,True,False,False,False,True,
+vitest-dev/vitest,script,knip,lint,root,,AGENTS.md,pnpm knip,True,matched,script,1,False,False,False,False,False,
+webpack/webpack,script,lint:agents,lint,root,,AGENTS.md,yarn lint:agents,True,matched,script,1,False,False,False,True,False,
+webpack/webpack,script,lint,lint,root,,AGENTS.md,yarn lint,True,matched,script,1,False,False,False,True,False,
+webpack/webpack,script,fix,combined,root,,AGENTS.md,yarn fix,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+webpack/webpack,script,test:base,test,root,,AGENTS.md,"yarn test:base --testPathPatterns=""<pattern>""",True,matched,script,1,False,False,False,True,False,
+webpack/webpack,script,test,test,root,,AGENTS.md,yarn test,True,matched,parts,2,False,False,False,True,False,
+webpack/webpack,tool,jest,test,root,,AGENTS.md,yarn jest,False,unresolved,,0,,,,,,CI has a step we can't see into
+webpack/webpack,script,lint:code,lint,root,,AGENTS.md,yarn lint:code,True,unresolved,,0,,,,,,script runs code we can't follow
+webpack/webpack,script,test:size,test,root,,AGENTS.md,yarn test:size,True,matched,script,1,False,False,False,True,False,
+rollup/rollup,script,build:ast-converters,build,root,,AGENTS.md,npm run build:ast-converters,True,matched,script,1,False,False,False,False,False,
+rollup/rollup,script,build:wasm,build,root,,AGENTS.md,npm run build:wasm,True,unresolved,,0,,,,,,CI has a step we can't see into
+rollup/rollup,script,update:js,build,root,,AGENTS.md,npm run update:js,True,matched,parts,5,False,False,False,False,False,
+rollup/rollup,script,update:napi,build,root,,AGENTS.md,npm run update:napi,True,matched,parts,3,True,False,False,False,True,
+rollup/rollup,script,build:quick,build,root,,AGENTS.md,npm run build:quick,True,matched,parts,6,True,False,False,False,True,
+rollup/rollup,script,build:copy-native,build,root,,AGENTS.md,npm run build:copy-native,True,matched,script,2,False,False,False,False,False,
+rollup/rollup,script,build,build,root,,AGENTS.md,npm run build,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+rollup/rollup,script,build:napi,build,root,,AGENTS.md,npm run build:napi,True,matched,script,1,True,False,False,False,True,
+rollup/rollup,script,build:js,build,root,,AGENTS.md,npm run build:js,True,matched,parts,3,False,False,False,False,False,
+rollup/rollup,script,test:only,test,root,,AGENTS.md,npm run test:only,True,matched,script,1,False,False,False,False,False,
+rollup/rollup,script,test,test,root,,AGENTS.md,npm test,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+swc-project/swc,script,build:dev,build,root,,AGENTS.md,pnpm build:dev,True,matched,script,1,True,False,False,False,True,
+oxc-project/oxc,script,test,test,root,,AGENTS.md,pnpm test                              # Test all Node.js bindings,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+oxc-project/oxc,script,build-test,test,root,,AGENTS.md,pnpm run build-test   # Build all NAPI packages,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+oxc-project/oxc,script,test-browser,test,root,,AGENTS.md,pnpm test-browser,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+nrwl/nx,script,test,test,sub,PROJECT_NAME,AGENTS.md,"nx run-many -t test,build,lint -p PROJECT_NAME",True,unresolved,,0,,,,,,package-level command
+nrwl/nx,script,build,build,sub,PROJECT_NAME,AGENTS.md,"nx run-many -t test,build,lint -p PROJECT_NAME",True,unresolved,,0,,,,,,package-level command
+nrwl/nx,script,lint,lint,sub,PROJECT_NAME,AGENTS.md,"nx run-many -t test,build,lint -p PROJECT_NAME",False,unresolved,,0,,,,,,package-level command
+nrwl/nx,script,build,build,recursive,,AGENTS.md,"nx affected -t build,test,lint",True,unresolved,,0,,,,,,package-level command
+nrwl/nx,script,test,test,recursive,,AGENTS.md,"nx affected -t build,test,lint",True,unresolved,,0,,,,,,package-level command
+nrwl/nx,script,lint,lint,recursive,,AGENTS.md,"nx affected -t build,test,lint",False,unresolved,,0,,,,,,package-level command
+nrwl/nx,script,e2e-local,test,recursive,,AGENTS.md,nx affected -t e2e-local,False,unresolved,,0,,,,,,package-level command
+nrwl/nx,tool,oxfmt,format,root,,AGENTS.md,npx oxfmt FILE_NAME,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+lerna/lerna,script,build,build,root,,AGENTS.md,npm run build,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+lerna/lerna,script,e2e,test,recursive,,AGENTS.md,nx e2e <project>,False,unresolved,,0,,,,,,package-level command
+lerna/lerna,script,format:check,format,root,,CLAUDE.md,npm run format:check # run npm run format:write and commit the result if this check fails,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+lerna/lerna,script,lint,lint,root,,CLAUDE.md,npm run lint # run linting across all packages,True,unresolved,,0,,,,,,script runs code we can't follow
+lerna/lerna,script,test,test,root,,CLAUDE.md,npm run test # run all unit tests,True,matched,parts,2,False,False,False,False,False,
+lerna/lerna,script,format:write,format,root,,CLAUDE.md,npm run format:write,True,matched,script,2,True,False,True,True,True,
+lerna/lerna,script,e2e-start-local-registry,test,root,,CLAUDE.md,npm run e2e-start-local-registry,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+lerna/lerna,script,e2e-build-package-publish,test,root,,CLAUDE.md,npm run e2e-build-package-publish,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+pnpm/pnpm,script,compile,build,root,,AGENTS.md,pnpm run compile,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+pnpm/pnpm,script,test,test,root,,AGENTS.md,pnpm test,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+pnpm/pnpm,script,lint,lint,root,,AGENTS.md,pnpm run lint,True,unresolved,,0,,,,,,CI has a step we can't see into
+pnpm/pnpm,tool,tsc,typecheck,root,,AGENTS.md,tsgo --build,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+pnpm/pnpm,script,bundle,build,root,,AGENTS.md,pnpm run bundle,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+pnpm/pnpm,script,lint:prose,lint,root,,AGENTS.md,pnpm lint:prose,True,unresolved,,0,,,,,,script runs code we can't follow
+oven-sh/bun,script,build,build,root,,AGENTS.md,bun run build test foo.test.ts             # debug build,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+oven-sh/bun,script,build:release,build,root,,AGENTS.md,bun run build:release -p 'Bun.version'     # release build,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+oven-sh/bun,script,build:local,build,root,,AGENTS.md,bun run build:local run script.ts          # debug build with local WebKit,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+oven-sh/bun,tool,bun test,test,root,,AGENTS.md,bun test test/integration/bun-types/bun-types.test.ts,False,matched,tool,1,True,False,True,False,True,
+microsoft/playwright,script,build,build,root,,AGENTS.md,npm run build       # Full build,True,matched,script,23,False,False,False,False,False,
+microsoft/playwright,script,flint,lint,root,,AGENTS.md,npm run flint,True,unresolved,,0,,,,,,script runs code we can't follow
+microsoft/playwright,script,ctest,test,root,,AGENTS.md,npm run ctest tests/page/locator-click.spec.ts         # Specific file,True,matched,script,2,True,False,False,True,True,
+microsoft/playwright,script,ctest-mcp,test,root,,AGENTS.md,npm run ctest-mcp snapshot                             # By file name part,True,matched,parts,26,True,False,False,False,True,
+microsoft/playwright,tool,tsc,typecheck,root,,AGENTS.md,tsc --noEmit,False,matched,tool,1,False,False,False,True,False,
+microsoft/playwright,script,test,test,root,,AGENTS.md,"npm run test <filter> -- --project=<chromium,firefix,webkit>",True,matched,script,12,True,False,False,True,True,
+microsoft/playwright,script,ttest,test,root,,AGENTS.md,npm run ttest <filter>,True,matched,script,8,True,False,False,True,True,
+microsoft/playwright,script,test-mcp,test,root,,AGENTS.md,"npm run test-mcp <filter> -- --project=<chromium,firefox,webkit>",True,matched,script,2,True,False,True,True,True,
+cypress-io/cypress,script,test-unit,test,sub,@packages/server,AGENTS.md,yarn workspace @packages/server test-unit -- <path-to-spec>,True,unresolved,,0,,,,,,package-level command
+cypress-io/cypress,script,test-unit,test,sub,@packages/data-context,AGENTS.md,yarn workspace @packages/data-context test-unit -- <path-to-spec>,True,unresolved,,0,,,,,,package-level command
+cypress-io/cypress,script,test-system,test,root,,AGENTS.md,yarn test-system go_spec --browser electron,True,unresolved,,0,,,,,,script runs code we can't follow
+cypress-io/cypress,script,cypress:run,test,root,,AGENTS.md,"yarn cypress:run -- --spec ""path/to/spec.cy.ts""",True,unresolved,,0,,,,,,script runs code we can't follow
+cypress-io/cypress,script,cypress:run:ct,test,root,,AGENTS.md,"yarn cypress:run:ct -- --spec ""path/to/spec.cy.ts""",True,missing,,0,,,,,,
+cypress-io/cypress,script,type-check,typecheck,root,,AGENTS.md,yarn type-check,True,unresolved,,0,,,,,,script runs code we can't follow
+cypress-io/cypress,script,lint,lint,root,,AGENTS.md,yarn lint,True,unresolved,,0,,,,,,script runs code we can't follow
+cypress-io/cypress,script,lint:fix,lint,root,,AGENTS.md,yarn lint:fix,True,unresolved,,0,,,,,,script runs code we can't follow
+cypress-io/cypress,script,build,build,root,,AGENTS.md,yarn build,True,matched,script,2,True,False,False,True,True,
+cypress-io/cypress,script,build-v8-snapshot-dev,build,root,,AGENTS.md,yarn build-v8-snapshot-dev,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+cypress-io/cypress,script,build-v8-snapshot-prod,build,root,,AGENTS.md,yarn build-v8-snapshot-prod,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+cypress-io/cypress,tool,cypress,test,root,,AGENTS.md,cypress open,False,missing,,0,,,,,,
+cypress-io/cypress,script,test,test,root,,AGENTS.md,yarn test --scope <name>,True,unresolved,,0,,,,,,script runs code we can't follow
+cypress-io/cypress,script,health-check,lint,root,,CLAUDE.md,yarn health-check,True,missing,,0,,,,,,
+mochajs/mocha,script,build,build,root,,AGENTS.md,npm run build,True,matched,script,1,True,False,True,True,True,
+mochajs/mocha,script,tsc,typecheck,root,,AGENTS.md,npm run tsc,True,matched,script,1,True,False,True,True,True,
+mochajs/mocha,script,test-smoke,test,root,,AGENTS.md,npm run test-smoke,True,matched,script,1,True,False,True,True,True,
+mochajs/mocha,script,test-node:unit,test,root,,AGENTS.md,npm run test-node:unit,True,unresolved,,0,,,,,,CI has a step we can't see into
+mochajs/mocha,script,test-node:integration,test,root,,AGENTS.md,npm run test-node:integration,True,unresolved,,0,,,,,,CI has a step we can't see into
+mochajs/mocha,script,test-node:interfaces,test,root,,AGENTS.md,npm run test-node:interfaces,True,unresolved,,0,,,,,,CI has a step we can't see into
+mochajs/mocha,script,test-node:reporters,test,root,,AGENTS.md,npm run test-node:reporters,True,unresolved,,0,,,,,,CI has a step we can't see into
+mochajs/mocha,script,test-browser,test,root,,AGENTS.md,npm run test-browser -- --grep bdd,True,matched,script,1,True,False,True,True,True,
+mochajs/mocha,script,format:check,format,root,,AGENTS.md,npm run format:check,True,matched,script,1,False,False,False,True,False,
+mochajs/mocha,script,lint,lint,root,,AGENTS.md,npm run lint,True,matched,script,1,True,False,True,True,True,
+mochajs/mocha,script,test-node,test,root,,AGENTS.md,npm run test-node,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+mochajs/mocha,tool,playwright,test,root,,AGENTS.md,playwright test,False,matched,tool,1,True,False,True,True,True,
+mochajs/mocha,script,lint:code,lint,root,,AGENTS.md,npm run lint:code,True,matched,script,1,True,False,True,True,True,
+mochajs/mocha,tool,astro check,typecheck,root,,AGENTS.md,astro check,False,unresolved,,0,,,,,,CI has a step we can't see into
+eslint/eslint,script,test,test,root,,AGENTS.md,"npm test                 # full suite: rule-file checks, mocha + coverage thresholds, fuzzer, license check",True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+eslint/eslint,script,test:cli,test,root,,AGENTS.md,npm run test:cli tests/lib/rules/no-undef.js   # run a single test file (alias for local mocha),True,unresolved,,0,,,,,,CI has a step we can't see into
+eslint/eslint,script,lint,lint,root,,AGENTS.md,"npm run lint             # lint everything (JS, docs JS, docs Markdown, rule types, config files)",True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+eslint/eslint,script,lint:fix,lint,root,,AGENTS.md,npm run lint:fix,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+eslint/eslint,script,fmt,format,root,,AGENTS.md,npm run fmt              # prettier --write . (prettier is the formatter,True,matched,variant,1,False,False,False,True,False,
+eslint/eslint,tool,eslint,lint,root,,AGENTS.md,eslint does not handle style here),False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+eslint/eslint,script,test:types,typecheck,root,,AGENTS.md,npm run test:types       # tsc against tests/lib/types,True,matched,script,2,False,False,False,True,False,
+eslint/eslint,script,test:browser,test,root,,AGENTS.md,npm run test:browser     # cypress against the webpack bundle,True,unresolved,,0,,,,,,script runs code we can't follow
+eslint/eslint,script,test:performance,test,root,,AGENTS.md,npm run test:performance,True,unresolved,,0,,,,,,script runs code we can't follow
+eslint/eslint,script,lint:docs:rule-examples,lint,root,,AGENTS.md,npm run lint:docs:rule-examples,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+storybookjs/storybook,script,fmt:write,format,sub,code,AGENTS.md,yarn fmt:write,True,unresolved,,0,,,,,,package-level command
+mui/material-ui,script,build,build,sub,@mui/material,AGENTS.md,pnpm -F @mui/material build               # Build a specific package,True,unresolved,,0,,,,,,package-level command
+mui/material-ui,script,release:build,build,root,,AGENTS.md,pnpm release:build            # Build all packages (except docs),True,matched,script,2,True,False,True,False,True,
+mui/material-ui,script,docs:build,build,root,,AGENTS.md,pnpm docs:build               # Build documentation site,True,matched,script,1,True,False,True,False,True,
+mui/material-ui,script,test:unit,test,root,,AGENTS.md,pnpm test:unit                # Run all unit tests (jsdom),True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/material-ui,script,test:browser,test,root,,AGENTS.md,"pnpm test:browser             # Run tests in real browsers (Chrome, Firefox, WebKit)",True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/material-ui,script,test:e2e,test,root,,AGENTS.md,pnpm test:e2e                 # End-to-end tests,True,unresolved,,0,,,,,,script runs code we can't follow
+mui/material-ui,script,test:regressions,test,root,,AGENTS.md,pnpm test:regressions         # Visual regression tests,True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/material-ui,script,prettier,format,root,,AGENTS.md,pnpm prettier                 # Format staged changes,True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/material-ui,script,eslint,lint,root,,AGENTS.md,pnpm eslint                   # Lint with cache,True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/material-ui,script,test:regressions:server,test,root,,AGENTS.md,pnpm test:regressions:server,True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/material-ui,script,test:regressions:run,test,root,,AGENTS.md,pnpm test:regressions:run -t '/docs-components-buttons/'              # one slug,True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/mui-x,script,eslint,lint,root,,AGENTS.md,pnpm eslint,True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/mui-x,script,eslint:fix,lint,root,,AGENTS.md,pnpm eslint:fix # Auto-fix issues,True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/mui-x,script,prettier,format,root,,AGENTS.md,pnpm prettier # Format changed files (compared to master),True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/mui-x,script,prettier:all,format,root,,AGENTS.md,pnpm prettier:all # Format all files,True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/mui-x,script,stylelint,lint,root,,AGENTS.md,pnpm stylelint # when editing CSS/style files,True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/mui-x,script,test:unit,test,root,,AGENTS.md,"pnpm test:unit --project ""x-data-grid"" --run # exact match",True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/mui-x,script,test:browser,test,root,,AGENTS.md,"pnpm test:browser --project ""x-data-grid"" --run # exact match",True,unresolved,,0,,,,,,CI has a step we can't see into
+mui/mui-x,script,docs:typescript:formatted,format,root,,AGENTS.md,pnpm docs:typescript:formatted,True,unresolved,,0,,,,,,script runs code we can't follow
+mui/mui-x,script,valelint,lint,root,,AGENTS.md,pnpm valelint,True,matched,parts,1,False,False,False,False,False,
+chakra-ui/chakra-ui,script,build,build,root,,CLAUDE.md,pnpm build              # Build all packages,True,matched,script,1,False,False,False,True,False,
+chakra-ui/chakra-ui,script,build:fast,build,root,,CLAUDE.md,pnpm build:fast         # Fast build (no type checking),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+chakra-ui/chakra-ui,script,test,test,root,,CLAUDE.md,pnpm test               # Run Vitest tests,True,matched,script,1,False,False,False,True,False,
+chakra-ui/chakra-ui,script,typecheck,typecheck,root,,CLAUDE.md,pnpm typecheck          # TypeScript type checking,True,matched,script,1,False,False,False,True,False,
+chakra-ui/chakra-ui,script,build:tokens,build,root,,CLAUDE.md,pnpm build:tokens       # Generate TypeScript types from tokens,True,matched,script,1,False,False,False,True,False,
+chakra-ui/chakra-ui,script,build:tokens-dev,build,root,,CLAUDE.md,pnpm build:tokens-dev   # Generate tokens locally,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+chakra-ui/chakra-ui,script,lint,lint,root,,CLAUDE.md,pnpm lint               # ESLint,True,matched,script,1,False,False,False,True,False,
+chakra-ui/chakra-ui,script,format:check,format,root,,CLAUDE.md,pnpm format:check       # Prettier check,True,matched,script,1,False,False,False,True,False,
+chakra-ui/chakra-ui,script,format:write,format,root,,CLAUDE.md,pnpm format:write       # Prettier format,True,matched,variant,1,False,False,False,True,False,
+radix-ui/primitives,script,lint,lint,root,,AGENTS.md,pnpm lint         # Lint the project,True,matched,script,1,False,False,False,True,False,
+radix-ui/primitives,script,format,format,root,,AGENTS.md,pnpm format       # Format the project,True,unresolved,,0,,,,,,CI has a step we can't see into
+radix-ui/primitives,script,types:check,typecheck,root,,AGENTS.md,pnpm types:check  # Type check the project,True,unresolved,,0,,,,,,script runs code we can't follow
+radix-ui/primitives,script,test,test,root,,AGENTS.md,pnpm test         # Run tests,True,matched,parts,1,False,False,False,True,False,
+radix-ui/primitives,script,build,build,root,,AGENTS.md,pnpm build        # Build the project,True,matched,parts,1,False,False,False,True,False,
+radix-ui/primitives,script,format:check,format,root,,AGENTS.md,pnpm format:check,True,unresolved,,0,,,,,,CI has a step we can't see into
+mantinedev/mantine,script,typecheck,typecheck,root,,AGENTS.md,npm run typecheck,True,matched,script,1,False,False,False,True,False,
+mantinedev/mantine,tool,oxlint,lint,root,,AGENTS.md,npx oxlint -c oxlint.config.mjs path/to/changed/files,False,matched,tool,1,False,False,False,True,False,
+mantinedev/mantine,script,format:write:files,format,root,,AGENTS.md,npm run format:write:files path/to/changed/files,True,matched,parts,1,False,False,False,True,False,
+mantinedev/mantine,script,build,build,root,,AGENTS.md,npm run build,True,matched,script,1,False,False,False,True,False,
+mantinedev/mantine,script,jest,test,root,,AGENTS.md,npm run jest @mantine/charts,True,matched,script,1,False,False,False,True,False,
+mantinedev/mantine,script,stylelint,lint,root,,AGENTS.md,npm run stylelint,True,matched,script,1,False,False,False,True,False,
+TanStack/router,script,format,format,root,,AGENTS.md,pnpm format,True,matched,script,1,True,False,False,False,True,
+TanStack/router,script,test,test,root,,AGENTS.md,pnpm test,True,matched,parts,2,False,False,False,False,False,
+prisma/prisma,script,build,build,root,,AGENTS.md,pnpm build                 # Build via Turbo,True,matched,script,11,False,False,False,False,False,
+prisma/prisma,script,test:packages,test,root,,AGENTS.md,pnpm test:packages         # Run package tests (cheapest healthy-workspace signal),True,matched,parts,2,True,True,False,False,True,
+prisma/prisma,script,test:integration,test,root,,AGENTS.md,"pnpm test:integration      # Integration tests (PGlite + mongodb-memory-server, no external DB)",True,matched,script,1,True,False,False,False,True,
+prisma/prisma,script,test:e2e,test,root,,AGENTS.md,pnpm test:e2e              # E2E tests (also self-contained),True,matched,script,1,True,False,False,False,True,
+prisma/prisma,script,test:all,test,root,,AGENTS.md,pnpm test:all              # Everything,True,matched,parts,5,True,True,False,False,True,
+prisma/prisma,script,coverage:packages,combined,root,,AGENTS.md,pnpm coverage:packages     # Coverage (packages only),True,matched,script,1,True,True,False,False,True,
+prisma/prisma,script,lint:deps,lint,root,,AGENTS.md,"pnpm lint:deps             # Validate layering/imports — fix violations, never bypass",True,matched,script,1,False,False,False,False,False,
+prisma/prisma,script,fixtures:check,build,root,,AGENTS.md,pnpm fixtures:check        # Use this rather than ad-hoc emit-and-diff,True,matched,script,1,True,False,False,False,True,
+prisma/prisma,script,lint:skills,lint,root,,AGENTS.md,pnpm lint:skills,True,matched,script,1,False,False,False,False,False,
+prisma/prisma,script,lint:rules:symlinks,lint,root,,AGENTS.md,pnpm lint:rules:symlinks,True,matched,script,1,False,False,False,False,False,
+prisma/prisma,script,typecheck,typecheck,root,,AGENTS.md,pnpm typecheck,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+prisma/prisma,script,test,test,root,,AGENTS.md,pnpm test,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+apollographql/apollo-client,script,build,build,root,,CLAUDE.md,npm run build,True,matched,script,3,False,False,False,False,False,
+apollographql/apollo-client,script,test,test,root,,CLAUDE.md,npm test,True,unresolved,,0,,,,,,script runs code we can't follow
+apollographql/apollo-client,script,test:type-benches,test,root,,CLAUDE.md,npm run test:type-benches,True,missing,,0,,,,,,
+apollographql/apollo-client,script,test:memory,test,root,,CLAUDE.md,npm run test:memory,True,unresolved,,0,,,,,,script runs code we can't follow
+apollographql/apollo-client,script,typecheck,typecheck,root,,CLAUDE.md,npm run typecheck,True,unresolved,,0,,,,,,script runs code we can't follow
+apollographql/apollo-client,script,lint,lint,root,,CLAUDE.md,npm run lint,True,missing,,0,,,,,,
+apollographql/apollo-client,script,format,format,root,,CLAUDE.md,npm run format,True,matched,script,1,True,False,False,False,True,
+apollographql/apollo-client,script,check:format,format,root,,CLAUDE.md,npm run check:format,True,matched,parts,1,True,False,False,False,True,
+apollographql/apollo-client,script,knip,lint,root,,CLAUDE.md,npm run knip,True,missing,,0,,,,,,
+supabase/supabase,script,test:studio,test,root,,AGENTS.md,pnpm test:studio             # Studio unit tests (vitest),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+supabase/supabase,script,e2e,test,root,,AGENTS.md,pnpm e2e                     # Studio E2E tests (playwright),True,matched,script,1,True,False,False,False,True,
+supabase/supabase,script,build,build,root,,AGENTS.md,pnpm build --filter=studio   # build Studio,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+supabase/supabase,script,lint,lint,root,,AGENTS.md,pnpm lint --filter=studio    # lint Studio,True,matched,script,1,False,False,False,True,False,
+supabase/supabase,script,typecheck,typecheck,root,,AGENTS.md,pnpm typecheck               # typecheck all packages,True,matched,script,1,False,False,False,True,False,
+supabase/supabase,script,format,format,root,,AGENTS.md,pnpm format                  # Prettier write (check: pnpm test:prettier),True,matched,script,1,True,False,False,False,True,
+directus/directus,script,build,build,root,,AGENTS.md,pnpm build,True,matched,script,6,True,False,False,False,True,
+directus/directus,script,test,test,sub,app,AGENTS.md,pnpm test                           # Run all unit tests,True,unresolved,,0,,,,,,package-level command
+directus/directus,script,test,test,sub,@directus/api,AGENTS.md,pnpm --filter @directus/api test    # Test specific package,True,unresolved,,0,,,,,,package-level command
+directus/directus,script,test:watch,test,sub,api,AGENTS.md,pnpm test:watch           # Watch mode in package,False,unresolved,,0,,,,,,package-level command
+directus/directus,script,test:coverage,test,sub,api,AGENTS.md,pnpm test:coverage                  # Coverage report,True,unresolved,,0,,,,,,package-level command
+directus/directus,script,test,test,sub,tests/e2e,AGENTS.md,pnpm test              # Against sqlite,True,unresolved,,0,,,,,,package-level command
+directus/directus,tool,vitest,test,sub,tests/e2e,AGENTS.md,pnpm vitest --project postgres   # Against a specific database,False,unresolved,,0,,,,,,package-level command
+directus/directus,script,lint,lint,root,,AGENTS.md,pnpm lint         # ESLint - checks JavaScript/TypeScript code,True,matched,parts,1,True,False,False,False,True,
+directus/directus,script,lint:style,lint,root,,AGENTS.md,pnpm lint:style   # Stylelint - checks CSS/SCSS/Vue styles,True,matched,parts,1,True,False,False,False,True,
+directus/directus,script,format,format,root,,AGENTS.md,pnpm format       # Prettier - checks code formatting,True,matched,parts,1,True,False,False,False,True,
+directus/directus,tool,prettier,format,root,,AGENTS.md,prettier --cache --write .,False,matched,tool,1,True,False,False,False,True,
+strapi/strapi,script,build,build,root,,AGENTS.md,yarn build              # all packages (code + types),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+strapi/strapi,script,build:code,build,root,,AGENTS.md,yarn build:code         # faster — skips .d.ts generation,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+strapi/strapi,script,test:unit,test,root,,AGENTS.md,yarn test:unit,True,matched,parts,1,True,False,False,False,True,
+strapi/strapi,script,test:unit:watch,test,root,,AGENTS.md,yarn test:unit:watch,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+strapi/strapi,script,test:unit:update,test,root,,AGENTS.md,yarn test:unit:update         # update snapshots,True,matched,parts,1,True,False,False,False,True,
+strapi/strapi,script,test:front,test,root,,AGENTS.md,yarn test:front              # runs with IS_EE=true (EE features enabled),True,matched,parts,1,True,False,False,False,True,
+strapi/strapi,script,test:front:ce,test,root,,AGENTS.md,yarn test:front:ce           # runs with IS_EE=false (Community Edition only),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+strapi/strapi,script,test:front:update,test,root,,AGENTS.md,yarn test:front:update       # update snapshots (EE),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+strapi/strapi,script,test:front:update:ce,test,root,,AGENTS.md,yarn test:front:update:ce    # update snapshots (CE),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+strapi/strapi,script,test:ts,test,root,,AGENTS.md,yarn test:ts                 # all packages + front + back,True,matched,parts,3,True,False,False,False,True,
+strapi/strapi,script,test:api,test,root,,AGENTS.md,yarn test:api                # SQLite,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+strapi/strapi,script,test:cli,test,root,,AGENTS.md,yarn test:cli,True,matched,script,1,True,False,False,False,True,
+strapi/strapi,script,test:cli:debug,test,root,,AGENTS.md,yarn test:cli:debug          # with debug output,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+strapi/strapi,script,test:cli:update,test,root,,AGENTS.md,yarn test:cli:update         # update snapshots,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+strapi/strapi,tool,playwright,test,root,,AGENTS.md,yarn playwright install chromium webkit          # one-time browser install,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+strapi/strapi,script,test:e2e,test,root,,AGENTS.md,yarn test:e2e --setup --concurrency=1            # run all domains sequentially,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+strapi/strapi,script,lint,lint,root,,AGENTS.md,yarn lint,True,matched,parts,2,False,False,False,False,False,
+strapi/strapi,script,prettier:check,format,root,,AGENTS.md,yarn prettier:check,True,matched,script,1,False,False,False,False,False,
+strapi/strapi,script,lint:fix,lint,root,,AGENTS.md,yarn lint:fix       # auto-fix,True,matched,parts,1,False,False,False,False,False,
+strapi/strapi,script,format,format,root,,AGENTS.md,"yarn format         # Prettier (2-space indent, single quotes, semicolons, trailing commas, arrow parens, 100-char width",True,matched,parts,1,False,False,False,False,False,
+strapi/strapi,script,test:generate-app,test,root,,AGENTS.md,yarn test:generate-app,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+payloadcms/payload,script,build:core,build,root,,AGENTS.md,pnpm run build:core,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+payloadcms/payload,script,build,build,root,,AGENTS.md,pnpm run build,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+payloadcms/payload,script,build:all,build,root,,AGENTS.md,pnpm run build:all,True,matched,script,13,True,False,False,False,True,
+payloadcms/payload,script,build:db-mongodb,build,root,,AGENTS.md,pnpm run build:db-mongodb,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+payloadcms/payload,script,build:ui,build,root,,AGENTS.md,pnpm run build:ui,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+payloadcms/payload,script,docker:test,test,root,,AGENTS.md,pnpm docker:test,True,matched,parts,5,False,False,False,False,True,
+payloadcms/payload,script,test,test,root,,AGENTS.md,pnpm run test,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+payloadcms/payload,script,test:int,test,root,,AGENTS.md,pnpm run test:int,True,matched,script,1,True,False,False,False,True,
+payloadcms/payload,script,test:int:postgres,test,root,,AGENTS.md,pnpm run test:int:postgres,True,matched,parts,3,True,False,False,False,True,
+payloadcms/payload,script,test:e2e,test,root,,AGENTS.md,pnpm run test:e2e,True,matched,parts,5,False,False,False,False,True,
+payloadcms/payload,script,test:unit,test,root,,AGENTS.md,pnpm run test:unit,True,matched,script,1,True,False,False,False,True,
+payloadcms/payload,script,test:visual:update,test,root,,AGENTS.md,pnpm test:visual:update,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+payloadcms/payload,script,test:visual,test,root,,AGENTS.md,pnpm test:visual,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+payloadcms/payload,script,lint,lint,root,,AGENTS.md,pnpm run lint,True,matched,script,1,False,False,False,False,False,
+payloadcms/payload,script,lint:fix,lint,root,,AGENTS.md,pnpm run lint:fix,True,matched,variant,1,False,False,False,False,False,
+payloadcms/payload,tool,oxlint,lint,root,,AGENTS.md,pnpm oxlint <paths>,False,matched,tool,1,False,False,False,False,False,
+payloadcms/payload,script,format,format,root,,AGENTS.md,pnpm run format,True,matched,variant,1,False,False,False,False,False,
+payloadcms/payload,script,format:check,format,root,,AGENTS.md,pnpm run format:check,True,matched,script,1,False,False,False,False,False,
+payloadcms/payload,script,lint:css,lint,root,,AGENTS.md,pnpm run lint:css,True,matched,script,1,False,False,False,False,False,
+payloadcms/payload,script,prepare-run-test-against-prod,test,root,,AGENTS.md,pnpm prepare-run-test-against-prod,True,matched,parts,19,True,False,False,False,True,
+medusajs/medusa,script,build,build,root,,AGENTS.md,yarn build,True,matched,script,17,True,False,False,False,True,
+medusajs/medusa,script,test,test,root,,AGENTS.md,yarn test,True,matched,script,1,False,False,False,True,False,
+medusajs/medusa,script,test:integration:packages,test,root,,AGENTS.md,yarn test:integration:packages,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+medusajs/medusa,script,test:integration:http,test,root,,AGENTS.md,yarn test:integration:http,True,matched,script,1,False,False,False,True,False,
+medusajs/medusa,script,test:integration:modules,test,root,,AGENTS.md,yarn test:integration:modules,True,matched,script,1,False,False,False,True,False,
+calcom/cal.com,script,type-check:ci,typecheck,root,,AGENTS.md,yarn type-check:ci --force  # Type check (always run before pushing),True,matched,script,1,True,False,False,True,True,
+calcom/cal.com,tool,biome,lint,root,,AGENTS.md,yarn biome check --write .  # Lint and format,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+calcom/cal.com,script,test,test,root,,AGENTS.md,TZ=UTC yarn test            # Run unit tests,True,matched,script,3,True,False,False,True,True,
+calcom/cal.com,script,lint:fix,lint,root,,AGENTS.md,yarn lint:fix,True,matched,variant,1,True,False,False,True,True,
+n8n-io/n8n,script,build,build,root,,AGENTS.md,pnpm build > build.log 2>&1,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+n8n-io/n8n,script,agent:test,test,root,,AGENTS.md,pnpm agent:test,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+n8n-io/n8n,script,agent:playwright,test,root,,AGENTS.md,pnpm agent:playwright,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+n8n-io/n8n,script,agent:lint,lint,root,,AGENTS.md,pnpm agent:lint,True,unresolved,,0,,,,,,script runs code we can't follow
+n8n-io/n8n,script,agent:typecheck,typecheck,root,,AGENTS.md,pnpm agent:typecheck,True,unresolved,,0,,,,,,script runs code we can't follow
+n8n-io/n8n,script,lint,lint,root,,AGENTS.md,pnpm lint,True,unresolved,,0,,,,,,script runs code we can't follow
+n8n-io/n8n,script,test,test,root,,AGENTS.md,pnpm test <test-file> --maxWorkers=1,True,matched,script,1,True,False,False,False,True,
+n8n-io/n8n,script,test:local,test,sub,n8n-playwright,AGENTS.md,pnpm --filter=n8n-playwright test:local,False,unresolved,,0,,,,,,package-level command
+langchain-ai/langchainjs,script,build,build,sub,@langchain/core,AGENTS.md,pnpm --filter @langchain/core build,True,unresolved,,0,,,,,,package-level command
+langchain-ai/langchainjs,script,build,build,sub,langchain,AGENTS.md,pnpm --filter langchain build,True,unresolved,,0,,,,,,package-level command
+langchain-ai/langchainjs,script,lint,lint,root,,AGENTS.md,pnpm lint,True,matched,script,1,True,False,True,False,True,
+langchain-ai/langchainjs,script,format,format,root,,AGENTS.md,pnpm format        # Fix formatting,True,matched,variant,1,True,False,True,False,True,
+langchain-ai/langchainjs,script,format:check,format,root,,AGENTS.md,pnpm format:check  # Check only,True,matched,script,1,True,False,True,False,True,
+langchain-ai/langchainjs,script,test,test,sub,langchain,AGENTS.md,pnpm --filter langchain test,True,unresolved,,0,,,,,,package-level command
+langchain-ai/langchainjs,script,test,test,sub,@langchain/core,AGENTS.md,pnpm --filter @langchain/core test,True,unresolved,,0,,,,,,package-level command
+langchain-ai/langchainjs,script,test:integration,test,sub,langchain,AGENTS.md,pnpm --filter langchain test:integration,False,unresolved,,0,,,,,,package-level command
+langchain-ai/langchainjs,script,test:single,test,sub,<package>,AGENTS.md,pnpm --filter <package> test:single <path-to-test>,False,unresolved,,0,,,,,,package-level command
+langchain-ai/langchainjs,script,test:watch,test,sub,@langchain/core,AGENTS.md,pnpm --filter @langchain/core test:watch,False,unresolved,,0,,,,,,package-level command
+langchain-ai/langchainjs,script,lint:dpdm,lint,sub,@langchain/core,AGENTS.md,pnpm --filter @langchain/core lint:dpdm,False,unresolved,,0,,,,,,package-level command
+vercel/ai,script,build,build,root,,AGENTS.md,pnpm build          # Build all packages,True,matched,parts,1,False,False,False,False,False,
+vercel/ai,script,type-check:full,typecheck,root,,AGENTS.md,pnpm type-check:full    # Run from workspace root,True,matched,script,1,False,False,False,False,False,
+vercel/ai,script,test,test,root,,AGENTS.md,pnpm test,True,matched,parts,1,False,False,False,False,False,
+vercel/ai,script,build:watch,build,root,,AGENTS.md,pnpm build:watch,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/ai,script,test:node,test,root,,AGENTS.md,pnpm test:node,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/ai,script,test:edge,test,root,,AGENTS.md,pnpm test:edge,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/ai,script,test:watch,test,root,,AGENTS.md,pnpm test:watch,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+openai/openai-node,script,lint,lint,root,,AGENTS.md,pnpm lint,True,unresolved,,0,,,,,,script runs code we can't follow
+openai/openai-node,tool,tsc,typecheck,root,,AGENTS.md,pnpm exec tsc,False,matched,tool,1,True,False,False,False,True,
+openai/openai-node,script,build,build,root,,AGENTS.md,pnpm build,True,matched,script,3,True,False,False,False,True,
+anthropics/anthropic-sdk-typescript,script,test:ecosystem,test,root,,CLAUDE.md,pnpm test:ecosystem,True,matched,script,1,True,False,False,True,True,
+modelcontextprotocol/inspector,script,build,build,root,,AGENTS.md,npm run build                    # web → cli → tui → launcher,True,unresolved,,0,,,,,,script runs code we can't follow
+modelcontextprotocol/inspector,script,verify:bundle-externals,build,root,,AGENTS.md,npm run verify:bundle-externals,True,unresolved,,0,,,,,,script runs code we can't follow
+modelcontextprotocol/inspector,script,format,format,root,,AGENTS.md,npm run format,True,unresolved,,0,,,,,,script runs code we can't follow
+modelcontextprotocol/inspector,script,verify:typecheck-coverage,typecheck,root,,AGENTS.md,npm run verify:typecheck-coverage,True,unresolved,,0,,,,,,script runs code we can't follow
+modelcontextprotocol/inspector,tool,node --test,test,root,,AGENTS.md,node --test,False,missing,,0,,,,,,
+modelcontextprotocol/inspector,script,verify:test-timeouts,test,root,,AGENTS.md,npm run verify:test-timeouts,True,unresolved,,0,,,,,,script runs code we can't follow
+modelcontextprotocol/inspector,script,validate,combined,root,,AGENTS.md,npm run validate,True,unresolved,,0,,,,,,script runs code we can't follow
+modelcontextprotocol/inspector,tool,eslint,lint,root,,AGENTS.md,eslint .,False,missing,,0,,,,,,
+modelcontextprotocol/inspector,tool,tsc,typecheck,root,,AGENTS.md,tsc -b,False,missing,,0,,,,,,
+modelcontextprotocol/servers,script,build,build,root,,AGENTS.md,npm run build                           # every workspace,True,missing,,0,,,,,,
+modelcontextprotocol/servers,script,test,test,root,,AGENTS.md,npm test -w src/<server>                # one workspace (vitest),True,missing,,0,,,,,,
+modelcontextprotocol/servers,script,validate,combined,root,,AGENTS.md,npm run validate,True,unresolved,,0,,,,,,script runs code we can't follow
+modelcontextprotocol/servers,script,format,format,root,,AGENTS.md,npm run format,True,missing,,0,,,,,,
+cline/cline,script,build:sdk,build,root,,AGENTS.md,bun run build:sdk,True,matched,script,3,True,False,False,False,True,
+cline/cline,script,build:webview,build,root,,AGENTS.md,bun run build:webview,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+cline/cline,script,esbuild.mjs,build,root,,AGENTS.md,bun esbuild.mjs,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+cline/cline,script,test:unit,test,root,,AGENTS.md,bun run test:unit,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+cline/cline,script,test:integration,test,root,,AGENTS.md,bun run test:integration,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+cline/cline,script,test:e2e,test,root,,AGENTS.md,bun run test:e2e,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+cline/cline,script,typecheck,typecheck,root,,AGENTS.md,bun run typecheck,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+cline/cline,script,test:chat-ui,test,root,,AGENTS.md,bun run test:chat-ui,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sst/opencode,script,check,combined,root,,AGENTS.md,bun run check,True,matched,script,1,False,False,False,True,False,
+sst/opencode,script,typecheck,typecheck,root,,AGENTS.md,bun typecheck,True,matched,script,1,False,False,False,True,False,
+sst/sst,script,build:platform,build,root,,AGENTS.md,bun run build:platform,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sst/sst,script,build:cli,build,root,,AGENTS.md,bun run build:cli,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sst/sst,script,test:cli,test,root,,AGENTS.md,bun run test:cli,True,missing,,0,,,,,,
+sst/sst,script,typecheck,typecheck,root,,AGENTS.md,bun run typecheck,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+mastra-ai/mastra,script,build,build,recursive,,AGENTS.md,pnpm turbo build --filter,True,unresolved,,0,,,,,,package-level command
+Kilo-Org/kilocode,tool,bun test,test,root,,AGENTS.md,bun test,False,matched,tool,1,True,False,False,False,True,
+Kilo-Org/kilocode,script,script/build.ts,build,root,,AGENTS.md,bun run script/build.ts --single --skip-install,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+Kilo-Org/kilocode,tool,knip,lint,root,,AGENTS.md,bun run knip,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+Kilo-Org/kilocode,script,lint,lint,root,,AGENTS.md,bun run lint,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+Kilo-Org/kilocode,script,typecheck,typecheck,root,,AGENTS.md,bun run typecheck,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+Kilo-Org/kilocode,script,test:unit,test,root,,AGENTS.md,bun run test:unit,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+Kilo-Org/kilocode,script,test,test,root,,AGENTS.md,bun run test,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+Kilo-Org/kilocode,script,compile,build,root,,AGENTS.md,bun run compile,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+lobehub/lobe-chat,script,type-check,typecheck,root,,AGENTS.md,bun run type-check,True,matched,script,2,True,False,False,False,True,
+lobehub/lobe-chat,script,test,test,root,,AGENTS.md,bun run test,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+lobehub/lobe-chat,script,tsconfig.type-check.json,typecheck,root,,AGENTS.md,bun --check --tsconfig-override tsconfig.type-check.json,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+lobehub/lobe-chat,script,alint:setup,lint,root,,AGENTS.md,bun run alint:setup,True,matched,script,1,True,True,True,False,True,
+lobehub/lobe-chat,tool,vitest,test,sub,packages/database,AGENTS.md,bunx vitest run --silent='passed-only' '[file-path]',False,unresolved,,0,,,,,,package-level command
+lobehub/lobe-chat,script,i18n,format,root,,AGENTS.md,bun run i18n,True,unresolved,,0,,,,,,CI has a step we can't see into
+excalidraw/excalidraw,script,test:typecheck,typecheck,root,,CLAUDE.md,yarn test:typecheck  # TypeScript type checking,True,matched,script,1,False,False,False,False,False,
+excalidraw/excalidraw,script,test:update,test,root,,CLAUDE.md,yarn test:update     # Run all tests (with snapshot updates),True,matched,parts,1,False,False,False,False,False,
+excalidraw/excalidraw,script,fix,combined,root,,CLAUDE.md,yarn fix             # Auto-fix formatting and linting issues,True,matched,parts,1,False,False,False,False,False,
+tldraw/tldraw,script,typecheck,typecheck,root,,AGENTS.md,pnpm typecheck,True,matched,script,1,False,False,False,False,False,
+tldraw/tldraw,script,build,build,root,,AGENTS.md,pnpm build,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+tldraw/tldraw,script,build-package,build,root,,AGENTS.md,pnpm build-package,True,matched,script,1,False,False,False,False,False,
+tldraw/tldraw,script,build-app,build,root,,AGENTS.md,pnpm build-app,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+tldraw/tldraw,script,build-docs,build,root,,AGENTS.md,pnpm build-docs,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+tldraw/tldraw,script,test,test,root,,AGENTS.md,pnpm test,True,matched,parts,1,False,False,False,False,False,
+tldraw/tldraw,tool,vitest,test,root,,AGENTS.md,pnpm exec vitest,False,matched,tool,1,False,False,False,False,False,
+tldraw/tldraw,script,e2e,test,root,,AGENTS.md,pnpm e2e,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+tldraw/tldraw,script,e2e-dotcom,test,root,,AGENTS.md,pnpm e2e-dotcom,True,matched,script,1,True,False,False,False,True,
+tldraw/tldraw,script,lint,lint,root,,AGENTS.md,pnpm lint,True,matched,script,1,False,False,False,False,False,
+tldraw/tldraw,script,lint-current,lint,root,,AGENTS.md,pnpm lint-current,True,unresolved,,0,,,,,,CI has a step we can't see into
+tldraw/tldraw,script,format,format,root,,AGENTS.md,pnpm format,True,unresolved,,0,,,,,,CI has a step we can't see into
+tldraw/tldraw,script,format-current,format,root,,AGENTS.md,pnpm format-current,True,unresolved,,0,,,,,,CI has a step we can't see into
+tldraw/tldraw,script,api-check,build,root,,AGENTS.md,pnpm api-check,True,matched,script,1,False,False,False,False,False,
+outline/outline,script,test,test,root,,AGENTS.md,yarn test path/to/test.spec.ts,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+outline/outline,script,test:app,test,root,,AGENTS.md,yarn test:app      # All frontend tests,True,matched,parts,1,True,False,False,False,True,
+outline/outline,script,test:server,test,root,,AGENTS.md,yarn test:server   # All backend tests,True,matched,script,1,True,False,False,False,True,
+outline/outline,script,test:shared,test,root,,AGENTS.md,yarn test:shared   # All shared code tests,True,matched,parts,1,True,False,False,False,True,
+outline/outline,script,lint,lint,root,,AGENTS.md,yarn lint,True,matched,script,1,True,False,False,False,True,
+outline/outline,script,format,format,root,,AGENTS.md,yarn format,True,unresolved,,0,,,,,,CI has a step we can't see into
+outline/outline,tool,tsc,typecheck,root,,AGENTS.md,yarn tsc,False,matched,tool,1,True,False,False,False,True,
+twentyhq/twenty,tool,jest,test,root,,AGENTS.md,npx jest path/to/file.spec.ts --config=packages/<pkg>/jest.config.mjs   # single test file (preferred),False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+twentyhq/twenty,tool,vitest,test,root,,AGENTS.md,"npx vitest run --root packages/twenty-ui --project unit <file>          # twenty-ui runs on vitest, not jest",False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+twentyhq/twenty,script,test,test,recursive,,AGENTS.md,"npx nx test twenty-server                     # package unit tests (same for twenty-front, ...)",False,unresolved,,0,,,,,,package-level command
+twentyhq/twenty,script,storybook:build,build,recursive,,AGENTS.md,npx nx storybook:build twenty-front,False,unresolved,,0,,,,,,package-level command
+twentyhq/twenty,script,storybook:test,test,recursive,,AGENTS.md,npx nx storybook:test twenty-front,False,unresolved,,0,,,,,,package-level command
+twentyhq/twenty,script,lint:diff-with-main,lint,recursive,,AGENTS.md,npx nx lint:diff-with-main twenty-server      # diff-based lint (fast,False,unresolved,,0,,,,,,package-level command
+twentyhq/twenty,script,fmt,format,recursive,,AGENTS.md,npx nx fmt <pkg>                              # format,False,unresolved,,0,,,,,,package-level command
+twentyhq/twenty,script,build,build,recursive,,AGENTS.md,npx nx build twenty-shared                    # required before building/testing packages that depend on it,False,unresolved,,0,,,,,,package-level command
+twentyhq/twenty,tool,tsc,typecheck,root,,AGENTS.md,npx tsgo -p tsconfig.json --noEmit,False,matched,tool,1,True,False,False,False,True,
+twentyhq/twenty,script,typecheck,typecheck,recursive,,AGENTS.md,nx typecheck,False,unresolved,,0,,,,,,package-level command
+formbricks/formbricks,script,build,build,root,,AGENTS.md,pnpm build --filter=@formbricks/surveys... --force,True,matched,script,5,False,False,False,False,False,
+formbricks/formbricks,script,lint,lint,root,,AGENTS.md,pnpm lint,True,matched,script,1,False,False,False,False,False,
+formbricks/formbricks,script,format,format,root,,AGENTS.md,pnpm format,True,matched,variant,1,False,False,False,False,False,
+formbricks/formbricks,script,format:check,format,root,,AGENTS.md,pnpm format:check,True,matched,script,1,False,False,False,False,False,
+formbricks/formbricks,script,test,test,root,,AGENTS.md,pnpm test,True,matched,script,1,False,False,False,False,False,
+formbricks/formbricks,script,test:coverage,test,root,,AGENTS.md,pnpm test:coverage,True,matched,script,1,True,False,False,False,True,
+formbricks/formbricks,script,test:e2e,test,root,,AGENTS.md,pnpm test:e2e,True,matched,script,1,False,False,False,False,False,
+formbricks/formbricks,script,typecheck,typecheck,root,,AGENTS.md,pnpm typecheck,True,matched,script,1,False,False,False,False,False,
+formbricks/formbricks,script,api:v3:sync,build,root,,AGENTS.md,pnpm api:v3:sync,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+documenso/documenso,script,build,build,root,,AGENTS.md,npm run build,True,matched,script,2,False,False,False,True,False,
+documenso/documenso,script,lint,lint,root,,AGENTS.md,npm run lint,True,missing,,0,,,,,,
+documenso/documenso,script,lint:fix,lint,root,,AGENTS.md,npm run lint:fix,True,missing,,0,,,,,,
+documenso/documenso,script,test:e2e,test,root,,AGENTS.md,npm run test:e2e,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+documenso/documenso,script,test:dev,test,root,,AGENTS.md,CI=true npm run test:dev -w @documenso/app-tests -- e2e/path/to/file.spec.ts,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+documenso/documenso,script,test-ui:dev,test,root,,AGENTS.md,npm run test-ui:dev -w @documenso/app-tests,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+documenso/documenso,script,format,format,root,,AGENTS.md,npm run format,True,missing,,0,,,,,,
+documenso/documenso,script,typecheck,typecheck,root,,AGENTS.md,npm run typecheck -w @documenso/remix,False,unresolved,,0,,,,,,script not in root package.json
+documenso/documenso,tool,tsc,typecheck,root,,AGENTS.md,npx tsc --noEmit,False,missing,,0,,,,,,
+getsentry/sentry-javascript,script,build,build,root,,AGENTS.md,pnpm run build,True,matched,script,1,True,False,True,True,True,
+getsentry/sentry-javascript,script,build:dev:filter,build,root,,AGENTS.md,pnpm run build:dev:filter @sentry/<pkg>,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+getsentry/sentry-javascript,script,test,test,sub,packages/<name>,AGENTS.md,pnpm run test,True,unresolved,,0,,,,,,package-level command
+getsentry/sentry-javascript,script,format,format,root,,AGENTS.md,pnpm run format,True,matched,variant,1,False,False,False,False,False,
+getsentry/sentry-javascript,script,build:dev,build,root,,AGENTS.md,pnpm run build:dev,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+getsentry/sentry-javascript,script,lint,lint,root,,AGENTS.md,pnpm run lint,True,matched,script,1,False,False,False,False,False,
+getsentry/sentry-javascript,tool,eslint,lint,root,,AGENTS.md,npx eslint,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+grafana/grafana,script,build,build,root,,AGENTS.md,yarn build                        # Frontend production build,True,matched,script,2,False,False,False,False,False,
+grafana/grafana,script,test,test,root,,AGENTS.md,yarn test path/to/file                             # Specific file,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+grafana/grafana,script,e2e:playwright,test,root,,AGENTS.md,yarn e2e:playwright path/to/test.spec.ts           # Specific test,True,matched,script,1,False,False,False,False,False,
+grafana/grafana,script,lint,lint,root,,AGENTS.md,yarn lint                         # ESLint,True,matched,script,2,True,False,False,False,True,
+grafana/grafana,script,lint:fix,lint,root,,AGENTS.md,yarn lint:fix                     # ESLint auto-fix,True,matched,variant,2,True,False,False,False,True,
+grafana/grafana,script,prettier:write,format,root,,AGENTS.md,yarn prettier:write               # Prettier auto-format,True,matched,variant,2,True,False,False,False,True,
+grafana/grafana,script,typecheck,typecheck,root,,AGENTS.md,yarn typecheck                    # TypeScript check,True,matched,script,2,True,False,False,False,True,
+grafana/grafana,tool,jest,test,root,,AGENTS.md,yarn jest --no-watch,False,matched,tool,2,True,False,False,False,True,
+backstage/backstage,script,test,test,root,,AGENTS.md,CI=1 yarn test <path>,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+backstage/backstage,script,tsc,typecheck,root,,AGENTS.md,yarn tsc,True,matched,script,2,True,False,True,False,True,
+backstage/backstage,tool,prettier,format,root,,AGENTS.md,yarn prettier --write <...paths>,False,matched,tool,1,True,False,True,False,True,
+backstage/backstage,script,lint,lint,root,,AGENTS.md,yarn lint --fix,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+backstage/backstage,script,build:api-reports,build,root,,AGENTS.md,yarn build:api-reports,True,matched,parts,1,True,False,True,False,True,
+backstage/backstage,script,build,build,root,,AGENTS.md,yarn build,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+apache/echarts,script,mktest,test,root,,AGENTS.md,npm run mktest,True,unresolved,,0,,,,,,script runs code we can't follow
+apache/echarts,script,checktype,typecheck,root,,AGENTS.md,npm run checktype,True,matched,script,1,False,False,False,False,False,
+apache/echarts,script,lint,lint,root,,AGENTS.md,npm run lint,True,matched,parts,1,False,False,False,False,False,
+apache/echarts,script,test,test,root,,AGENTS.md,npm test,True,matched,script,1,False,False,False,False,False,
+apache/echarts,script,test:dts:fast,test,root,,AGENTS.md,npm run test:dts:fast,True,unresolved,,0,,,,,,script runs code we can't follow
+axios/axios,script,build,build,root,,AGENTS.md,npm run build,True,matched,script,4,False,False,False,False,False,
+axios/axios,script,lint,lint,root,,AGENTS.md,npm run lint,True,matched,script,1,False,False,False,False,False,
+axios/axios,tool,eslint,lint,root,,AGENTS.md,npx eslint lib/path/to/file.js,False,matched,tool,1,False,False,False,False,False,
+axios/axios,script,test:vitest:unit,test,root,,AGENTS.md,npm run test:vitest:unit,True,matched,script,1,False,False,False,False,False,
+axios/axios,script,test:vitest:browser:headless,test,root,,AGENTS.md,npm run test:vitest:browser:headless,True,matched,script,1,False,False,False,False,False,
+unjs/nitro,script,build,build,root,,AGENTS.md,pnpm build --stub,True,matched,script,5,False,False,False,True,False,
+unjs/nitro,script,lint,lint,root,,AGENTS.md,pnpm lint,True,matched,script,1,False,False,False,True,False,
+unjs/nitro,tool,oxfmt,format,root,,AGENTS.md,oxfmt --check,False,matched,tool,2,False,False,False,False,False,
+unjs/nitro,script,fmt,format,root,,AGENTS.md,pnpm fmt,True,matched,script,1,False,False,False,False,False,
+unjs/nitro,tool,oxlint,lint,root,,AGENTS.md,oxlint --fix,False,matched,tool,2,False,False,False,False,False,
+unjs/nitro,script,test,test,root,,AGENTS.md,pnpm test,True,matched,parts,15,False,False,False,True,False,
+unjs/nitro,script,test:rollup,test,root,,AGENTS.md,pnpm test:rollup,True,matched,parts,8,False,False,False,True,False,
+unjs/nitro,script,test:rolldown,test,root,,AGENTS.md,pnpm test:rolldown,True,matched,parts,8,False,False,False,True,False,
+unjs/nitro,script,typecheck,typecheck,root,,AGENTS.md,pnpm typecheck,True,matched,script,1,False,False,False,True,False,
+unjs/nitro,tool,tsc,typecheck,root,,AGENTS.md,tsgo --noEmit --skipLibCheck,False,matched,tool,1,False,False,False,True,False,
+unjs/h3,tool,vitest,test,root,,AGENTS.md,pnpm vitest run <path>      # run specific test,False,matched,tool,1,False,False,False,True,False,
+unjs/h3,script,test,test,root,,AGENTS.md,pnpm test                   # full suite (lint + typecheck + coverage),True,matched,parts,3,False,False,False,True,False,
+unjs/h3,script,build,build,root,,AGENTS.md,pnpm build                  # build with obuild,True,matched,script,1,False,False,False,True,False,
+unjs/h3,script,lint,lint,root,,AGENTS.md,pnpm lint                   # oxlint + oxfmt --check (lint + typecheck),True,matched,script,1,False,False,False,True,False,
+unjs/h3,script,fmt,format,root,,AGENTS.md,pnpm fmt                    # automd + oxlint --fix + oxfmt,True,matched,script,1,False,False,False,False,False,
+nuxt/ui,script,lint,lint,root,,AGENTS.md,pnpm run lint         # Check linting,True,matched,script,1,False,False,False,True,False,
+nuxt/ui,script,lint:fix,lint,root,,AGENTS.md,pnpm run lint:fix     # Fix linting,True,matched,variant,1,False,False,False,True,False,
+nuxt/ui,script,typecheck,typecheck,root,,AGENTS.md,pnpm run typecheck    # Type checking,True,matched,script,2,False,False,False,True,False,
+nuxt/ui,script,test,test,root,,AGENTS.md,pnpm run test         # Run tests,True,matched,script,1,False,False,False,True,False,
+vuetifyjs/vuetify,script,test,test,root,,AGENTS.md,pnpm test <path>         # single file or folder,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vuetifyjs/vuetify,script,lint:fix,lint,root,,AGENTS.md,pnpm lint:fix            # tsgo typecheck + eslint --fix,True,matched,variant,1,True,False,False,False,True,
+element-plus/element-plus,script,test,test,root,,AGENTS.md,pnpm test,True,matched,script,1,False,False,False,False,False,
+element-plus/element-plus,script,lint,lint,root,,AGENTS.md,pnpm lint,True,matched,script,1,False,False,False,False,False,
+element-plus/element-plus,script,lint:fix,lint,root,,AGENTS.md,pnpm lint:fix,True,matched,variant,1,False,False,False,False,False,
+element-plus/element-plus,script,typecheck,typecheck,root,,AGENTS.md,pnpm typecheck,True,matched,script,1,False,False,False,False,False,
+element-plus/element-plus,script,build,build,root,,AGENTS.md,pnpm build,True,matched,script,4,False,False,False,False,False,
+element-plus/element-plus,script,build:theme,build,root,,AGENTS.md,pnpm build:theme,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+element-plus/element-plus,script,docs:build,build,root,,AGENTS.md,pnpm docs:build,True,matched,script,1,False,False,False,False,False,
+element-plus/element-plus,script,format,format,root,,AGENTS.md,pnpm format,True,unresolved,,0,,,,,,CI has a step we can't see into
+quasarframework/quasar,script,test:all,test,root,,AGENTS.md,pnpm test:all,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+quasarframework/quasar,script,lint,lint,root,,AGENTS.md,pnpm lint,True,unresolved,,0,,,,,,script runs code we can't follow
+quasarframework/quasar,tool,oxlint,lint,root,,AGENTS.md,oxlint --fix,False,missing,,0,,,,,,
+quasarframework/quasar,script,lint:check,lint,root,,AGENTS.md,pnpm lint:check,True,unresolved,,0,,,,,,script runs code we can't follow
+facebook/react-native,script,test,test,root,,AGENTS.md,yarn test <path>,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+facebook/react-native,script,lint,lint,root,,AGENTS.md,yarn lint,True,unresolved,,0,,,,,,CI has a step we can't see into
+facebook/react-native,script,format,format,root,,AGENTS.md,yarn format,True,unresolved,,0,,,,,,script runs code we can't follow
+facebook/react-native,script,format-check,format,root,,AGENTS.md,yarn format-check,True,unresolved,,0,,,,,,script runs code we can't follow
+facebook/react-native,script,build,build,root,,AGENTS.md,yarn build,True,matched,script,2,True,False,False,False,True,
+facebook/react-native,script,build-types,build,root,,AGENTS.md,yarn build-types,True,matched,script,2,True,False,False,False,True,
+facebook/react-native,script,test-generated-typescript,test,root,,AGENTS.md,yarn test-generated-typescript,True,matched,script,1,True,False,False,False,True,
+facebook/react-native,script,cxx-api-build,build,root,,AGENTS.md,yarn cxx-api-build,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+software-mansion/react-native-reanimated,script,build-packages,build,root,,AGENTS.md,"yarn build-packages                    # builds worklets then reanimated (bob), rebuilds the Babel plugin and the Oxc pl",True,matched,script,2,True,False,False,False,True,
+software-mansion/react-native-reanimated,script,build,build,sub,react-native-worklets,AGENTS.md,yarn workspace react-native-worklets build,True,matched,script,1,False,False,False,False,False,
+software-mansion/react-native-reanimated,script,type:check,typecheck,sub,<pkg>,AGENTS.md,yarn workspace <pkg> type:check        # native + web + common-app + type tests,False,unresolved,,0,,,,,,package-level command
+software-mansion/react-native-reanimated,script,test,test,sub,<pkg>,AGENTS.md,yarn workspace <pkg> test              # Jest (root binary),False,unresolved,,0,,,,,,package-level command
+software-mansion/react-native-reanimated,script,lint,lint,root,,AGENTS.md,yarn lint,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+software-mansion/react-native-reanimated,script,format,format,root,,AGENTS.md,yarn format,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+software-mansion/react-native-reanimated,script,format:md,format,root,,AGENTS.md,yarn format:md   # repo-wide,True,matched,script,1,False,False,False,False,False,
+software-mansion/react-native-reanimated,script,test:scripts,test,root,,AGENTS.md,yarn test:scripts                      # tests for root scripts/,True,matched,script,1,False,False,False,False,False,
+software-mansion/react-native-reanimated,script,build-apps,build,root,,AGENTS.md,yarn build-apps                        # regenerates apps/*/ios/Podfile.lock,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+software-mansion/react-native-reanimated,script,runtime-tests,test,sub,fabric-example,AGENTS.md,yarn workspace fabric-example runtime-tests --library worklets --platform ios --udid <udid>,False,unresolved,,0,,,,,,package-level command
+software-mansion/react-native-reanimated,script,toggle-bundle-mode,build,root,,AGENTS.md,yarn toggle-bundle-mode,True,matched,script,17,True,False,False,False,True,
+software-mansion/react-native-reanimated,tool,jest,test,root,,AGENTS.md,yarn jest --clearCache,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+electron/electron,script,lint,lint,root,,CLAUDE.md,npm run lint              # Run all linters,True,unresolved,,0,,,,,,script runs code we can't follow
+electron/electron,script,lint:js,lint,root,,CLAUDE.md,npm run lint:js           # Run oxlint over all JS/TS/MJS sources,True,unresolved,,0,,,,,,script runs code we can't follow
+electron/electron,script,lint:clang-format,format,root,,CLAUDE.md,npm run lint:clang-format # C++ formatting,True,unresolved,,0,,,,,,CI has a step we can't see into
+electron/electron,script,lint:api-history,lint,root,,CLAUDE.md,npm run lint:api-history  # Validate API history YAML blocks in docs,True,unresolved,,0,,,,,,CI has a step we can't see into
+facebook/docusaurus,script,build,build,sub,<package-name>,AGENTS.md,pnpm --filter <package-name> build,True,unresolved,,0,,,,,,package-level command
+facebook/docusaurus,script,build:packages,build,root,,AGENTS.md,pnpm build:packages,True,matched,script,1,False,False,False,False,False,
+facebook/docusaurus,script,format,format,root,,AGENTS.md,pnpm format,True,matched,script,1,False,False,False,True,False,
+facebook/docusaurus,script,lint,lint,root,,AGENTS.md,pnpm lint,True,matched,parts,11,False,False,False,True,False,
+facebook/docusaurus,script,test,test,root,,AGENTS.md,pnpm test,True,matched,script,2,True,False,True,True,True,
+facebook/docusaurus,script,build:website,build,root,,AGENTS.md,pnpm build:website,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+facebook/docusaurus,script,build:website:fast,build,root,,AGENTS.md,pnpm build:website:fast,True,matched,script,9,False,False,False,True,False,
+facebook/docusaurus,script,typecheck,typecheck,sub,website,AGENTS.md,pnpm --filter website typecheck,False,matched,script,3,True,False,True,True,True,
+facebook/docusaurus,script,format:diff,format,root,,AGENTS.md,pnpm format:diff,True,matched,script,1,False,False,False,True,False,
+facebook/docusaurus,script,lint:js,lint,root,,AGENTS.md,pnpm lint:js,True,matched,script,2,False,False,False,True,False,
+facebook/docusaurus,script,lint:style,lint,root,,AGENTS.md,pnpm lint:style,True,matched,script,2,False,False,False,True,False,
+facebook/docusaurus,script,lint:spelling,lint,root,,AGENTS.md,pnpm lint:spelling,True,matched,script,2,False,False,False,True,False,
+facebook/docusaurus,script,lint:spelling:sort,lint,root,,AGENTS.md,pnpm lint:spelling:sort,True,unresolved,,0,,,,,,CI has a step we can't see into
+facebook/docusaurus,script,lint:syncpack,lint,root,,AGENTS.md,pnpm lint:syncpack,True,matched,script,1,False,False,False,True,False,
+facebook/docusaurus,script,lint:catalogs,lint,root,,AGENTS.md,pnpm lint:catalogs,True,matched,script,1,False,False,False,True,False,
+facebook/docusaurus,script,lint:knip,lint,root,,AGENTS.md,pnpm lint:knip,True,matched,script,1,False,False,False,True,False,
+facebook/docusaurus,script,lint:deps,lint,root,,AGENTS.md,pnpm lint:deps,True,matched,script,1,False,False,False,True,False,
+facebook/docusaurus,script,lint:js:fix,lint,root,,AGENTS.md,pnpm lint:js:fix,True,matched,script,1,False,False,False,True,False,
+facebook/docusaurus,script,lint:spelling:fix,lint,root,,AGENTS.md,pnpm lint:spelling:fix,True,matched,script,1,False,False,False,True,False,
+facebook/docusaurus,tool,cspell,lint,root,,AGENTS.md,pnpm exec cspell --no-progress --show-context <files>,False,matched,tool,2,False,False,False,True,False,
+facebook/lexical,script,build,build,root,,AGENTS.md,pnpm run build,True,matched,script,3,False,False,False,False,False,
+facebook/lexical,script,build-prod,build,root,,AGENTS.md,pnpm run build-prod,True,matched,script,1,False,False,False,False,False,
+facebook/lexical,script,build-release,build,root,,AGENTS.md,pnpm run build-release,True,matched,script,1,False,False,False,False,False,
+facebook/lexical,script,build-types,build,root,,AGENTS.md,pnpm run build-types,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+facebook/lexical,script,test-unit,test,root,,AGENTS.md,pnpm run test-unit,True,matched,script,1,False,False,False,False,False,
+facebook/lexical,script,test-unit-watch,test,root,,AGENTS.md,pnpm run test-unit-watch,True,matched,parts,4,False,False,False,False,False,
+facebook/lexical,script,test-browser,test,root,,AGENTS.md,pnpm run test-browser,True,matched,script,2,False,False,False,False,False,
+facebook/lexical,script,test-browser-watch,test,root,,AGENTS.md,pnpm run test-browser-watch,True,matched,parts,4,False,False,False,False,False,
+facebook/lexical,script,test-e2e-chromium,test,root,,AGENTS.md,pnpm run test-e2e-chromium,True,matched,parts,19,True,False,False,False,True,
+facebook/lexical,script,test-e2e-firefox,test,root,,AGENTS.md,pnpm run test-e2e-firefox,True,matched,parts,19,True,False,False,False,True,
+facebook/lexical,script,test-e2e-webkit,test,root,,AGENTS.md,pnpm run test-e2e-webkit,True,matched,parts,19,True,False,False,False,True,
+facebook/lexical,script,debug-test-e2e-chromium,test,root,,AGENTS.md,pnpm run debug-test-e2e-chromium,True,matched,parts,19,True,False,False,False,True,
+facebook/lexical,script,debug-test-unit,test,root,,AGENTS.md,pnpm run debug-test-unit,True,matched,parts,4,False,False,False,False,False,
+facebook/lexical,script,lint,lint,root,,AGENTS.md,pnpm run lint,True,matched,script,1,False,False,False,False,False,
+facebook/lexical,script,lint:fix,lint,root,,AGENTS.md,pnpm run lint:fix,True,matched,variant,1,False,False,False,False,False,
+facebook/lexical,script,prettier,format,root,,AGENTS.md,pnpm run prettier,True,matched,script,1,False,False,False,False,False,
+facebook/lexical,script,prettier:fix,format,root,,AGENTS.md,pnpm run prettier:fix,True,matched,variant,1,False,False,False,False,False,
+facebook/lexical,script,tsc,typecheck,root,,AGENTS.md,pnpm run tsc,True,matched,parts,1,False,False,False,False,False,
+facebook/lexical,script,ci-check,combined,root,,AGENTS.md,pnpm run ci-check,True,matched,script,1,False,False,False,False,False,
+ueberdosis/tiptap,script,lint,lint,root,,AGENTS.md,vp run lint,True,matched,parts,1,False,False,False,True,False,
+ueberdosis/tiptap,script,build,build,root,,AGENTS.md,vp run build,True,matched,script,1,False,False,False,True,False,
+ueberdosis/tiptap,script,test:unit,test,root,,AGENTS.md,vp run test:unit,True,matched,parts,1,False,False,False,True,False,
+ueberdosis/tiptap,script,test:e2e,test,root,,AGENTS.md,vp run test:e2e,True,matched,parts,3,False,False,False,True,False,
+ueberdosis/tiptap,script,fallow:audit,lint,root,,AGENTS.md,"vp run fallow:audit   # verdict must be pass or warn, never fail",True,missing,,0,,,,,,
+ueberdosis/tiptap,script,fallow,lint,root,,AGENTS.md,pnpm fallow,True,missing,,0,,,,,,
+ueberdosis/tiptap,script,fallow:health,lint,root,,AGENTS.md,pnpm fallow:health,True,missing,,0,,,,,,
+pmndrs/react-spring,tool,tsc,typecheck,root,,CLAUDE.md,tsc --noEmit,False,matched,tool,1,True,False,False,False,True,
+pmndrs/react-spring,tool,oxfmt,format,root,,CLAUDE.md,oxfmt --check,False,matched,tool,1,False,False,False,False,False,
+pmndrs/react-spring,script,build,build,root,,CLAUDE.md,pnpm build,True,matched,script,1,False,False,False,True,False,
+pmndrs/react-spring,script,build-ci,build,root,,CLAUDE.md,pnpm build-ci,True,matched,script,2,True,False,False,False,True,
+pmndrs/react-spring,script,test,test,root,,CLAUDE.md,pnpm test,True,matched,parts,3,True,False,False,False,True,
+pmndrs/react-spring,script,test:unit,test,root,,CLAUDE.md,pnpm test:unit,True,matched,script,1,True,False,False,False,True,
+pmndrs/react-spring,tool,vitest,test,root,,CLAUDE.md,pnpm vitest --project unit,False,matched,tool,3,True,False,False,False,True,
+pmndrs/react-spring,script,test:cov,test,root,,CLAUDE.md,pnpm test:cov,True,matched,parts,3,True,False,False,False,True,
+pmndrs/react-spring,script,test:ts,test,root,,CLAUDE.md,pnpm test:ts,False,unresolved,,0,,,,,,script not in root package.json
+pmndrs/react-spring,script,test:e2e,test,root,,CLAUDE.md,pnpm test:e2e,True,matched,script,1,True,False,False,False,True,
+pmndrs/react-spring,script,lint,lint,root,,CLAUDE.md,pnpm lint,True,matched,script,1,False,False,False,False,False,
+pmndrs/react-spring,script,format,format,root,,CLAUDE.md,pnpm format,True,matched,variant,1,False,False,False,False,False,
+pmndrs/react-spring,script,format:check,format,root,,CLAUDE.md,pnpm format:check,True,matched,script,1,False,False,False,False,False,
+recharts/recharts,script,test,test,root,,AGENTS.md,npm run test -- path/to/TestFile.spec.tsx,True,matched,parts,6,False,False,False,True,False,
+recharts/recharts,script,build,build,root,,AGENTS.md,npm run build,True,matched,script,1,False,False,False,True,False,
+recharts/recharts,script,test-website,test,root,,AGENTS.md,npm run test-website,True,matched,parts,6,False,False,False,True,False,
+recharts/recharts,script,check-types-website,typecheck,root,,AGENTS.md,npm run check-types-website,True,matched,script,1,False,False,False,True,False,
+visgl/deck.gl,script,build,build,root,,AGENTS.md,yarn build,True,matched,script,3,False,False,False,False,False,
+visgl/deck.gl,script,lint,lint,root,,AGENTS.md,yarn lint,True,matched,script,1,False,False,False,False,False,
+visgl/deck.gl,script,test,test,root,,AGENTS.md,yarn test,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+visgl/deck.gl,script,test-headless,test,root,,AGENTS.md,yarn test-headless,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+visgl/deck.gl,script,test-render,test,root,,AGENTS.md,yarn test-render,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+visgl/deck.gl,script,test-browser,test,root,,AGENTS.md,yarn test-browser,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+visgl/deck.gl,script,test-website,test,root,,AGENTS.md,yarn test-website,True,matched,script,1,False,False,False,False,False,
+inngest/inngest-js,script,test,test,root,,AGENTS.md,pnpm test             # Run unit tests,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+inngest/inngest-js,script,build,build,root,,AGENTS.md,pnpm build            # Build the package,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+inngest/inngest-js,script,lint,lint,root,,AGENTS.md,pnpm lint             # Run Biome linting,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+inngest/inngest-js,script,itest,test,root,,AGENTS.md,pnpm itest <example>  # Run integration tests against examples,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+inngest/inngest-js,script,test:types,typecheck,root,,AGENTS.md,pnpm test:types,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+inngest/inngest-js,script,test:composite,test,root,,AGENTS.md,pnpm test:composite,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+triggerdotdev/trigger.dev,script,build,build,root,,AGENTS.md,pnpm run build --filter webapp,True,matched,script,14,True,False,False,False,True,
+triggerdotdev/trigger.dev,script,typecheck,typecheck,root,,AGENTS.md,pnpm run typecheck --filter webapp                  # ~1-2 minutes,True,matched,script,3,True,False,False,False,True,
+triggerdotdev/trigger.dev,script,test,test,root,,AGENTS.md,pnpm run test --filter webapp                          # All tests for a package,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+triggerdotdev/trigger.dev,script,format,format,root,,AGENTS.md,pnpm run format      # oxfmt — auto-fixes formatting,True,matched,parts,1,False,False,False,False,False,
+triggerdotdev/trigger.dev,script,lint:fix,lint,root,,AGENTS.md,pnpm run lint:fix    # oxlint — auto-fixes lint violations,True,matched,parts,1,False,False,False,False,False,
+triggerdotdev/trigger.dev,script,lint,lint,root,,AGENTS.md,pnpm run lint        # oxlint — check only (no fixes),True,matched,parts,1,False,False,False,False,False,
+triggerdotdev/trigger.dev,script,knip,lint,root,,AGENTS.md,pnpm run knip,True,matched,script,1,False,False,False,False,False,
+better-auth/better-auth,script,test,test,root,,AGENTS.md,pnpm test,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+better-auth/better-auth,tool,vitest,test,root,,AGENTS.md,vitest path/to/test -t <pattern>,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+better-auth/better-auth,script,typecheck,typecheck,root,,AGENTS.md,pnpm typecheck,True,matched,script,1,False,False,False,False,False,
+auth0/nextjs-auth0,script,test:coverage,test,root,,AGENTS.md,pnpm run test:coverage,True,matched,script,1,False,False,False,True,False,
+auth0/nextjs-auth0,script,prepack,combined,root,,AGENTS.md,pnpm run prepack,True,matched,parts,4,False,False,False,False,False,
+auth0/nextjs-auth0,script,lint:fix,lint,root,,AGENTS.md,pnpm run lint:fix,True,matched,variant,1,False,False,False,True,False,
+auth0/nextjs-auth0,script,build,build,root,,AGENTS.md,pnpm run build,True,matched,script,4,False,False,False,False,False,
+auth0/nextjs-auth0,script,test:unit,test,root,,AGENTS.md,pnpm test:unit,True,matched,parts,1,False,False,False,True,False,
+auth0/nextjs-auth0,script,test:e2e,test,root,,AGENTS.md,pnpm test:e2e,True,matched,parts,1,True,False,False,True,True,
+auth0/nextjs-auth0,script,lint,lint,root,,AGENTS.md,pnpm run lint,True,matched,script,1,False,False,False,True,False,
+firebase/firebase-js-sdk,script,format,format,root,,AGENTS.md,yarn format,True,matched,script,1,False,False,False,False,False,
+aws/aws-cdk,script,build,build,root,,AGENTS.md,yarn build,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+aws/aws-cdk,script,test,test,root,,AGENTS.md,yarn test,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+aws/aws-cdk,tool,jest,test,root,,AGENTS.md,npx jest aws-lambda/test/function.test.ts,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+aws/aws-cdk,script,lint,lint,root,,AGENTS.md,yarn lint --fix,False,unresolved,,0,,,,,,script not in root package.json
+cloudflare/workers-sdk,script,build,build,root,,AGENTS.md,pnpm build,True,matched,script,5,False,False,False,False,False,
+cloudflare/workers-sdk,script,test:ci,test,root,,AGENTS.md,pnpm test:ci,True,matched,script,2,True,False,False,False,True,
+cloudflare/workers-sdk,script,test:e2e,test,root,,AGENTS.md,pnpm test:e2e,True,matched,script,4,True,False,False,False,True,
+cloudflare/workers-sdk,script,check,build,root,,AGENTS.md,pnpm check,True,matched,script,1,False,False,False,False,False,
+cloudflare/workers-sdk,script,fix,combined,root,,AGENTS.md,pnpm fix,True,unresolved,,0,,,,,,CI has a step we can't see into
+cloudflare/workers-sdk,script,prettify,format,root,,AGENTS.md,pnpm prettify,True,unresolved,,0,,,,,,CI has a step we can't see into
+cloudflare/workerd,tool,bazel test,test,root,,AGENTS.md,bazel test //src/workerd/api/tests:encoding-test@,False,matched,tool,5,True,False,False,False,True,
+cloudflare/workerd,tool,bazel build,build,root,,AGENTS.md,bazel build //src/workerd/server:workerd,False,matched,tool,12,False,False,False,False,False,
+netlify/cli,script,build,build,root,,CLAUDE.md,npm run build,True,matched,script,4,False,False,False,False,False,
+netlify/cli,tool,tsc,typecheck,root,,CLAUDE.md,tsc --project tsconfig.build.json,False,unresolved,,0,,,,,,CI has a step we can't see into
+netlify/cli,script,test,test,root,,CLAUDE.md,npm test,True,matched,parts,3,True,False,False,True,True,
+netlify/cli,script,test:unit,test,root,,CLAUDE.md,npm run test:unit,True,matched,script,1,True,False,False,True,True,
+netlify/cli,tool,vitest,test,root,,CLAUDE.md,vitest run tests/unit/,False,matched,tool,3,True,False,False,True,True,
+netlify/cli,script,test:integration,test,root,,CLAUDE.md,npm run test:integration,True,matched,script,1,True,False,False,True,True,
+netlify/cli,script,test:e2e,test,root,,CLAUDE.md,npm run test:e2e,True,matched,script,1,True,False,False,True,True,
+netlify/cli,script,test:init,test,root,,CLAUDE.md,npm run test:init,True,matched,script,1,True,False,False,True,True,
+netlify/cli,script,lint,lint,root,,CLAUDE.md,npm run lint,True,matched,script,1,False,False,False,True,False,
+netlify/cli,script,lint:fix,lint,root,,CLAUDE.md,npm run lint:fix,True,matched,variant,1,False,False,False,True,False,
+netlify/cli,script,format,format,root,,CLAUDE.md,npm run format,True,matched,variant,1,False,False,False,True,False,
+netlify/cli,script,format:check,format,root,,CLAUDE.md,npm run format:check,True,matched,script,1,False,False,False,True,False,
+netlify/cli,script,typecheck,typecheck,root,,CLAUDE.md,npm run typecheck,True,matched,script,1,False,False,False,True,False,
+netlify/cli,script,typecheck:watch,typecheck,root,,CLAUDE.md,npm run typecheck:watch,True,unresolved,,0,,,,,,CI has a step we can't see into
+vercel/vercel,script,build,build,root,,AGENTS.md,pnpm build            # Build all packages,True,matched,script,2,True,False,False,False,True,
+vercel/vercel,script,type-check,typecheck,root,,AGENTS.md,pnpm type-check       # TypeScript validation,True,matched,script,1,True,False,False,False,True,
+vercel/vercel,script,lint,lint,root,,AGENTS.md,pnpm lint             # ESLint check,True,matched,script,1,True,False,False,False,True,
+vercel/vercel,script,test-unit,test,root,,AGENTS.md,pnpm test-unit        # Run unit tests,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/vercel,script,test-e2e,test,root,,AGENTS.md,pnpm test-e2e         # Run e2e tests,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+vercel/vercel,tool,prettier,format,root,,AGENTS.md,pnpm prettier --write .,False,unresolved,,0,,,,,,CI has a step we can't see into
+sanity-io/sanity,script,build,build,root,,AGENTS.md,pnpm build,True,matched,script,12,False,False,False,False,False,
+sanity-io/sanity,script,chore:format:fix,format,root,,AGENTS.md,pnpm chore:format:fix,True,matched,parts,1,False,False,False,False,False,
+sanity-io/sanity,script,lint:fix,lint,root,,AGENTS.md,pnpm lint:fix,True,matched,parts,2,False,False,False,False,False,
+sanity-io/sanity,script,test,test,root,,AGENTS.md,pnpm test,True,matched,parts,1,True,True,False,False,True,
+sanity-io/sanity,script,check:oxlint,lint,root,,AGENTS.md,pnpm check:oxlint,True,matched,script,1,False,False,False,False,False,
+sanity-io/sanity,tool,vitest,test,root,,AGENTS.md,pnpm vitest run --project=sanity packages/sanity/src/core/hooks/useClient.test.ts,False,matched,tool,2,True,True,False,False,True,
+sanity-io/sanity,script,devtools:test-studio,test,root,,AGENTS.md,pnpm devtools:test-studio,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sanity-io/sanity,script,devtools:test-studio:build,test,root,,AGENTS.md,pnpm devtools:test-studio:build,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sanity-io/sanity,script,react-devtools:test-studio,test,root,,AGENTS.md,pnpm react-devtools:test-studio,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sanity-io/sanity,script,analyze:sanity,build,root,,AGENTS.md,pnpm analyze:sanity,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sanity-io/sanity,script,build:bench,build,root,,AGENTS.md,pnpm build:bench                                   # build packages + bench studio (required first),True,matched,script,1,True,False,False,False,True,
+sanity-io/sanity,script,e2e:build,test,root,,AGENTS.md,pnpm e2e:build              # Build E2E studio,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sanity-io/sanity,script,test:e2e,test,root,,AGENTS.md,pnpm test:e2e               # Run E2E tests,True,matched,script,1,True,False,False,False,True,
+sanity-io/sanity,script,e2e:flake-report,test,root,,AGENTS.md,pnpm e2e:flake-report --days 7 --out flake-report.md   # needs GITHUB_TOKEN / GH_TOKEN or `gh auth login`,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sanity-io/sanity,script,test:unit,test,sub,e2e,AGENTS.md,pnpm --filter e2e test:unit                              # classifier unit tests,False,unresolved,,0,,,,,,package-level command
+sanity-io/sanity,script,lint,lint,root,,AGENTS.md,"pnpm lint              # Check for issues (oxlint, includes type checking)",True,matched,parts,1,False,False,False,False,False,
+sanity-io/sanity,script,build:storybook,build,root,,AGENTS.md,pnpm build:storybook                  # Static build via turbo (dev/storybook/storybook-static),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sanity-io/sanity,script,test:browser,test,sub,sanity,AGENTS.md,CHROMATIC=1 pnpm --filter sanity test:browser   # Chromatic capture run: snapshots every browser test's end state (chrom,False,matched,script,2,True,False,False,False,True,
+sanity-io/sanity,script,check:format,format,root,,AGENTS.md,pnpm check:format,True,matched,script,1,False,False,False,False,False,
+sanity-io/sanity,script,e2e:setup,test,root,,AGENTS.md,pnpm e2e:setup # creates $SANITY_E2E_DATASET (public ACL) unless it already exists,True,matched,script,1,True,False,False,False,True,
+sanity-io/sanity,script,chore:oxlint:fix,lint,root,,AGENTS.md,pnpm chore:oxlint:fix,True,matched,parts,1,False,False,False,False,False,
+sanity-io/sanity,script,test:exports,test,root,,AGENTS.md,pnpm test:exports,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sanity-io/sanity,script,depcheck,lint,root,,AGENTS.md,pnpm depcheck,True,matched,parts,1,False,False,False,False,False,
+sanity-io/sanity,script,lint:workflows,lint,root,,AGENTS.md,pnpm lint:workflows,True,unresolved,,0,,,,,,CI has a step we can't see into
+sanity-io/sanity,script,dev:test-studio,test,root,,AGENTS.md,pnpm dev:test-studio,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sanity-io/sanity,script,dev:test-studio:studio,test,root,,AGENTS.md,pnpm dev:test-studio:studio,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+sanity-io/sanity,tool,playwright,test,root,,AGENTS.md,"sudo env ""PATH=$PATH"" node_modules/.bin/playwright install-deps",False,matched,tool,7,True,False,False,False,True,
+sanity-io/sanity,tool,oxfmt,format,root,,AGENTS.md,"pnpm exec oxfmt ""test/fixtures/**""",False,matched,tool,1,False,False,False,False,False,
+sanity-io/sanity,tool,oxlint,lint,root,,AGENTS.md,pnpm exec oxlint --disable-nested-config --quiet packages/<package>,False,matched,tool,1,False,False,False,False,False,
+sanity-io/sanity,script,e2e:cleanup,test,root,,AGENTS.md,pnpm e2e:cleanup,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+TryGhost/Ghost,script,check,combined,root,,AGENTS.md,pnpm check,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+TryGhost/Ghost,script,lint:agent-skills,lint,root,,AGENTS.md,pnpm lint:agent-skills,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+ToolJet/ToolJet,script,test,test,sub,server,AGENTS.md,npm test               # run tests,False,matched,script,2,True,True,False,False,True,
+ToolJet/ToolJet,script,build,build,sub,plugins,AGENTS.md,npm run build,True,matched,script,2,True,False,False,False,True,
+ToolJet/ToolJet,script,lint,lint,sub,server,AGENTS.md,npm run lint,False,matched,script,1,True,False,False,False,True,
+Budibase/budibase,script,build,build,root,,AGENTS.md,yarn build,True,matched,script,2,True,False,False,False,True,
+Budibase/budibase,script,lint,lint,root,,AGENTS.md,yarn lint,True,matched,script,1,False,False,False,False,False,
+Budibase/budibase,script,lint:fix,lint,root,,AGENTS.md,yarn lint:fix,True,matched,variant,1,False,False,False,False,False,
+Budibase/budibase,script,test,test,root,,AGENTS.md,yarn test <filename>,True,matched,script,1,True,False,False,False,True,
+Budibase/budibase,script,check:types,typecheck,root,,AGENTS.md,yarn check:types,True,matched,script,1,True,False,False,False,True,
+novuhq/novu,script,build,build,root,,AGENTS.md,pnpm build,True,matched,script,1,True,False,False,True,True,
+Kong/insomnia,script,lint,lint,root,,AGENTS.md,npm run lint          # ESLint all workspaces,True,matched,script,1,False,False,False,False,False,
+Kong/insomnia,script,type-check,typecheck,root,,AGENTS.md,npm run type-check    # TypeScript check all workspaces,True,matched,script,1,False,False,False,False,False,
+Kong/insomnia,script,test,test,root,,AGENTS.md,npm test              # Tests all workspaces (or: npm test -w packages/insomnia),True,matched,script,1,False,False,False,False,False,
+Kong/insomnia,tool,tsc,typecheck,root,,AGENTS.md,tsc --noEmit 2>&1,False,unresolved,,0,,,,,,CI has a step we can't see into
+Kong/insomnia,script,test:smoke:dev,test,root,,AGENTS.md,npm run test:smoke:dev,True,unresolved,,0,,,,,,script runs code we can't follow
+openstatusHQ/openstatus,script,verify,combined,root,,AGENTS.md,"pnpm verify        # oxfmt + oxlint + doc refs + tsc. No database, seconds.",True,matched,parts,4,False,False,False,True,False,
+openstatusHQ/openstatus,script,verify:test,test,root,,AGENTS.md,pnpm verify:test   # tests for packages affected by your diff. Needs a database.,True,matched,parts,1,False,False,False,True,False,
+openstatusHQ/openstatus,script,test,test,sub,@openstatus/services,AGENTS.md,turbo run test --filter=@openstatus/services,True,unresolved,,0,,,,,,package-level command
+langfuse/langfuse,script,lint,lint,root,,AGENTS.md,pnpm run lint,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+langfuse/langfuse,script,typecheck,typecheck,root,,AGENTS.md,pnpm run typecheck,True,matched,script,1,True,False,False,True,True,
+langfuse/langfuse,script,tc,typecheck,root,,AGENTS.md,pnpm tc,True,matched,parts,1,True,False,False,True,True,
+langfuse/langfuse,script,test,test,sub,web,AGENTS.md,pnpm --filter web run test <file>,True,unresolved,,0,,,,,,package-level command
+langfuse/langfuse,script,test-client,test,sub,web,AGENTS.md,pnpm --filter web run test-client <file>,False,matched,script,1,True,False,False,True,True,
+langfuse/langfuse,script,test,test,sub,worker,AGENTS.md,pnpm --filter worker run test <file>,True,unresolved,,0,,,,,,package-level command
+langfuse/langfuse,script,test,test,sub,@langfuse/shared,AGENTS.md,pnpm --filter @langfuse/shared run test <file>,True,matched,script,1,True,False,False,True,True,
+langfuse/langfuse,script,build,build,root,,AGENTS.md,pnpm run build,True,matched,script,3,True,False,False,True,True,
+langfuse/langfuse,script,playwright:install,test,root,,AGENTS.md,pnpm run playwright:install,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+langfuse/langfuse,script,scan:client-bundle,build,root,,AGENTS.md,pnpm run scan:client-bundle,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+langfuse/langfuse,tool,knip,lint,root,,AGENTS.md,pnpm exec knip,False,matched,tool,1,True,False,False,True,True,
+Helicone/helicone,script,lint,lint,root,,AGENTS.md,yarn lint,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+Helicone/helicone,script,lint:fix,lint,root,,AGENTS.md,yarn lint:fix,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+Helicone/helicone,script,build,build,sub,helicone,AGENTS.md,yarn workspace helicone build,False,unresolved,,0,,,,,,package-level command
+Helicone/helicone,script,build,build,sub,helicone-api,AGENTS.md,yarn workspace helicone-api build,False,unresolved,,0,,,,,,package-level command
+Helicone/helicone,tool,jest,test,root,,AGENTS.md,npx jest,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+Helicone/helicone,script,build,build,sub,web,CLAUDE.md,yarn build,False,unresolved,,0,,,,,,package-level command
+Helicone/helicone,script,build,build,sub,valhalla/jawn,CLAUDE.md,yarn build,False,unresolved,,0,,,,,,package-level command
+Helicone/helicone,script,test,test,root,,CLAUDE.md,yarn test,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+Helicone/helicone,script,test:jawn,test,root,,CLAUDE.md,yarn test:jawn,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+Helicone/helicone,tool,tsc,typecheck,root,,CLAUDE.md,npx tsc --noEmit,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+promptfoo/promptfoo,script,build,build,root,,AGENTS.md,npm run build              # Build the project,True,matched,script,7,False,False,False,False,False,
+promptfoo/promptfoo,script,build:clean,build,root,,AGENTS.md,npm run build:clean        # Clean the dist directory,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+promptfoo/promptfoo,script,build:watch,build,root,,AGENTS.md,npm run build:watch        # Watch and rebuild TypeScript files,True,matched,parts,2,True,False,False,False,True,
+promptfoo/promptfoo,script,test,test,root,,AGENTS.md,npm test                   # Run all tests,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+promptfoo/promptfoo,script,tsc,typecheck,root,,AGENTS.md,npm run tsc                # Run TypeScript compiler,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+promptfoo/promptfoo,script,lint,lint,root,,AGENTS.md,npm run lint               # Run Biome linter (alias for lint:src),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+promptfoo/promptfoo,script,lint:src,lint,root,,AGENTS.md,npm run lint:src           # Lint src directory,True,matched,parts,1,False,False,False,False,False,
+promptfoo/promptfoo,script,lint:tests,lint,root,,AGENTS.md,npm run lint:tests         # Lint test directory,True,matched,parts,1,False,False,False,False,False,
+promptfoo/promptfoo,script,lint:site,lint,root,,AGENTS.md,npm run lint:site          # Lint site directory,True,matched,parts,1,False,False,False,False,False,
+promptfoo/promptfoo,script,format,format,root,,AGENTS.md,npm run format             # Format all files (Biome + Prettier),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+promptfoo/promptfoo,script,format:check,format,root,,AGENTS.md,npm run format:check       # Check formatting without changes,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+promptfoo/promptfoo,script,test:watch,test,root,,AGENTS.md,npm run test:watch         # Run tests in watch mode,True,matched,parts,3,False,False,False,False,False,
+promptfoo/promptfoo,script,test:integration,test,root,,AGENTS.md,npm run test:integration   # Run integration tests,True,matched,script,1,False,False,False,False,False,
+promptfoo/promptfoo,script,test:redteam:integration,test,root,,AGENTS.md,npm run test:redteam:integration  # Run red team integration tests,True,matched,script,2,False,False,False,False,False,
+promptfoo/promptfoo,script,test:app,test,root,,AGENTS.md,npm run test:app -- src/pages/path/to/test.test.tsx --run  # Run a specific frontend test file from repo root,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+promptfoo/promptfoo,tool,vitest,test,root,,AGENTS.md,npx vitest path/to/test    # Run a specific backend test file,False,matched,tool,3,False,False,False,False,False,
+promptfoo/promptfoo,script,jsonSchema:generate,format,root,,AGENTS.md,npm run jsonSchema:generate  # Generate JSON schema for config,True,matched,script,1,False,False,False,False,False,
+promptfoo/promptfoo,script,knip,lint,root,,AGENTS.md,npm run knip -- --no-progress --reporter github-actions,True,matched,script,1,False,False,False,False,False,
+adobe/react-spectrum,script,format,format,root,,AGENTS.md,yarn format,True,missing,,0,,,,,,
+adobe/react-spectrum,script,lint,lint,root,,AGENTS.md,yarn lint,True,missing,,0,,,,,,
+adobe/react-spectrum,script,check-types,typecheck,root,,AGENTS.md,yarn check-types,True,missing,,0,,,,,,
+adobe/react-spectrum,script,build,build,root,,AGENTS.md,yarn build,True,unresolved,,0,,,,,,script runs code we can't follow
+markedjs/marked,script,build:esbuild,build,root,,AGENTS.md,npm run build:esbuild,True,matched,script,3,False,False,False,False,False,
+markedjs/marked,script,build,build,root,,AGENTS.md,npm run build,True,matched,script,3,False,False,False,False,False,
+markedjs/marked,script,test:only,test,root,,AGENTS.md,npm run test:only,True,matched,parts,5,False,False,False,False,False,
+markedjs/marked,script,test:unit,test,root,,AGENTS.md,npm run test:unit,True,matched,script,1,False,False,False,False,False,
+markedjs/marked,script,test:specs,test,root,,AGENTS.md,npm run test:specs,True,matched,script,1,False,False,False,False,False,
+markedjs/marked,script,test:lint,lint,root,,AGENTS.md,npm run test:lint,True,matched,script,1,False,False,False,False,False,
+markedjs/marked,script,lint,lint,root,,AGENTS.md,npm run lint,True,matched,parts,1,False,False,False,False,False,
+markedjs/marked,script,test:types,typecheck,root,,AGENTS.md,npm run test:types,True,matched,script,1,False,False,False,False,False,
+markedjs/marked,script,test:redos,test,root,,AGENTS.md,npm run test:redos,True,unresolved,,0,,,,,,script runs code we can't follow
+markedjs/marked,script,test,test,root,,AGENTS.md,npm run test,True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+markedjs/marked,script,bench,combined,root,,AGENTS.md,npm run bench,True,unresolved,,0,,,,,,script runs code we can't follow
+markedjs/marked,script,build:reset,build,root,,AGENTS.md,npm run build:reset,True,unresolved,,0,,,,,,CI has a step we can't see into
+markedjs/marked,script,test:specs:only,test,root,,AGENTS.md,npm run test:specs:only,True,matched,parts,2,False,False,False,False,False,
+highlightjs/highlight.js,script,test-markup,test,root,,AGENTS.md,ONLY_LANGUAGES=rust npm run test-markup,True,matched,parts,2,True,False,False,True,True,
+highlightjs/highlight.js,script,test,test,root,,AGENTS.md,npm test,True,matched,script,1,True,False,False,True,True,
+highlightjs/highlight.js,script,test-detect,test,root,,AGENTS.md,npm run test-detect,True,matched,parts,2,True,False,False,True,True,
+jsdom/jsdom,script,test:wpt,test,root,,AGENTS.md,"npm run test:wpt -- --fgrep ""some-test.htm"" 2>&1",True,matched,script,2,False,False,False,True,False,
+jsdom/jsdom,script,test,test,root,,AGENTS.md,npm test,True,matched,script,2,False,False,False,True,False,
+jsdom/jsdom,script,test:api,test,root,,AGENTS.md,npm run test:api -- --reporter min,True,matched,script,2,False,False,False,True,False,
+jsdom/jsdom,script,test:tuwpt,test,root,,AGENTS.md,npm run test:tuwpt -- --reporter min,True,matched,script,2,False,False,False,True,False,
+jsdom/jsdom,script,lint,lint,root,,AGENTS.md,npm run lint,True,matched,script,1,False,False,False,True,False,
+jsdom/jsdom,tool,eslint,lint,root,,AGENTS.md,npx eslint,False,matched,tool,1,False,False,False,True,False,
+jsdom/jsdom,tool,mocha,test,root,,AGENTS.md,npx mocha test/api,False,matched,tool,2,False,False,False,True,False,
+nodemailer/nodemailer,script,build,build,root,,CLAUDE.md,npm run build,True,matched,script,4,False,False,False,False,False,
+nodemailer/nodemailer,script,typecheck,typecheck,root,,CLAUDE.md,npm run typecheck,True,matched,script,1,False,False,False,False,False,
+nodemailer/nodemailer,tool,node --test,test,root,,CLAUDE.md,node --import tsx --test,False,matched,tool,1,False,False,False,False,False,
+nodemailer/nodemailer,script,test:cjs,test,root,,CLAUDE.md,npm run test:cjs,True,matched,script,1,True,False,False,False,True,
+nodemailer/nodemailer,script,lint,lint,root,,CLAUDE.md,npm run lint,True,matched,script,1,False,False,False,False,False,
+nodemailer/nodemailer,script,format,format,root,,CLAUDE.md,npm run format,True,matched,variant,1,False,False,False,False,False,
+nodemailer/nodemailer,script,test,test,root,,CLAUDE.md,npm test,True,matched,script,1,False,False,False,False,False,
+nodemailer/nodemailer,script,test:coverage,test,root,,CLAUDE.md,npm run test:coverage,True,matched,script,1,False,False,False,False,False,
+nodemailer/nodemailer,script,lint:fix,lint,root,,CLAUDE.md,npm run lint:fix,True,matched,variant,1,False,False,False,False,False,
+nodemailer/nodemailer,tool,tsc,typecheck,root,,CLAUDE.md,tsc --noEmit,False,matched,tool,1,False,False,False,False,False,
+nodemailer/nodemailer,script,format:check,format,root,,CLAUDE.md,npm run format:check,True,matched,script,1,False,False,False,False,False,
+nodemailer/nodemailer,script,test:bun,test,root,,CLAUDE.md,npm run test:bun,True,matched,script,1,False,False,False,False,False,
+statelyai/xstate,script,test,test,root,,AGENTS.md,pnpm test,True,matched,script,1,False,False,False,True,False,
+statelyai/xstate,script,test:core,test,root,,AGENTS.md,pnpm test:core,True,matched,parts,1,False,False,False,True,False,
+statelyai/xstate,script,test:store,test,root,,AGENTS.md,pnpm test:store,True,matched,parts,1,False,False,False,True,False,
+statelyai/xstate,script,lint,lint,root,,AGENTS.md,pnpm lint,True,matched,script,1,False,False,False,True,False,
+statelyai/xstate,script,format:check,format,root,,AGENTS.md,pnpm format:check,True,matched,script,1,False,False,False,True,False,
+statelyai/xstate,script,typecheck,typecheck,root,,AGENTS.md,pnpm typecheck,True,matched,script,1,False,False,False,True,False,
+fabian-hiller/valibot,script,test,test,root,,AGENTS.md,pnpm test                       # Run tests (all packages),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+fabian-hiller/valibot,script,lint,lint,root,,AGENTS.md,pnpm lint                       # ESLint + tsc + deno check (all packages),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+fabian-hiller/valibot,script,format,format,root,,AGENTS.md,pnpm format                     # Format code with Prettier (all packages),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+fabian-hiller/valibot,script,build,build,root,,AGENTS.md,pnpm build                      # Build for publishing (all packages),True,unresolved,,0,,,,,,CI runs a narrower or package-level version
+fabian-hiller/valibot,tool,eslint,lint,root,,AGENTS.md,eslint --fix,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+fabian-hiller/valibot,tool,prettier,format,root,,AGENTS.md,prettier --write,False,unresolved,,0,,,,,,CI runs a narrower or package-level version
+webpro-nl/knip,tool,bun test,test,sub,packages/knip,AGENTS.md,bun test test/util/get-inputs-from-scripts.test.ts,False,unresolved,,0,,,,,,package-level command
+webpro-nl/knip,tool,node --test,test,sub,packages/knip,AGENTS.md,node --test test/commonjs.test.ts,False,unresolved,,0,,,,,,package-level command
+webpro-nl/knip,script,test,test,sub,packages/knip,AGENTS.md,pnpm test --runtime bun --smoke,True,matched,script,4,True,False,True,False,True,
+webpro-nl/knip,script,build,build,sub,packages/knip,AGENTS.md,pnpm build,False,matched,script,5,True,False,True,False,True,
+webpro-nl/knip,script,ci,combined,root,,AGENTS.md,pnpm run ci,True,matched,script,1,True,False,True,False,True,
+webpro-nl/knip,script,fmt,format,root,,AGENTS.md,pnpm fmt,True,matched,parts,1,True,False,True,False,True,
+webpro-nl/knip,tool,knip,lint,root,,AGENTS.md,knip --trace-export [name] --trace-file [file],False,unresolved,,0,,,,,,CI has a step we can't see into
+renovatebot/renovate,script,type-check,typecheck,root,,AGENTS.md,pnpm type-check,True,matched,script,1,False,False,False,False,False,
+renovatebot/renovate,script,vitest,test,root,,AGENTS.md,pnpm vitest,True,matched,script,1,True,False,False,False,True,

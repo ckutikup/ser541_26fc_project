@@ -1,0 +1,25 @@
+Comparison of wf_dataprocessing_yaml.load_yaml against PyYAML (yaml.safe_load).
+This was a one-off check run outside the workflow. PyYAML isn't an allowed package,
+so it is not used anywhere in the project code.
+Strings are compared with runs of whitespace collapsed to one space.
+
+files compared: 2969
+files where the fields the study reads differ (triggers and their filters, jobs, steps, run, uses, if, continue-on-error): 0
+files with any difference at all: 7
+
+data_original/repos/backstage__backstage/workflows/issue.yaml
+    /jobs/sync/steps[2]/with/not-before: '2024-04-19 15:03:51+00:00' vs '2024-04-19T15:03:51Z'
+data_original/repos/electron__electron/workflows/stale.yml
+    /jobs/stale/steps[1]/with/exempt-issue-labels: 'discussion,security 🔒,enhancement :sparkles:,status/confirme' vs 'discussion,security \\U0001F512,enhancement :sparkles:,status'
+data_original/repos/formbricks__formbricks/workflows/docker-build-validation.yml
+    /jobs/validate-docker-build/steps[6]/env/AUTHZED_DATABASE_PASSWORD: '2' vs '000000000000000000000000000000000000000000000000000000000000'
+    /jobs/validate-docker-build/steps[6]/env/AUTHZED_TOKEN: '1' vs '000000000000000000000000000000000000000000000000000000000000'
+data_original/repos/getsentry__sentry-javascript/workflows/external-contributors.yml
+    /jobs/external_contributor/steps[6]/with/body: 'This PR adds the external contributor to the CHANGELOG.md fi' vs "'This PR adds the external contributor to the CHANGELOG.md f"
+data_original/repos/grafana__grafana/workflows/alerting-update-module.yml
+    /jobs/update-grafana/steps[9]/env/GOSUMDB: 'false' vs 'off'
+data_original/repos/rolldown__rolldown/workflows/reusable-cargo-test.yml
+    /jobs/run/steps[3]/env/INSTA_UPDATE: 'false' vs 'no'
+data_original/repos/vercel__next.js/workflows/integration_tests_reusable.yml
+    /jobs/build-native/with/skipInstallBuild: 'true' vs 'yes'
+    /jobs/build-next/with/skipNativeBuild: 'true' vs 'yes'

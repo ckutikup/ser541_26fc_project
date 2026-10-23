@@ -1,0 +1,16 @@
+name: 'Node Setup'
+description: 'Set up the repo and run it on Node.js'
+
+inputs:
+  node-version:
+    description: 'The Node version to install'
+    required: true
+    default: '24'
+
+runs:
+  using: 'composite'
+  steps:
+    - uses: pnpm/setup@a0881977cd8ea73b1ed212236c99ca10dcc80cf4 # v3.1.1
+      with:
+        runtime: node@${{ inputs.node-version }}
+        cache: true

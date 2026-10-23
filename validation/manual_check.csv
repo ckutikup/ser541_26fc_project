@@ -1,0 +1,16 @@
+req_row,repo,kind,target,category,scope,status,unresolved_reason,verdict,note
+464,vuetifyjs/vuetify,script,lint:fix,lint,root,matched,,agree,script runs lint:fix in every package and CI runs the same lint in check mode (pnpm run $SCOPES lint)
+399,formbricks/formbricks,script,test,test,root,matched,,agree,CI pr.yml runs pnpm test
+732,highlightjs/highlight.js,script,test-markup,test,root,matched,,agree,script is mocha test/markup and CI runs npm test (mocha test) in a conditional job
+581,triggerdotdev/trigger.dev,script,lint:fix,lint,root,matched,,agree,script is oxlint --fix and CI runs pnpm exec oxlint .
+486,software-mansion/react-native-reanimated,script,build,build,sub,matched,,agree,documented as yarn workspace react-native-worklets build and CI worklets-static-checks.yml runs exactly that
+544,ueberdosis/tiptap,script,fallow:audit,lint,root,missing,,agree,no PR workflow runs fallow
+412,documenso/documenso,tool,tsc,typecheck,root,missing,,agree,no PR workflow runs tsc or a typecheck script
+406,documenso/documenso,script,lint:fix,lint,root,missing,,agree,no PR workflow runs biome
+410,documenso/documenso,script,format,format,root,missing,,agree,no PR workflow runs biome
+475,quasarframework/quasar,tool,oxlint,lint,root,missing,,agree,"no PR workflow lints the repo (the lint step in the workflow is commented out, and the oxlint in the matrix lints generated test apps)"
+650,sanity-io/sanity,script,lint:workflows,lint,root,unresolved,CI has a step we can't see into,agree,script body is a shell if/else and CI has steps that can't be followed
+595,aws/aws-cdk,script,build,build,root,unresolved,CI runs a narrower or package-level version,agree,script is ./build.sh which can't be followed and CI runs package-level builds
+3,vercel/next.js,script,test-dev-webpack,test,root,unresolved,CI runs a narrower or package-level version,agree,script runs scripts/run-jest.sh which can't be followed
+154,eslint/eslint,script,test:browser,test,root,unresolved,script runs code we can't follow,agree,script runs node Makefile.js which can't be followed
+571,inngest/inngest-js,script,test,test,root,unresolved,CI runs a narrower or package-level version,agree,no test script in root package.json and CI only runs package-level steps

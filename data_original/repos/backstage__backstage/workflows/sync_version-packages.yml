@@ -1,0 +1,102 @@
+name: Sync Version Packages PR
+on:
+  push:
+    branches:
+      - master
+
+concurrency:
+  group: sync-version-packages
+  cancel-in-progress: true
+
+jobs:
+  create-release-pr:
+    name: Create Changeset PR
+    runs-on: ubuntu-latest
+
+    env:
+      CI: true
+      NODE_OPTIONS: --max-old-space-size=8192
+
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@ccd8616d44fd3846e67624a50d5aad6d37bf2d25 # v2.22.1
+        with:
+          egress-policy: audit
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          fetch-tags: true
+          token: ${{ secrets.GH_SERVICE_ACCOUNT_TOKEN }}
+
+      - name: Use Node.js 22.x
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22.x
+          registry-url: https://registry.npmjs.org/ # Needed for auth
+
+      - name: Install Dependencies
+        run: yarn --immutable
+
+      - name: Create Release Pull Request
+        id: changesets
+        uses: changesets/action@a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d # v1.9.0
+        with:
+          github-token: ${{ secrets.GH_SERVICE_ACCOUNT_TOKEN }}
+          # Calls out to `changeset version`, but also runs prettier
+          version: yarn release
+          commit: |-
+            Version Packages
+
+            Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+            Generated-by: changesets/action
+        env:
+          HUSKY: '0'
+
+      - name: Link Next Release Changelog
+        if: ${{ steps.changesets.outputs.pullRequestNumber != '' }}
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          github-token: ${{ secrets.GH_SERVICE_ACCOUNT_TOKEN }}
+          script: |
+            const fs = require('node:fs');
+            const { isNextReleaseVersion } = require('./scripts/create-release-changelog');
+            const packageJson = JSON.parse(fs.readFileSync('package.json', 'utf8'));
+            if (!isNextReleaseVersion(packageJson.version)) {
+              core.info(`Keeping the generated pull request body for stable release ${packageJson.version}`);
+              return;
+            }
+            const changelogPath = `docs/releases/v${packageJson.version}-changelog.md`;
+            const pull_number = Number('${{ steps.changesets.outputs.pullRequestNumber }}');
+            const { stdout } = await exec.getExecOutput('git', ['rev-parse', 'HEAD']);
+            const releaseCommit = stdout.trim();
+            const body = `See [${changelogPath}](https://github.com/${context.repo.owner}/${context.repo.repo}/blob/${releaseCommit}/${changelogPath}) for more information.`;
+            await github.rest.pulls.update({
+              ...context.repo,
+              pull_number,
+              body,
+            });
+
+      - name: Discord notification
+        if: ${{ failure() }}
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        with:
+          script: |
+            const webhook = process.env.DISCORD_WEBHOOK;
+            if (!webhook) {
+              throw new Error('DISCORD_WEBHOOK secret is not set');
+            }
+            const repo = context.repo.owner + '/' + context.repo.repo;
+            const runId = context.runId;
+            const message = `Version Packages Sync Failed https://github.com/${repo}/actions/runs/${runId}`;
+            const response = await fetch(webhook, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ content: message }),
+            });
+            if (!response.ok) {
+              throw new Error(`Discord webhook request failed: ${response.status} ${response.statusText}`);
+            }

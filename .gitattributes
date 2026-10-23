@@ -1,0 +1,2 @@
+# keep downloaded files byte-for-byte so their MD5s match the source URLs
+data_original/** -text
