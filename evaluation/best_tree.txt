@@ -1,0 +1,69 @@
+feature importances: n_pr_run_steps 0.326, n_scripts 0.510, instr_lines 0.164
+
+|--- n_scripts <= 10.50
+|   |--- instr_lines <= 93.00
+|   |   |--- weights: [19.00, 1.00] class: 0
+|   |--- instr_lines >  93.00
+|   |   |--- weights: [26.00, 10.00] class: 0
+|--- n_scripts >  10.50
+|   |--- n_scripts <= 18.50
+|   |   |--- n_pr_run_steps <= 28.50
+|   |   |   |--- weights: [0.00, 29.00] class: 1
+|   |   |--- n_pr_run_steps >  28.50
+|   |   |   |--- weights: [5.00, 19.00] class: 1
+|   |--- n_scripts >  18.50
+|   |   |--- instr_lines <= 190.50
+|   |   |   |--- n_scripts <= 61.50
+|   |   |   |   |--- n_scripts <= 22.50
+|   |   |   |   |   |--- n_pr_run_steps <= 40.00
+|   |   |   |   |   |   |--- weights: [6.00, 28.00] class: 1
+|   |   |   |   |   |--- n_pr_run_steps >  40.00
+|   |   |   |   |   |   |--- weights: [10.00, 19.00] class: 1
+|   |   |   |   |--- n_scripts >  22.50
+|   |   |   |   |   |--- n_pr_run_steps <= 22.50
+|   |   |   |   |   |   |--- n_pr_run_steps <= 16.00
+|   |   |   |   |   |   |   |--- weights: [16.00, 11.00] class: 0
+|   |   |   |   |   |   |--- n_pr_run_steps >  16.00
+|   |   |   |   |   |   |   |--- weights: [18.00, 7.00] class: 0
+|   |   |   |   |   |--- n_pr_run_steps >  22.50
+|   |   |   |   |   |   |--- instr_lines <= 109.00
+|   |   |   |   |   |   |   |--- n_pr_run_steps <= 49.50
+|   |   |   |   |   |   |   |   |--- weights: [6.00, 16.00] class: 1
+|   |   |   |   |   |   |   |--- n_pr_run_steps >  49.50
+|   |   |   |   |   |   |   |   |--- weights: [25.00, 11.00] class: 0
+|   |   |   |   |   |   |--- instr_lines >  109.00
+|   |   |   |   |   |   |   |--- n_scripts <= 43.50
+|   |   |   |   |   |   |   |   |--- weights: [8.00, 24.00] class: 1
+|   |   |   |   |   |   |   |--- n_scripts >  43.50
+|   |   |   |   |   |   |   |   |--- weights: [11.00, 16.00] class: 1
+|   |   |   |--- n_scripts >  61.50
+|   |   |   |   |--- n_pr_run_steps <= 101.00
+|   |   |   |   |   |--- weights: [3.00, 29.00] class: 1
+|   |   |   |   |--- n_pr_run_steps >  101.00
+|   |   |   |   |   |--- weights: [3.00, 19.00] class: 1
+|   |   |--- instr_lines >  190.50
+|   |   |   |--- n_pr_run_steps <= 49.50
+|   |   |   |   |--- weights: [30.00, 7.00] class: 0
+|   |   |   |--- n_pr_run_steps >  49.50
+|   |   |   |   |--- n_pr_run_steps <= 206.00
+|   |   |   |   |   |--- instr_lines <= 265.00
+|   |   |   |   |   |   |--- instr_lines <= 254.00
+|   |   |   |   |   |   |   |--- weights: [12.00, 12.00] class: 0
+|   |   |   |   |   |   |--- instr_lines >  254.00
+|   |   |   |   |   |   |   |--- weights: [12.00, 9.00] class: 0
+|   |   |   |   |   |--- instr_lines >  265.00
+|   |   |   |   |   |   |--- n_scripts <= 29.00
+|   |   |   |   |   |   |   |--- weights: [13.00, 10.00] class: 0
+|   |   |   |   |   |   |--- n_scripts >  29.00
+|   |   |   |   |   |   |   |--- n_pr_run_steps <= 133.00
+|   |   |   |   |   |   |   |   |--- weights: [8.00, 22.00] class: 1
+|   |   |   |   |   |   |   |--- n_pr_run_steps >  133.00
+|   |   |   |   |   |   |   |   |--- instr_lines <= 450.50
+|   |   |   |   |   |   |   |   |   |--- weights: [12.00, 17.00] class: 1
+|   |   |   |   |   |   |   |   |--- instr_lines >  450.50
+|   |   |   |   |   |   |   |   |   |--- weights: [7.00, 13.00] class: 1
+|   |   |   |   |--- n_pr_run_steps >  206.00
+|   |   |   |   |   |--- n_pr_run_steps <= 1017.00
+|   |   |   |   |   |   |--- weights: [20.00, 2.00] class: 0
+|   |   |   |   |   |--- n_pr_run_steps >  1017.00
+|   |   |   |   |   |   |--- weights: [14.00, 7.00] class: 0

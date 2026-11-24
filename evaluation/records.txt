@@ -1,0 +1,13 @@
+repo,target,category,kind,n_pr_run_steps,n_pr_workflows,n_scripts,instr_lines,status,matched
+statelyai/xstate,typecheck,typecheck,script,8,1,21,14,matched,1
+in test set: True
+predicted chance of matched: 0.824
+path: n_scripts = 21 > 10.5 | n_scripts = 21 > 18.5 | instr_lines = 14 <= 190.5 | n_scripts = 21 <= 61.5 | n_scripts = 21 <= 22.5 | n_pr_run_steps = 8 <= 40.0
+leaf: 34 training requirements, share matched 0.824
+
+repo,target,category,kind,n_pr_run_steps,n_pr_workflows,n_scripts,instr_lines,status,matched
+mui/material-ui,test:unit,test,script,12,5,66,273,unresolved,0
+in test set: True
+predicted chance of matched: 0.189
+path: n_scripts = 66 > 10.5 | n_scripts = 66 > 18.5 | instr_lines = 273 > 190.5 | n_pr_run_steps = 12 <= 49.5
+leaf: 37 training requirements, share matched 0.189

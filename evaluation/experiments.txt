@@ -1,0 +1,64 @@
+base input: category=test, kind=script, n_pr_run_steps=55.0, n_pr_workflows=6.0, n_scripts=35.0, instr_lines=176.0
+
+vary A (n_pr_run_steps)
+  p10: n_pr_run_steps=13 -> one 0.407, avg 0.445
+  p25: n_pr_run_steps=27 -> one 0.750, avg 0.526
+  p50: n_pr_run_steps=55 -> one 0.750, avg 0.601
+  p75: n_pr_run_steps=137.25 -> one 0.750, avg 0.572
+  p90: n_pr_run_steps=277 -> one 0.750, avg 0.404
+
+vary B (n_scripts)
+  p10: n_scripts=11.1 -> one 0.792, avg 0.847
+  p25: n_scripts=21 -> one 0.655, avg 0.552
+  p50: n_scripts=35 -> one 0.750, avg 0.496
+  p75: n_scripts=60 -> one 0.593, avg 0.457
+  p90: n_scripts=90 -> one 0.906, avg 0.686
+
+vary C (instr_lines)
+  p10: instr_lines=75.2 -> one 0.306, avg 0.576
+  p25: instr_lines=125 -> one 0.750, avg 0.684
+  p50: instr_lines=176 -> one 0.750, avg 0.684
+  p75: instr_lines=288 -> one 0.733, avg 0.435
+  p90: instr_lines=485.2 -> one 0.733, avg 0.444
+
+vary A and B together
+  n_pr_run_steps=13, n_scripts=11.1 -> one 1.000, avg 1.000
+  n_pr_run_steps=27, n_scripts=21 -> one 0.824, avg 0.537
+  n_pr_run_steps=55, n_scripts=35 -> one 0.750, avg 0.610
+  n_pr_run_steps=137.25, n_scripts=60 -> one 0.593, avg 0.521
+  n_pr_run_steps=277, n_scripts=90 -> one 0.864, avg 0.515
+
+vary A and B inversely
+  n_pr_run_steps=13, n_scripts=90 -> one 0.906, avg 0.582
+  n_pr_run_steps=27, n_scripts=60 -> one 0.593, avg 0.438
+  n_pr_run_steps=55, n_scripts=35 -> one 0.750, avg 0.610
+  n_pr_run_steps=137.25, n_scripts=21 -> one 0.655, avg 0.563
+  n_pr_run_steps=277, n_scripts=11.1 -> one 0.792, avg 0.792
+
+vary B and C together
+  n_scripts=11.1, instr_lines=75.2 -> one 0.792, avg 0.847
+  n_scripts=21, instr_lines=125 -> one 0.655, avg 0.713
+  n_scripts=35, instr_lines=176 -> one 0.750, avg 0.670
+  n_scripts=60, instr_lines=288 -> one 0.733, avg 0.415
+  n_scripts=90, instr_lines=485.2 -> one 0.733, avg 0.426
+
+vary B and C inversely
+  n_scripts=11.1, instr_lines=485.2 -> one 0.792, avg 0.847
+  n_scripts=21, instr_lines=288 -> one 0.435, avg 0.301
+  n_scripts=35, instr_lines=176 -> one 0.750, avg 0.670
+  n_scripts=60, instr_lines=125 -> one 0.593, avg 0.546
+  n_scripts=90, instr_lines=75.2 -> one 0.906, avg 0.890
+
+vary A and C together
+  n_pr_run_steps=13, instr_lines=75.2 -> one 0.407, avg 0.606
+  n_pr_run_steps=27, instr_lines=125 -> one 0.750, avg 0.752
+  n_pr_run_steps=55, instr_lines=176 -> one 0.750, avg 0.711
+  n_pr_run_steps=137.25, instr_lines=288 -> one 0.586, avg 0.540
+  n_pr_run_steps=277, instr_lines=485.2 -> one 0.091, avg 0.167
+
+vary A and C inversely
+  n_pr_run_steps=13, instr_lines=485.2 -> one 0.189, avg 0.266
+  n_pr_run_steps=27, instr_lines=288 -> one 0.189, avg 0.266
+  n_pr_run_steps=55, instr_lines=176 -> one 0.750, avg 0.711
+  n_pr_run_steps=137.25, instr_lines=125 -> one 0.750, avg 0.700
+  n_pr_run_steps=277, instr_lines=75.2 -> one 0.306, avg 0.509
